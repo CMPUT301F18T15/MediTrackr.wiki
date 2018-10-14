@@ -2,7 +2,7 @@
 | :--- | --- |
 | **Title**| List all new or modified files |
 | **Actor** | Show file differences that haven't been staged |
-| **Description** | Show file differences that haven't been staged |
+| **Description/Goal** | Show file differences that haven't been staged |
 | **Pre-condition**| List all new or modified files |
 | **Post-condition** | Show file differences that haven't been staged |
 | **Basic Flow**| |
