@@ -1,6 +1,6 @@
 * Use Cases
 
-    * Tasks Basics
+    * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Cases-1:-Task-Basics)
     * Record Details
     * User Profile
     * Searching
