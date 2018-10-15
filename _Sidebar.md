@@ -6,5 +6,6 @@
     * Searching
     * Patient Assigned
     * Care Provider
+* [Glossary](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary)
 
 
