@@ -8,6 +8,7 @@
     * Patient Assigned
     * Care Provider
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
+* User Storyboard
 
 ## Project Part 3
 
