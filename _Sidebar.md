@@ -2,7 +2,7 @@
 * Use Cases
     * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Cases-1:-Task-Basics)
     * Record Details
-    * User Profile
+    * [User Profile](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Case-1:-User-Profile)
     * Searching
     * Patient Assigned
     * Care Provider
