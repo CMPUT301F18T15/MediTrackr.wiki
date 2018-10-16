@@ -32,7 +32,7 @@
 |**Constraints**||
 ||1. The user ID must be valid and must not be already assigned to a doctor|
 
-| ID| Use Case 4|
+| ID| Use Case 3|
 | :--- | --- |
 | **Title**| View a Patient's problem|
 | **Actor** | Care Provider|
