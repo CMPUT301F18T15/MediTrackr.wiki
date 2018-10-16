@@ -1,11 +1,11 @@
 ## Project Part 2
 * Use Cases
-    * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Cases-1:-Task-Basics)
+    * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Task-Basics)
     * Record Details
-    * [User Profile](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Case-1:-User-Profile)
+    * [User Profile](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Case:-User-Profile)
     * Searching
     * Patient Assigned
-    * Care Provider
+    * [Care Provider](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Care-Provider)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * User Storyboard
 
