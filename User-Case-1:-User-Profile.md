@@ -29,3 +29,40 @@
 ||2. The user ID must be unique|
 ||3. The user must input a telephone number and email|
 
+| ID| Use Case 2|
+| :--- | --- |
+| **Title**| Edit personal contact information|
+| **Actor** | Patient |
+| **Description/Goal** | The user wants to edit their personal contact information|
+| **Pre-condition**| The user must be on their profile page |
+| **Post-condition** | The user's profile will be updated to their edited information|
+|**Basic Flow**||
+||1. The user will navigate to the 'Profile' view |
+||2. The user will press 'Edit' button|
+||3. The user will be able to an 'Edit Contact' screen and will be able edit either their email or phone number  |
+||4. The user will press the 'Save' button once they're finished editing |
+||5. The contact information will be updated and saved in the database|
+|**Exceptions**||
+||4.1 The user inputs an email or phone number that is blank |
+||4.1.1 The user will be notified that they left an email, phone number or both blank|
+|**Constraints**||
+||1. The user must input a telephone number and email|
+
+| ID| Use Case 3|
+| :--- | --- |
+| **Title**| View Profile|
+| **Actor** | Patient or Care Provider|
+| **Description/Goal** | The user wants to view a profile|
+| **Pre-condition**| The user must be on a profile |
+| **Post-condition** | Once the user is finished viewing the profile, they will be returned to the previous page |
+|**Basic Flow**||
+||1. The user will be shown a list of user's, they will be able to search for a specified ID |
+||2. The user will press on the user they want to view|
+||3. The user will be taken to a page displaying the contact information (email, phone number, user ID)|
+||4. Once finished, the user will press the back button |
+|**Exceptions**||
+|**Constraints**||
+
+
+
+
