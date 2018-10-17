@@ -11,6 +11,7 @@
 |**Exceptions**||
 |**Constraints**||
 ||1. The care provider must have at least one patient, or no patients will be displayed|
+|**Related Requirements**||
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -31,6 +32,7 @@
 ||4.1.1 The app will display an error message|
 |**Constraints**||
 ||1. The user ID must be valid and must not be already assigned to a doctor|
+|**Related Requirements**||
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -45,3 +47,4 @@
 ||3. The care provider will be displayed a list of patient's problems|
 |**Exceptions**||
 |**Constraints**||
+|**Related Requirements**||
