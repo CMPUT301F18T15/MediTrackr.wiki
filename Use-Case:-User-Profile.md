@@ -28,6 +28,7 @@
 ||1. The user ID must contain at least 8 characters |
 ||2. The user ID must be unique|
 ||3. The user must input a telephone number and email|
+|**Related Requirements**||
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -47,6 +48,7 @@
 ||4.1.1 The user will be notified that they left an email, phone number or both blank|
 |**Constraints**||
 ||1. The user must input a telephone number and email|
+|**Related Requirements**||
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -62,6 +64,7 @@
 ||4. Once finished, the user will press the back button |
 |**Exceptions**||
 |**Constraints**||
+|**Related Requirements**||
 
 
 
