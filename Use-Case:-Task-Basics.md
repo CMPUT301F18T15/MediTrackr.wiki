@@ -17,6 +17,7 @@
 |**Constraints**||
 | |1. The problem title input must be <= 30 characters  |
 || 2. The description must be <= 300 characters|
+|**Related Requirements**||
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -36,6 +37,7 @@
 ||8. The application will return to the 'Problems' view|
 | **Exceptions** | N/A|
 | **Constraints** |N/A|
+|**Related Requirements**||
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -65,6 +67,7 @@
 ||5. The user will be returned to the 'Problems' view|
 | **Exceptions** | N/A|
 | **Constraints** |N/A|
+|**Related Requirements**||
 
 | ID| Use Case 4|
 | :--- | --- |
@@ -81,6 +84,7 @@
 ||5. The user will be returned to the 'Problems' view|
 | **Exceptions** | N/A|
 | **Constraints** |N/A|
+|**Related Requirements**||
 
 | ID| Use Case 5|
 | :--- | --- |
@@ -106,5 +110,6 @@
 ||1. Title/Description/Date cannot be empty|
 ||2. Title must be no more than 30 characters|
 ||3. Description must be no more than 300 characters|
+|**Related Requirements**||
 
 
