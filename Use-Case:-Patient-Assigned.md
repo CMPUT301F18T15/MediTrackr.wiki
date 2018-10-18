@@ -1,0 +1,15 @@
+| ID| Use Case 1|
+| :-- | --- |
+| **Title**| List assigned patients|
+| **Actors** | Care provider |
+| **Description/Goal** | The care provider wants to view a list of patients they are assigned to|
+| **Trigger** | The care provider clicks on the list icon in their profile page|
+| **Pre-condition** | The app must be running and opened|
+| **Post-condition** | The app displays a list of patients the care provider is currently assigned to|
+|**Basic Flow**||
+||1. The user will navigate to the list icon and press it |
+||2. The app will display the scroll list of patients the care provider is currently assigned to | 
+|**Exceptions**||
+||4.2 The user has yet to be assigned to a patient |
+||4.2.1 The app will inform the user that there yet does not exist an assigned patient and that the list is empty |
+
