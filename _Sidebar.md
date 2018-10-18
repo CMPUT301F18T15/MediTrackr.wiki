@@ -6,6 +6,7 @@
     * [Searching](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Searching)
     * [Patient Assigned](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Patient-Assigned)
     * [Care Provider](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Care-Provider)
+    * [Photographs](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Photographs)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * User Storyboard
 
