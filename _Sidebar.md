@@ -4,7 +4,7 @@
     * Record Details
     * [User Profile](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-User-Profile)
     * [Searching](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Searching)
-    * Patient Assigned
+    * [Patient Assigned](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Patient-Assigned)
     * [Care Provider](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Care-Provider)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * User Storyboard
