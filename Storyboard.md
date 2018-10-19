@@ -13,6 +13,7 @@ Afterwards, once a problem is added, they will be shown their problems list
 
 ![](https://imgur.com/IrLY7Pe.png)
 
+# Add a Record
 To add a record to the problem, the user will press which problem they would like to add a record too. A record pages will appear and they can press 'Add Record'. Afterwards they can input all the information necessary to the record. After saving the record they will 
 ![](https://imgur.com/Qp0HJOT.png)
 ![](https://imgur.com/Q06Tzxl.png)
