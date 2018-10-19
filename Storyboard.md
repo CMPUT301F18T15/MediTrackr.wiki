@@ -1,3 +1,7 @@
+# Storyboard
+![](https://imgur.com/zWq3yAx.png)
+
+
 # Login
 The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button
 
