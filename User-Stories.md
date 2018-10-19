@@ -1,3 +1,17 @@
+# Table of Content
+
+* [Task Basics](https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#task-basics-)
+* Record Details(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#record-details-)
+* User Profile(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#user-profile-)
+* Searching(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#searching-)
+* Patient Assigned(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#patient-assigned-)
+* Care Provider(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#care-provider-)
+* Offline Behaviour(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#offline-behaviour-)
+* Photographs(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#photographs-)
+* Geolocation and Maps(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#geolocation-and-maps-)
+* Body-locations(https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#body-locations-)
+
+All of this information was taken from Abram Hindle's user story cases for CMPUT301 Project on October 19th 2018.
 
 ## Task Basics
 
