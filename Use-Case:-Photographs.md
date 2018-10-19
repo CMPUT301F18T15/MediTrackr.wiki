@@ -34,6 +34,7 @@
 ||3. The user can click on a photo to enlarge that photo|
 | **Exceptions** |N/A|
 | **Constraints** |N/A|
+|**Related Requirements**||
 
 | ID| Use Case 3|
 | :--- | --- |
