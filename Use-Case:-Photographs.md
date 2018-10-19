@@ -3,22 +3,20 @@
 | **Title**| Attach photo with problem|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to attach photo with problem |
-| **Pre-condition**| The patient/user must be logged into the app
-- there is no more than 10 photos
-- each photo is under 65536 bytes|
-| **Post-condition** | The patient will be able to view, edit and delete the problem and photos attatched, as well as add further records to the problem (progression) |
+| **Pre-condition**| The patient/user must be logged into the app, there is no more than 10 photos, each photo is under 65536 bytes|
+| **Post-condition** | The patient will be able to view, edit and delete the problem and photos attached, as well as add further records to the problem (progression) |
 | **Basic Flow** ||
 ||1. The user will press the camera input which will prompt a new page |
 ||2. The user will input the title of the problem|
 ||3. The user will input a description|
 ||4. There is a button that the user can click that will ask user if they would like to take a photo or choose one from their storage|
 ||5. The app will allow them to take/pick up to 10 photos only|
-||6. The user will press on the "CREATE" button which will save problem|
-||7. The application will return to the 'Problems' view |
+||6. The user will hit 'add' button to add the photos to the problem|
+||7. The user will press on the "CREATE" button which will save problem|
+||8. The application will return to the 'Problems' view |
 | **Exceptions** | |
-|| 2.1 The user enters an input which is > 30 characters|
-|| 4.1 The user enters an input which is > 300 characters|
+|| 5.1 The user enters a photo which is > 65536 bytes|
 |**Constraints**||
-| |1. The problem title input must be <= 30 characters  |
-|| 2. The description must be <= 300 characters|
+| |1. There can be no more than 10 photos|
+|| 2. each photo must be less 65536 bytes|
 |**Related Requirements**||
