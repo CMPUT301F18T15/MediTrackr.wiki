@@ -20,3 +20,16 @@
 | |1. There can be no more than 10 photos|
 || 2. each photo must be less 65536 bytes|
 |**Related Requirements**||
+
+| ID| Use Case 2|
+| :--- | --- |
+| **Title**| patient Browse problems|
+| **Actor** | Patient |
+| **Description/Goal** | The patient/user wants to view the photos associated with the problem they are currently viewing|
+| **Pre-condition**| The patient/user must be currently on view of the problem|
+| **Post-condition** | a display of all photos within the problem|
+|**Basic Flow**||
+||1. The user will click on a button that says 'photos'|
+||2. The user will be presented with a view of the photos|
+| **Exceptions** |N/A|
+| **Constraints** |N/A|
