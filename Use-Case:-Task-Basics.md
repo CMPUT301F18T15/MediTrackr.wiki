@@ -59,23 +59,6 @@
 | **Description/Goal** | The patient/user would like to delete a problem|
 | **Pre-condition**| The patient/user must have created a problem|
 | **Post-condition** | The problem will not be shown in the list of 'Problems' view|
-|**Basic Flow**||
-||1. The user will navigate to the problems view|
-||2. The user will click on the record they would like to delete |
-||3. The user will be prompted with "Are you sure you would like to delete this problem?" |
-||4. If the user presses 'Yes', the problem will be deleted |
-||5. The user will be returned to the 'Problems' view|
-| **Exceptions** | N/A|
-| **Constraints** |N/A|
-|**Related Requirements**||
-
-| ID| Use Case 4|
-| :--- | --- |
-| **Title**| Delete a problem|
-| **Actor** | Patient |
-| **Description/Goal** | The patient/user would like to delete a problem|
-| **Pre-condition**| The patient/user must have created a problem|
-| **Post-condition** | The problem will not be shown in the list of 'Problems' view|
 | **Basic Flow**||
 ||1. The user will navigate to the 'Problems' view|
 ||2. The user will click on the problem they would like to delete |
