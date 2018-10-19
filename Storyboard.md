@@ -1,5 +1,5 @@
 # Storyboard
-Click and drag to a new window for best resolution or check out the PDF file at https://drive.google.com/open?id=1lZEh-yE1uCTnTp983dSToSkjQ_-9Idax
+Click and drag the new image to a new tab for best resolution or check out the PDF file at https://drive.google.com/open?id=1lZEh-yE1uCTnTp983dSToSkjQ_-9Idax
 ![](https://imgur.com/zWq3yAx.png)
 
 
