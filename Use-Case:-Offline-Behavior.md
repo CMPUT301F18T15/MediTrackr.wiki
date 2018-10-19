@@ -10,8 +10,9 @@
 ||2. The user will input the title of the problem|
 ||3. The user will input a description|
 ||4. The user will press on the "CREATE" button which will save problem|
-||5. The application will save all of this data into a temporary database|
+||5. The application will save all of this data as a temporary problem| 
 ||6. The application will return to the 'Problems' view |
+||7. Once back online upload it into the database and delete the temporary problem|
 | **Exceptions** | N/A|
 || 2.1 The user enters an input which is > 30 characters|
 || 4.1 The user enters an input which is > 300 characters|
@@ -20,7 +21,7 @@
 || 2. The description must be <= 300 characters|
 |**Related Requirements**||
 
-| ID| Use Case 4|
+| ID| Use Case 2|
 | :--- | --- |
 | **Title**| Delete a problem while offline|
 | **Actor** | Patient |
@@ -32,25 +33,26 @@
 ||2. The user will click on the problem they would like to delete |
 ||3. The user will be prompted with "Are you sure you would like to delete this problem?" |
 ||4. If the user presses 'Yes', the problem will be deleted |
-||5. Te application will save that problems ID and delete it from the database once online|
+||5. The application will save that problems ID and delete it from the database once online|
 ||6. The user will be returned to the 'Problems' view|
 | **Exceptions** | N/A|
 | **Constraints** |N/A|
 |**Related Requirements**||
 
-| ID| Use Case 5|
+| ID| Use Case 3|
 | :--- | --- |
-| **Title**| Edit a problem|
+| **Title**| Edit a problem while offline|
 | **Actor** | Patient |
-| **Description/Goal** | The patient/user would like to edit an existing problem|
+| **Description/Goal** | The patient/user would like to edit an existing problem while offline|
 | **Pre-condition**| There must be > 0 problems|
-| **Post-condition** | The edited problem will be saved and display the new edits |
+| **Post-condition** | The edited problem will be saved and display the new edits and added to the database once user is back online |
 |**Basic Flow**||
 ||1. The user will navigate to the 'Problems' view|
 ||2. The user will click on the problem they would like to edit|
 ||3. The user will click on the 'Edit' button|
 ||4. The user will make their edits |
 ||5. The user will press 'Save' once they are finished editing their problem|
+||6. The application will save this problem locally as a temporary problem with the same ID. Once back online it will overwrite the problem with the same ID in the database| 
 | **Exceptions** | |
 ||4.1 The user edited the Title field with more than 30 characters, or left it null |
 ||4.1.1 The user will notified that their input is incorrectly formatted|
