@@ -33,3 +33,18 @@
 ||2. The user will be presented with a view of the photos|
 | **Exceptions** |N/A|
 | **Constraints** |N/A|
+
+| ID| Use Case 3|
+| :--- | --- |
+| **Title**| View a Patient's photos|
+| **Actor** | Care Provider|
+| **Description/Goal** | The care provider would like to view a the photos associated with patients problem|
+| **Pre-condition**| The care provider must be viewing a problem that one of their assigned patients has|
+| **Post-condition** | the care provider will be able to see  |
+|**Basic Flow**||
+||1. The care provider will navigate to the 'Patients List' view|
+||2. The care provider will search for which patient they would like to view and press the problems button|
+||3. The care provider will be displayed a list of patient's problems|
+|**Exceptions**||
+|**Constraints**||
+|**Related Requirements**||
