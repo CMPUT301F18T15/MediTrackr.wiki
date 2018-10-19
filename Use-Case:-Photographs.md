@@ -1,9 +1,11 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| attach photo with problem|
+| **Title**| Attach photo with problem|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to attach photo with problem |
-| **Pre-condition**| The patient/user must be logged into the app, there is no more than 10 photos, each photo is under 65536 bytes|
+| **Pre-condition**| The patient/user must be logged into the app
+- there is no more than 10 photos
+- each photo is under 65536 bytes|
 | **Post-condition** | The patient will be able to view, edit and delete the problem and photos attatched, as well as add further records to the problem (progression) |
 | **Basic Flow** ||
 ||1. The user will press the camera input which will prompt a new page |
@@ -13,7 +15,7 @@
 ||5. The app will allow them to take/pick up to 10 photos only|
 ||6. The user will press on the "CREATE" button which will save problem|
 ||7. The application will return to the 'Problems' view |
-| **Exceptions** | N/A|
+| **Exceptions** | |
 || 2.1 The user enters an input which is > 30 characters|
 || 4.1 The user enters an input which is > 300 characters|
 |**Constraints**||
