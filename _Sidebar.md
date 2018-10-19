@@ -10,7 +10,7 @@
     * [Photographs](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Photographs)
     * [Geolocation and Maps](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Geolocation-and-Maps)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
-* User Storyboard
+* [User Storyboard](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Storyboard)
 
 ## Project Part 3
 
