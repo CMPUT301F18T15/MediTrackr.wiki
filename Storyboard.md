@@ -1,5 +1,6 @@
 # Login
 The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button
+
 ![](https://imgur.com/Y4Rc2lh.png)                        ![](https://imgur.com/zaESg37.png) 
 
 
