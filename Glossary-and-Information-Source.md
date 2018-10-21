@@ -4,7 +4,7 @@
 |---|---|
 |User|The primary person who uses the MediTrackr app|
 |Problem| A medical issue the user is able to track/monitor through comments, photos and descriptions|
-|Location| A Google map showing where the medical issue occurred and was first tracked|
+|Geo-location| A Google map pin showing where the medical issue occurred and was first tracked|
 |Search|A user can search for their specific medical issues through keywords|
 |Username| The unique login ID used by a user to log into the app|
 |Healthcare| Efforts made to maintain or restore physical, mental, or emotional well-being especially by trained and licensed professionals (care providers)|
