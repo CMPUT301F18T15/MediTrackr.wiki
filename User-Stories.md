@@ -2,7 +2,7 @@
 
 * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#task-basics)
 * [Record Details](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#record-details)
-* [User Profile](https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#user-profile-)
+* [User Profile](https://github.com/CMPUT301F18T15/iCare/wiki/User-Stories#user-profile-)
 * [Searching](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#searching)
 * [Patient Assigned](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#patient-assigned)
 * [Offline Behaviour](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#offline-behaviour)
