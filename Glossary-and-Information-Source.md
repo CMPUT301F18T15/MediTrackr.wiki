@@ -5,6 +5,7 @@
 |User|The primary person who uses the MediTrackr app|
 |Problem| A medical issue the user is able to track/monitor through comments, photos and descriptions|
 |Geo-location| A Google map pin showing where the medical issue occurred and was first tracked|
+|Body location| The specific part of the body where the record photo was taken, as indicated by the user on a paper-doll-cut-out image of themselves | 
 |Search|A user can search for their specific medical issues through keywords|
 |Username| The unique login ID used by a user to log into the app|
 |Healthcare| Efforts made to maintain or restore physical, mental, or emotional well-being especially by trained and licensed professionals (care providers)|
@@ -13,8 +14,8 @@
 |Treatment|The management and care of a patient|
 |Disease| a condition that impairs normal functioning and is typically manifested by distinguishing signs and symptoms|
 |Injury| physical trauma, or damage to the body caused by an external force |
-|Patient| A person receiving or registered to receive medical treatment| 
-|Care Provider| A person who assists in preventing, identifying, or treating medical conditions|
+|Patient| A person receiving or registered to receive medical treatment, the primary user of the app| 
+|Care Provider| A person who assists in preventing, identifying, or treating medical conditions for one or more patients|
 
 # Information Sources
 * Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018   
