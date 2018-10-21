@@ -64,7 +64,7 @@
 | **Actors**| Patient|
 | **Description/Goal** | Allow the user to add a body location to the record|
 | **Pre-condition**| The user must be logged in, the app must be running, the user must have edited |
-| **Post-condition**| The record will contain the Geo-location|
+| **Post-condition**| The record will contain the body location|
 |**Basic Flow**||
 ||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
 ||2. The app displays the add record page, which contains a body location button |
@@ -77,4 +77,51 @@
 |**Exceptions**||
 ||4.1 The user has not previously uploaded a body location photo|
 ||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
+|**Constraints**||
+
+| ID| Use Case 5|
+| :--- | --- |
+| **Title**| Set Reminder Schedule|
+| **Actors**| Patient|
+| **Description/Goal** | Allow the user to schedule reminders for a given problem|
+| **Pre-condition**| The user must be logged in, the app must be running|
+| **Post-condition**| The reminder schedule will be set and saved|
+|**Basic Flow**||
+||1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar |
+||2. The app displays a list of problems |
+||3. The user selects a problem |
+||4. The app displays the edit problem page|
+||5. The user selects the settings for the given problem|
+||6. The app displays the settings page|
+||7. The user indicates that they would like to set reminders for the problem|
+||8. The app allows the user to select a reminder schedule (ie, Every Monday at 5pm)|
+||9. The user selects a reminder schedule and hits "SAVE"|
+||10. The app saves the reminder schedule and returns to step 2|
+|**Exceptions**||
+|**Constraints**||
+
+| ID| Use Case 6|
+| :--- | --- |
+| **Title**| Remind Patient To Take Photo|
+| **Actors**| Patient|
+| **Description/Goal** | The patient wants help taking consistent photos for their records of a problem |
+| **Pre-condition**| The user is a patient, the app is running (possibly in the background) and the user has previously set a reminder schedule|
+| **Post-condition**| The user sees a notification reminding them to add a new record for the given problem|
+|**Basic Flow**||
+||1. The app registers that it is currently time to remind the user based on the reminder schedule|
+||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified|
+||3. The user taps on the notification|
+||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record|
+|**Exceptions**||
+|**Constraints**||
+
+| ID| Use Case 7|
+| :--- | --- |
+| **Title**| Add Comment to Patient's Problem|
+| **Actors**| Care Provider|
+| **Description/Goal** | |
+| **Pre-condition**| |
+| **Post-condition**| |
+|**Basic Flow**||
+|**Exceptions**||
 |**Constraints**||
