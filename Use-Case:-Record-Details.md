@@ -27,34 +27,32 @@
 | **Pre-condition**| The user must be logged in and the app must be running|
 | **Post-condition**| The record will be added to a problem|
 |**Basic Flow**||
-||1. On any page the user will click on the camera icon on the bottom bar |
-||2. The app will display a page to let the user pick whether they want to add a record or a problem |
-||3. The user will click the record option |
-||4. The app will display a list of problems |
-||5. The user will click on the problem they want to add their record to |
-||6. The app will display the add record page and allow the user to edit the record |
-||7. The user will input the mandatory information into the add record page and click enter |
-||8. The app will save this record to the problem |  
+||1. On any page the user selects on the camera icon on the bottom bar |
+||2. The app displays a page to let the user pick whether they want to add a record or a problem |
+||3. The user selects the record option |
+||4. The app displays a list of problems |
+||5. The user selects the problem they want to add their record to |
+||6. The app computes the current timestamp for the record and displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
+||7. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "Enter" |
+||8. The app saves this record to the selected problem and returns to step 2 |  
 |**Exceptions**||
 || 4.1 The user does not have any problems |
-|| 4.1.1 The app will display a message saying that the user has yet to add a problem |
-|| 8.1 The user didn't enter a title/description (mandatory information) and clicked enter |
-|| 8.1.1 The app will display a message saying that the user forgot to input information in one of the mandatory fields with an asterisk |
+|| 4.1.1 The app displays a message indicating that the user has yet to add a problem |
 |**Constraints**||
-||1. The user must have a problem |
+||1. The user must have at least one problem |
 
 | ID| Use Case 3|
 | :--- | --- |
-| **Title**| Add Geo-location to record|
+| **Title**| Add Geo-location to Record|
 | **Actors**| Patient|
 | **Description/Goal** | Allow the user to add a Geo-location to the record|
 | **Pre-condition**| The user must be logged in, the app must be running, the app should have permission to use the GPS location tracker, and the location tracker must be turned on|
 | **Post-condition**| The record will contain the Geo-location|
 |**Basic Flow**||
-||1. The user will navigate to the add record page in use case 1 |
-||2. The app will display the add record page, which contains a Geo-location button |
-||3. The user will click the Geo-location button  |
-||4. The app will enable the Geo-location and add the Geo-location as information for the record | 
+||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
+||2. The app displays the add record page, which contains a geo-location button |
+||3. The user clicks the geo-location button  |
+||4. The app enables an external GPS location tracker and retrieves the current geo-location of the user. This information is then stored in the geo-location field and displayed to the user | 
 |**Exceptions**||
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
