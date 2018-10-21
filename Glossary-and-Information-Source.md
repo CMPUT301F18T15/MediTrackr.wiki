@@ -11,18 +11,17 @@
 |Medicine| The science and art dealing with the maintenance of health and the prevention, alleviation, or cure of disease|
 |Diagnosis|The art or act of identifying a disease from its signs and symptoms|
 |Treatment|The management and care of a patient|
-|||
-|||
-|||
-|||
-|||
+|Disease| a condition that impairs normal functioning and is typically manifested by distinguishing signs and symptoms|
+|Injury| physical trauma, or damage to the body caused by an external force |
 |Patient| A person receiving or registered to receive medical treatment| 
 |Care Provider| A person who assists in preventing, identifying, or treating medical conditions|
 
 # Information Sources
-Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018   
-Definition of Care Provider, https://www.thefreedictionary.com/health+care+provider, Last Accessed: Oct 20, 2018   
-Healthcare Industry, http://www.technofunc.com/index.php/domain-knowledge-2/healthcare-industry, Last Accessed: Oct 20, 2018   
-Definition of Diagnosis, https://www.merriam-webster.com/dictionary/diagnosis, Last Accessed: Oct 20, 2018
-Definition of Treatment, https://medical-dictionary.thefreedictionary.com/treatment, Last Accessed: Oct 20, 2018
-Definition of Medicine, https://www.merriam-webster.com/dictionary/medicine, Last Accessed: Oct 20, 2018
+* Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018   
+* Definition of Care Provider, https://www.thefreedictionary.com/health+care+provider, Last Accessed: Oct 20, 2018   
+* Healthcare Industry, http://www.technofunc.com/index.php/domain-knowledge-2/healthcare-industry, Last Accessed: Oct 20, 2018   
+* Definition of Diagnosis, https://www.merriam-webster.com/dictionary/diagnosis, Last Accessed: Oct 20, 2018
+* Definition of Treatment, https://medical-dictionary.thefreedictionary.com/treatment, Last Accessed: Oct 20, 2018
+* Definition of Medicine, https://www.merriam-webster.com/dictionary/medicine, Last Accessed: Oct 20, 2018
+* Definition of Disease, https://www.merriam-webster.com/dictionary/disease, Last Accessed: Oct 20, 2018
+* What is an Injury?, https://injuryprevention.bmj.com/content/10/2/69, Last Accessed: Oct 20, 2018
