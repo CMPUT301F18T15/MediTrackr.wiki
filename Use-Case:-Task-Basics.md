@@ -12,8 +12,8 @@
 ||4. The user inputs a description of the problem|
 ||5. The user presses the "CREATE" button|
 ||6. The app saves the problem and returns to the 'Problems' view |
-| **Exceptions** | N/A|
-|| 5.1.0 The user has entered an input which is > 30 characters|
+| **Exceptions** ||
+|| 5.1.0 The user has entered a title which is > 30 characters|
 || 5.1.1 The app informs the user that their title is too long and returns to step 2|
 || 5.2.0 The user has entered a description which is > 300 characters|
 || 5.2.1 The app informs the user that their description is too long and returns to step 2|
@@ -39,8 +39,11 @@
 ||5. The user can input a geo-location |
 ||6. The user can input a body location|
 ||7. The user can input a photo|
-||8. The application will return to the 'Problems' view|
-| **Exceptions** | N/A|
+||8. The user presses the "CREATE" button to save the record|
+||9. The app saves the new problem record and returns to the 'Problems' view|
+| **Exceptions** ||
+|| 8.1.0 The user has entered a title which is > 30 characters|
+|| 8.1.1 The app informs the user that their title is too long and returns to step 2|
 | **Constraints** |N/A|
 |**Related Requirements**||
 
