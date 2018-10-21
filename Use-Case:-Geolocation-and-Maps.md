@@ -42,11 +42,12 @@ N/A Including geo-location information is only optional for creating a record |
 | **Pre-condition**| The the user must be logged in and the app must be running|
 | **Post-condition**| All the Geo-locations of records (that include a Geo-location) for a patient will be displayed on a map|
 |**Basic Flow**||
-||1. The user will navigate to a records page by searching |
-||2. The app will display the record page
-||1. The user will click on the "View all geo-locations" |
-|| | 
+||1. The user will navigate to a patient's profile |
+||2. The app will display the patient's profile page |
+||3. The user will click on the "View all records' geo-locations" option |
+||4. The app will display a map that pinpoints all the Geo-locations for all records that include a Geo-location |
 |**Exceptions**||
-|| |
+||4.1 The user has not added any records yet |
+||4.1.1 The app will prompt the user to add a record first |
 |**Constraints**||
-N/A Including geo-location information is only optional for creating a record 
+N/A Including geo-location information is only optional for creating a record |
