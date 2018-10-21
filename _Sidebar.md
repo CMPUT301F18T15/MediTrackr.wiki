@@ -1,7 +1,7 @@
 ## Project Part 2
 * Use Cases
     * [Task Basics](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Task-Basics)
-    * Record Details
+    * [Record Details](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Record-Details)
     * [User Profile](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-User-Profile)
     * [Searching](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Searching)
     * [Patient Assigned](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Patient-Assigned)
