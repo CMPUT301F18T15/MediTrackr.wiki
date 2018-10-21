@@ -1,13 +1,65 @@
 | ID| Use Case 1|
 | :--- | --- |
 | **Title**| View All Records|
-| **Actors**| 
-| **Description/Goal** | |
-| **Pre-condition**| |
-| **Post-condition**| |
+| **Actors**| Patient|
+| **Description/Goal** | Allow the user to view all the records for a given problem|
+| **Pre-condition**| The user must be logged in and the app must be running|
+| **Post-condition**| The list of records to a problem will be displayed as a list|
 |**Basic Flow**||
-||1.  |
-||2.  | 
+||1. On any page the user will click on the list icon (leftmost icon) on the bottom bar |
+||2. The app will display a list of problems |
+||3. The user will click on a problem that contains the record they are looking for |
+||4. The app will display the list of all records pertaining to the clicked problem | 
 |**Exceptions**||
-|| |
+||2.1 The user does not have any problems |
+||2.1.1 The app will display that the user does not have any problems |
+||4.1 The user does not have any records pertaining to that problem |
+||4.1.1 The app will display that the user does not have any records pertaining to the clicked problem and will prompt the user to create a record |
 |**Constraints**||
+||1. The user must have a problem |
+||2. The user must have a record in that problem |
+
+| ID| Use Case 2|
+| :--- | --- |
+| **Title**| Add Records|
+| **Actors**| Patient|
+| **Description/Goal** | Add a record to a problem|
+| **Pre-condition**| The user must be logged in and the app must be running|
+| **Post-condition**| The record will be added to a problem|
+|**Basic Flow**||
+||1. On any page the user will click on the camera icon on the bottom bar |
+||2. The app will display a page to let the user pick whether they want to add a record or a problem |
+||3. The user will click the record option |
+||4. The app will display a list of problems |
+||5. The user will click on the problem they want to add their record to |
+||6. The app will display the add record page and allow the user to edit the record |
+||7. The user will input the mandatory information into the add record page and click enter |
+||8. The app will save this record to the problem |  
+|**Exceptions**||
+|| 4.1 The user does not have any problems |
+|| 4.1.1 The app will display a message saying that the user has yet to add a problem |
+|| 8.1 The user didn't enter a title/description (mandatory information) and clicked enter |
+|| 8.1.1 The app will display a message saying that the user forgot to input information in one of the mandatory fields with an asterisk |
+|**Constraints**||
+||1. The user must have a problem |
+
+| ID| Use Case 3|
+| :--- | --- |
+| **Title**| Add Geo-location to record|
+| **Actors**| Patient|
+| **Description/Goal** | Allow the user to add a Geo-location to the record|
+| **Pre-condition**| The user must be logged in, the app must be running, the app should have permission to use the GPS location tracker, and the location tracker must be turned on|
+| **Post-condition**| The record will contain the Geo-location|
+|**Basic Flow**||
+||1. The user will navigate to the add record page in use case 1 |
+||2. The app will display the add record page, which contains a Geo-location button |
+||3. The user will click the Geo-location button  |
+||4. The app will enable the Geo-location and add the Geo-location as information for the record | 
+|**Exceptions**||
+||0.1 The app cannot access the GPS location tracker |
+||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
+|**Constraints**||
+
+
+
+
