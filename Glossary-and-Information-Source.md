@@ -16,6 +16,9 @@
 |Injury| physical trauma, or damage to the body caused by an external force |
 |Patient| A person receiving or registered to receive medical treatment, the primary user of the app| 
 |Care Provider| A person who assists in preventing, identifying, or treating medical conditions for one or more patients|
+|Problem| An injury, disease, or medical condition for which the patient is currently being treated by a care provider |
+|Record| An update to the state of a patient's problem at a given timestamp, which may include a photo, body location, geo-location, title, and/or comment |
+|Timestamp| A date and time corresponding to a given record|
 
 # Information Sources
 * Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018   
