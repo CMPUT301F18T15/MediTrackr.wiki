@@ -57,24 +57,3 @@
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
 |**Constraints**||
-
-| ID| Use Case 3|
-| :--- | --- |
-| **Title**| Add Geo-location to record|
-| **Actors**| Patient|
-| **Description/Goal** | Allow the user to add a Geo-location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, the app should have permission to use the GPS location tracker, and the location tracker must be turned on|
-| **Post-condition**| The record will contain the Geo-location|
-|**Basic Flow**||
-||1. The user will navigate to the add record page in use case 1 |
-||2. The app will display the add record page, which contains a Geo-location button |
-||3. The user will click the Geo-location button  |
-||4. The app will enable the Geo-location and add the Geo-location as information for the record | 
-|**Exceptions**||
-||0.1 The app cannot access the GPS location tracker |
-||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
-|**Constraints**||
-
-
-
-
