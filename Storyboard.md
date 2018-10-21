@@ -1,6 +1,6 @@
 # Storyboard
 Click and drag the new image to a new tab for best resolution or check out the PDF file at https://drive.google.com/open?id=1lZEh-yE1uCTnTp983dSToSkjQ_-9Idax
-![](https://imgur.com/zWq3yAx.png)
+![](https://imgur.com/uRRQQ04.png)
 
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
 # Login
