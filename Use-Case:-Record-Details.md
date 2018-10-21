@@ -1,6 +1,6 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| View All Records|
+| **Title**| View All Record|
 | **Actors**| Patient, Care Provider|
 | **Description/Goal** | Allow the user to view all the records for a given problem|
 | **Pre-condition**| The user must be logged in and the app must be running|
@@ -57,23 +57,3 @@
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
 |**Constraints**||
-
-| ID| Use Case 4|
-| :--- | --- |
-| **Title**| Add Body Location to Record|
-| **Actors**| Patient|
-| **Description/Goal** | Allow the user to add a body location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, and the user must have set up body location photos|
-| **Post-condition**| The record will contain the Geo-location|
-|**Basic Flow**||
-||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a body location button |
-||3. The user clicks the body location button  |
-||4. The app allows the user to select a body location photo (front or back) |
-||5. The user selects a body location photo|
-||6. The app displays the selected body location photo and allows the user to touch and select a body location|
-||7. The user touches a body location|
-||8. The app adds the location to the record and displays the add record screen again|
-|**Exceptions**||
-|**Constraints**||
-
