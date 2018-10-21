@@ -1,20 +1,20 @@
 | ID| Use Case 1|
 | :--- | --- |
 | **Title**| View All Records|
-| **Actors**| Patient|
+| **Actors**| Patient, Care Provider|
 | **Description/Goal** | Allow the user to view all the records for a given problem|
 | **Pre-condition**| The user must be logged in and the app must be running|
-| **Post-condition**| The list of records to a problem will be displayed as a list|
+| **Post-condition**| The list of records to a problem will be displayed as a list, where each displays the title, description, and photo|
 |**Basic Flow**||
-||1. On any page the user will click on the list icon (leftmost icon) on the bottom bar |
-||2. The app will display a list of problems |
-||3. The user will click on a problem that contains the record they are looking for |
-||4. The app will display the list of all records pertaining to the clicked problem | 
+||1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar |
+||2. The app displays a list of problems |
+||3. The user clicks on a problem that contains the record(s) they wish to view|
+||4. The app displays the list of all records pertaining to the clicked problem, and shows the title, description, and photo for each record| 
 |**Exceptions**||
 ||2.1 The user does not have any problems |
-||2.1.1 The app will display that the user does not have any problems |
-||4.1 The user does not have any records pertaining to that problem |
-||4.1.1 The app will display that the user does not have any records pertaining to the clicked problem and will prompt the user to create a record |
+||2.1.1 The app displays an empty problem list and indicates that the user does not have any problems |
+||4.1 The user does not have any records pertaining to the selected problem |
+||4.1.1 The app displays that the user does not have any records pertaining to the clicked problem and will prompt the user to create a record |
 |**Constraints**||
 ||1. The user must have a problem |
 ||2. The user must have a record in that problem |
