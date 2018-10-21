@@ -9,6 +9,7 @@
     * [Offline Behavior](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Offline-Behavior)
     * [Photographs](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Photographs)
     * [Geolocation and Maps](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Geolocation-and-Maps)
+    * [Body-locations](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Use-Case:-Body-locations)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * [User Storyboard](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Storyboard)
 * [User Stories](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories)
