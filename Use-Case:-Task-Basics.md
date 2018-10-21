@@ -13,9 +13,9 @@
 ||5. The user presses the "CREATE" button|
 ||6. The app saves the problem and returns to the 'Problems' view |
 | **Exceptions** ||
-|| 5.1.0 The user has entered a title which is > 30 characters|
+|| 5.1 The user has entered a title which is > 30 characters|
 || 5.1.1 The app informs the user that their title is too long and returns to step 2|
-|| 5.2.0 The user has entered a description which is > 300 characters|
+|| 5.2 The user has entered a description which is > 300 characters|
 || 5.2.1 The app informs the user that their description is too long and returns to step 2|
 |**Constraints**||
 | |1. The problem title input must be <= 30 characters  |
@@ -31,7 +31,7 @@
 | **Post-condition** | The record will be saved to its respective problem|
 |**Basic Flow**||
 ||1. The user clicks the problem view button|
-||2. The app displays the problem view screen|
+||2. The app displays the "Problems" view screen|
 ||3. The user selects the problem they want to which they want to add a record|
 ||4. The app displays the problem adding screen, with the option to add a title, comment, geo-location, body location, and photo.
 ||3. The user can input a title|
@@ -42,7 +42,7 @@
 ||8. The user presses the "CREATE" button to save the record|
 ||9. The app saves the new problem record and returns to the 'Problems' view|
 | **Exceptions** ||
-|| 8.1.0 The user has entered a title which is > 30 characters|
+|| 8.1 The user has entered a title which is > 30 characters|
 || 8.1.1 The app informs the user that their title is too long and returns to step 2|
 | **Constraints** |N/A|
 |**Related Requirements**||
@@ -51,14 +51,14 @@
 | :--- | --- |
 | **Title**| Browse Problems|
 | **Actor** | Patient |
-| **Description/Goal** | The patient/user wants to view a list of their problems, each problem will include a title, date and number of records associated with the problem|
+| **Description/Goal** | The patient/user wants to view a list of their problems, each problem will include a title, date started, and number of records associated with the problem|
 | **Pre-condition**| The patient/user must be logged into the app|
 | **Post-condition** | N/A |
 |**Basic Flow**||
 ||1. The user clicks the problem view button|
-||2. The app displays the problem view screen and presents the user with a list of their problems, including title, date, and number of records associated with the problem |
+||2. The app displays the "Problems" view screen and presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
 | **Exceptions** ||
-||2.1.0 The user has not created any problems beforehand|
+||2.1 The user has not created any problems beforehand|
 ||2.1.1 The app displays an empty page with no problems|
 | **Constraints** |N/A|
 
@@ -68,37 +68,42 @@
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user would like to delete a problem|
 | **Pre-condition**| The patient/user must have created a problem|
-| **Post-condition** | The problem will not be shown in the list of 'Problems' view and will be deleted from storage|
+| **Post-condition** | The problem will not be shown in the list of "Problems" view and will be deleted from storage|
 | **Basic Flow**||
-||1. The user will navigate to the 'Problems' view|
-||2. The user will click on the problem they would like to delete |
-||3. The user will be prompted with "Are you sure you would like to delete this problem?" |
-||4. If the user presses 'Yes', the problem will be deleted |
-||5. The user will be returned to the 'Problems' view|
-| **Exceptions** | N/A|
+||1. The user clicks the problem view button|
+||2. The app displays the "Problems" view screen|
+||3. The user selects the problem they would like to delete |
+||4. The app displays a prompt to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No" |
+||5. The user presses "Yes" |
+||6. The app deletes the selected problem from storage and displays the "Problems" view. The deleted problem is not displayed.|
+| **Exceptions** | |
+||4.1 The user presses "No" when prompted|
+||4.1.1 The app does not delete the selected problem and returns to step 2|
 | **Constraints** |N/A|
 |**Related Requirements**||
 
 | ID| Use Case 5|
 | :--- | --- |
-| **Title**| Edit a problem|
+| **Title**| Edit Problem|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user would like to edit an existing problem|
-| **Pre-condition**| There must be > 0 problems|
+| **Pre-condition**| The user must have created at least one problem beforehand |
 | **Post-condition** | The edited problem will be saved and display the new edits |
 |**Basic Flow**||
-||1. The user will navigate to the 'Problems' view|
-||2. The user will click on the problem they would like to edit|
-||3. The user will click on the 'Edit' button|
-||4. The user will make their edits |
-||5. The user will press 'Save' once they are finished editing their problem|
+||1. The user clicks the problem view button|
+||2. The app displays the "Problems" view screen|
+||3. The user selects the problem they would like to edit by clicking the "Edit" button|
+||4. The app displays the Edit view allowing the user to edit the title, description, or date started of a problem.| 
+||5. The user modifies the title, date, and description |
+||6. The user presses 'Save' once they are finished editing their problem|
+||7. The app returns the user to the "Problems" view 
 | **Exceptions** | |
-||4.1 The user edited the Title field with more than 30 characters, or left it null |
-||4.1.1 The user will notified that their input is incorrectly formatted|
-||4.2 The user edited the Description field with more than 300 character, or left it null|
-||4.2.1 The user will be notified that their input is incorrectly formatted |
-||4.3 The user left at least one of Title/Description/Date empty|
-||4.3.1 The user will be notified that the inputs cannot be left empty|
+||6.1 The user edits the Title field with a title that has more than 30 characters|
+||6.1.1 The app notifies the user that the title is too long|
+||6.2 The user edits the Description field with a description that has more than 300 characters|
+||6.2.1 The app notifies the user that their description is too long|
+||6.3 The user left at least one of Title/Description/Date Started empty|
+||6.3.1 The user will be notified that the inputs cannot be left empty|
 | **Constraints** ||
 ||1. Title/Description/Date cannot be empty|
 ||2. Title must be no more than 30 characters|
