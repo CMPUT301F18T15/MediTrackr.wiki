@@ -12,8 +12,8 @@
 |Medicine| The science and art dealing with the maintenance of health and the prevention, alleviation, or cure of disease|
 |Diagnosis|The art or act of identifying a disease from its signs and symptoms|
 |Treatment|The management and care of a patient|
-|Disease| a condition that impairs normal functioning and is typically manifested by distinguishing signs and symptoms|
-|Injury| physical trauma, or damage to the body caused by an external force |
+|Disease| A condition that impairs normal functioning and is typically manifested by distinguishing signs and symptoms|
+|Injury| Physical trauma, or damage to the body caused by an external force |
 |Patient| A person receiving or registered to receive medical treatment, the primary user of the app| 
 |Care Provider| A person who assists in preventing, identifying, or treating medical conditions for one or more patients|
 |Problem| An injury, disease, or medical condition for which the patient is currently being treated by a care provider |
