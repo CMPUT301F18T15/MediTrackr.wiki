@@ -54,3 +54,7 @@ A user can view their profile and edit it through clicking the User icon on the 
 # View geo-location record
 
 ![](https://i.imgur.com/7UrQcyj.png?1)
+
+# Slideshow
+
+![](https://i.imgur.com/spXSIDI.png?1)
