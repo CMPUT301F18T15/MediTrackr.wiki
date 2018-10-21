@@ -1,6 +1,6 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| View All Record|
+| **Title**| View All Records|
 | **Actors**| Patient, Care Provider|
 | **Description/Goal** | Allow the user to view all the records for a given problem|
 | **Pre-condition**| The user must be logged in and the app must be running|
@@ -56,4 +56,25 @@
 |**Exceptions**||
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
+|**Constraints**||
+
+| ID| Use Case 4|
+| :--- | --- |
+| **Title**| Add Body Location to Record|
+| **Actors**| Patient|
+| **Description/Goal** | Allow the user to add a body location to the record|
+| **Pre-condition**| The user must be logged in, the app must be running, the user must have edited |
+| **Post-condition**| The record will contain the Geo-location|
+|**Basic Flow**||
+||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
+||2. The app displays the add record page, which contains a body location button |
+||3. The user clicks the body location button |
+||4. The app allows the user to select a body location photo (front or back) which they have previously uploaded |
+||5. The user selects a body location photo|
+||6. The app displays the selected body location photo |
+||7. The user touches a desired spot on the location photo |
+||8. The app converts the touch into a body location based on the part of the body selected, and returns to the add record screen. The selected body location is displayed in the record.| 
+|**Exceptions**||
+||4.1 The user has not previously uploaded a body location photo|
+||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
 |**Constraints**||
