@@ -14,6 +14,7 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * [User Storyboard](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Storyboard)
 * [User Stories](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories)
+* [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
 
 ## Project Part 3
 
