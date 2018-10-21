@@ -1,6 +1,6 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| Add a problem |
+| **Title**| Add Problem |
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to log a problem |
 | **Pre-condition**| The patient/user must be logged into the app|
@@ -24,7 +24,7 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Add a record to a problem |
+| **Title**| Add Record to Problem |
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to add a record to a problem, which could contain a geo-location, body location, photos, title and comments|
 | **Pre-condition**| The patient/user must be logged into the app and have created problem already|
@@ -49,24 +49,26 @@
 
 | ID| Use Case 3|
 | :--- | --- |
-| **Title**| Browse problems|
+| **Title**| Browse Problems|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to view a list of their problems, each problem will include a title, date and number of records associated with the problem|
-| **Pre-condition**| The patient/user must have created a problem beforehand|
+| **Pre-condition**| The patient/user must be logged into the app|
 | **Post-condition** | N/A |
 |**Basic Flow**||
-||1. The user will navigate to the problems view|
-||2. The user will be presented with a recycler view of their problems |
-| **Exceptions** |N/A|
+||1. The user clicks the problem view button|
+||2. The app displays the problem view screen and presents the user with a list of their problems, including title, date, and number of records associated with the problem |
+| **Exceptions** ||
+||2.1.0 The user has not created any problems beforehand|
+||2.1.1 The app displays an empty page with no problems|
 | **Constraints** |N/A|
 
 | ID| Use Case 4|
 | :--- | --- |
-| **Title**| Delete a problem|
+| **Title**| Delete Problem|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user would like to delete a problem|
 | **Pre-condition**| The patient/user must have created a problem|
-| **Post-condition** | The problem will not be shown in the list of 'Problems' view|
+| **Post-condition** | The problem will not be shown in the list of 'Problems' view and will be deleted from storage|
 | **Basic Flow**||
 ||1. The user will navigate to the 'Problems' view|
 ||2. The user will click on the problem they would like to delete |
