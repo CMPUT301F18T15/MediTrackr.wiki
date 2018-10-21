@@ -6,14 +6,17 @@
 | **Pre-condition**| The patient/user must be logged into the app|
 | **Post-condition** | The patient will be able to view, edit and delete the problem, as well as add further records to the problem (progression) |
 | **Basic Flow** ||
-||1. The user will press the camera input which will prompt a new page |
-||2. The user will input the title of the problem|
-||3. The user will input a description|
-||4. The user will press on the "CREATE" button which will save problem|
-||5. The application will return to the 'Problems' view |
+||1. The user presses the camera input button|
+||2. The app displays a new page where input text boxes for "Title" and "Problem Description" are displayed|
+||3. The user inputs the title of the problem|
+||4. The user inputs a description of the problem|
+||5. The user presses the "CREATE" button|
+||6. The app saves the problem and returns to the 'Problems' view |
 | **Exceptions** | N/A|
-|| 2.1 The user enters an input which is > 30 characters|
-|| 4.1 The user enters an input which is > 300 characters|
+|| 5.1.0 The user has entered an input which is > 30 characters|
+|| 5.1.1 The app informs the user that their title is too long and returns to step 2|
+|| 5.2.0 The user has entered a description which is > 300 characters|
+|| 5.2.1 The app informs the user that their description is too long and returns to step 2|
 |**Constraints**||
 | |1. The problem title input must be <= 30 characters  |
 || 2. The description must be <= 300 characters|
@@ -27,8 +30,10 @@
 | **Pre-condition**| The patient/user must be logged into the app and have created problem already|
 | **Post-condition** | The record will be saved to its respective problem|
 |**Basic Flow**||
-||1. The user will navigate to the problems view|
-||2. The user will press on the problem they want to add record too|
+||1. The user clicks the problem view button|
+||2. The app displays the problem view screen|
+||3. The user selects the problem they want to which they want to add a record|
+||4. The app displays the problem adding screen, with the option to add a title, comment, geo-location, body location, and photo.
 ||3. The user can input a title|
 ||4. The user can input a comment|
 ||5. The user can input a geo-location |
