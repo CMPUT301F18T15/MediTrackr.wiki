@@ -4,10 +4,10 @@
 | **Actors** | Care provider |
 | **Description/Goal** | The care provider wants to view a list of patients they are assigned to|
 | **Trigger** | The care provider clicks on the list icon in their profile page|
-| **Pre-condition** | The app must be running and opened|
+| **Pre-condition** | The user must be logged in and the app must be running|
 | **Post-condition** | The app displays a list of patients the care provider is currently assigned to|
 |**Basic Flow**||
-||1. The user will navigate to the list icon and press it |
+||1. The user will navigate to the list icon on the main page's bottom bar and click it |
 ||2. The app will display the scroll list of patients the care provider is currently assigned to | 
 |**Exceptions**||
 ||4.2 The user has yet to be assigned to a patient |
