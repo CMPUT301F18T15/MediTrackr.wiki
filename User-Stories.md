@@ -6,7 +6,6 @@
 * [Searching](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#searching)
 * [Patient Assigned](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#patient-assigned)
 * [Offline Behaviour](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#offline-behaviour)
-* [Photographs](https://github.com/CMPUT301F18T26/iCare/wiki/User-Stories#photographs-)
 * [Geolocation and Maps](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#geolocation-and-maps)
 * [Body-locations](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#body-locations)
 
