@@ -11,5 +11,5 @@
 |Care Provider| A person who assists in preventing, identifying, or treating medical conditions|
 
 # Information Sources
-Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018
-Definition of Care Provider, https://www.thefreedictionary.com/health+care+provider, Last Accessed: Oct 20, 2018
+Definition of Patient (noun), https://en.oxforddictionaries.com/definition/patient, Last Accessed: Oct 20, 2018   
+Definition of Care Provider, https://www.thefreedictionary.com/health+care+provider, Last Accessed: Oct 20, 2018   
