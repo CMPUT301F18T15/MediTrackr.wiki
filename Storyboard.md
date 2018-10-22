@@ -43,13 +43,18 @@ To add a record to the problem, the user will:
     4. Geo-location (optional)
     5. Body location (optional)
     6. Photo (optional)
-5. Return to records page
+
 
 ![](https://i.imgur.com/MSBzrP6.png?1)
 ![](https://i.imgur.com/AgKqwOO.png?1)
 ![](https://i.imgur.com/rCRMGwe.png?1)
 ![](https://i.imgur.com/6qRvvKv.png?1)
 
+Attach a Photo
+1. Click on the 'Image' Icon
+2. Take your photo
+
+![](https://i.imgur.com/bjJVhof.png?1)
 
 # Edit a Record
 
@@ -69,8 +74,8 @@ To edit a record the user will do the following:
 
 ![](https://i.imgur.com/MSBzrP6.png?1)
 ![](https://i.imgur.com/AgKqwOO.png?1)
-![](https://i.imgur.com/rCRMGwe.png?1)
 ![](https://i.imgur.com/s4snnAa.png?1)
+![](https://i.imgur.com/6qRvvKv.png?1)
 
 # View Profile
 A user can view or edit their own profile
@@ -106,7 +111,6 @@ The doctor would like to add a patient
 ![](https://i.imgur.com/dAeyNZJ.png?1)
 ![](https://i.imgur.com/qv7bIqb.png?1)
 ![](https://i.imgur.com/HwM4WuP.png?1)
-![](https://i.imgur.com/dAeyNZJ.png?1)
 
 # View a patient
 View a patient
@@ -119,13 +123,31 @@ The doctor would like to view a patient
 ![](https://i.imgur.com/9HwsJyF.png?1)
 
 # View body-location image
+The user would like to view a body-location image
+1. Navigate to the records page through search
+2. Click on the problem/record you would like to view
 
-![](https://i.imgur.com/Krd9ft9.png?1.png)
+![](https://i.imgur.com/Lgcl2tc.png?1)
+![](https://i.imgur.com/WWqICqx.png?1)
 
 # View geo-location record
+The user would like to view a geo-location
+1. Click on the map icon in to navigation bar
+2. Type in what you would like to search for
+    1. Problem
+    2. Record
+3. Click on whichever record/problem you would like to view the geo-location
 
 ![](https://i.imgur.com/7UrQcyj.png?1)
 
 # Slideshow
+The user would like to view a slideshow of all the images
+1. As a patient, click the left most icon on the bottom navigation bar
+2. Click on the problem you would like to view
+3. Click the records 'image' icon you would like to view
+4. Slide through the images by tapping right or left
+    1. The progress bar shows which image you're on
 
-![](https://i.imgur.com/spXSIDI.png?1)
+![](https://i.imgur.com/weEt6em.png?1)
+![](https://i.imgur.com/6qRvvKv.png?1)
+![](https://i.imgur.com/7XIHzb3.png?1)
