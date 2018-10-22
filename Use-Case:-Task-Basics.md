@@ -60,7 +60,7 @@
 | **Constraints** |N/A|
 |**Related Requirements**||
 
-| ID| Use Case 5|
+| ID| Use Case 4|
 | :--- | --- |
 | **Title**| Edit Problem|
 | **Actor** | Patient |
