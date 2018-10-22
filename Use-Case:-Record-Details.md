@@ -19,6 +19,7 @@
 |**Constraints**||
 ||1. The user must have a problem |
 ||2. The user must have a record in that problem |
+|**Related Requirements**|US 02.01.01|
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -45,6 +46,7 @@
 || 8.1.1 The app informs the user that their title is too long and returns to step 7|
 |**Constraints**||
 ||1. The user must have at least one problem |
+|**Related Requirements**|US 01.05.01, US 02.02.01, US 02.05.01, US 02.06.01, US 02.08.01 |
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -63,6 +65,7 @@
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
 |**Constraints**||
+|**Related Requirements**|US 02.03.01|
 
 | ID| Use Case 4|
 | :--- | --- |
@@ -85,6 +88,7 @@
 ||4.1 The user has not previously uploaded a body location photo|
 ||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
 |**Constraints**||
+|**Related Requirements|US 02.04.01 |
 
 | ID| Use Case 5|
 | :--- | --- |
@@ -107,6 +111,7 @@
 ||10. The app saves the reminder schedule and returns to step 2|
 |**Exceptions**||
 |**Constraints**||
+|**Related Requirements|US 02.09.01 |
 
 | ID| Use Case 6|
 | :--- | --- |
@@ -151,6 +156,7 @@
 || 4.1 The selected patient does not have any problems |
 || 4.1.1 The app displays a message indicating that this patient has yet to add a problem |
 |**Constraints**||
+|**Related Requirements**|US 02.07.01|
 
 | ID| Use Case 8|
 | :--- | --- |
@@ -177,5 +183,4 @@
 || 8.1 The current photo is the previous photo in the order |
 || 8.1.1 There is no previous photo, so the app does nothing  |
 |**Constraints**||
-
-
+|**Related Requirements**|US 02.10.01|
