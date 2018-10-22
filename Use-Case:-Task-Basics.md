@@ -25,32 +25,6 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Add Record to Problem |
-| **Actor** | Patient |
-| **Description/Goal** | The patient/user wants to add a record to a problem, which could contain a geo-location, body location, photos, title and comments|
-| **Trigger** | The user will click on a problem from a list of problems|
-| **Pre-condition**| The patient/user must be logged into the app and have created problem already|
-| **Post-condition** | The record will be saved to its respective problem|
-|**Basic Flow**||
-||1. The user clicks the problem view button|
-||2. The app displays the "Problems" view screen|
-||3. The user selects the problem they want to which they want to add a record|
-||4. The app displays the problem adding screen, with the option to add a title, comment, geo-location, body location, and photo.
-||3. The user can input a title|
-||4. The user can input a comment|
-||5. The user can input a geo-location |
-||6. The user can input a body location|
-||7. The user can input a photo|
-||8. The user presses the "CREATE" button to save the record|
-||9. The app saves the new problem record and returns to the 'Problems' view|
-| **Exceptions** ||
-|| 8.1 The user has entered a title which is > 30 characters|
-|| 8.1.1 The app informs the user that their title is too long and returns to step 2|
-| **Constraints** |N/A|
-|**Related Requirements**||
-
-| ID| Use Case 3|
-| :--- | --- |
 | **Title**| Browse Problems|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user wants to view a list of their problems, each problem will include a title, date started, and number of records associated with the problem|
@@ -65,7 +39,7 @@
 ||2.1.1 The app displays an empty page with no problems|
 | **Constraints** |N/A|
 
-| ID| Use Case 4|
+| ID| Use Case 3|
 | :--- | --- |
 | **Title**| Delete Problem|
 | **Actor** | Patient |
