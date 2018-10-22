@@ -1,6 +1,6 @@
 # Storyboard - Care Provider
 
-![](https://imgur.com/loFrRVz.png)
+![](https://imgur.com/8Rwuu61.png)
 
 # Storyboard - Patient
 
@@ -124,7 +124,7 @@ The doctor would like to view a patient
 2. Click on a patient
 
 ![](https://i.imgur.com/dAeyNZJ.png?1)
-![](https://i.imgur.com/9HwsJyF.png?1)
+![](https://imgur.com/J0kz2TW.png)
 
 # View body-location image
 The user would like to view a body-location image
@@ -136,12 +136,13 @@ The user would like to view a body-location image
 
 # View geo-location record
 The user would like to view a geo-location
-1. Click on the map icon in to navigation bar
-2. Type in what you would like to search for
-    1. Problem
-    2. Record
-3. Click on whichever record/problem you would like to view the geo-location
+1. Click the left most icon
+2. Click which problem you would like to view
+3. Click which record you would like to view
+4. Click the 'pin' icon
 
+![](https://i.imgur.com/weEt6em.png?1)
+![](https://i.imgur.com/6qRvvKv.png?1)
 ![](https://i.imgur.com/7UrQcyj.png?1)
 
 # Slideshow
