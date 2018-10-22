@@ -14,7 +14,7 @@
 ||2.1.1 The app displays an empty patient list with a message indicating that no patients have been added yet|
 |**Constraints**||
 ||1. The care provider must have at least one patient, or no patients will be displayed|
-|**Related Requirements**||
+|**Related Requirements**|US 07.01.01 |
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -38,7 +38,7 @@
 ||4.1.1 The app will display a message to the user indicating that their selected ID is invalid|
 |**Constraints**||
 ||1. The user ID must be valid and belong to a patient|
-|**Related Requirements**||
+|**Related Requirements**|US 07.01.02|
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -55,4 +55,4 @@
 ||2.1 The selected patient has not created any problems beforehand|
 ||2.1.1 The app displays an empty page with no problems|
 |**Constraints**||
-|**Related Requirements**||
+|**Related Requirements**|US 07.01.03|
