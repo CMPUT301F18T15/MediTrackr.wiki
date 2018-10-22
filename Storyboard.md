@@ -1,10 +1,10 @@
 # Storyboard - Care Provider
 
-![](https://imgur.com/8Rwuu61.png)
+![](https://imgur.com/blItvHc.png)
 
 # Storyboard - Patient
 
-![](https://imgur.com/MnMY6Uo.png)
+![](https://imgur.com/CVCr8c7.png)
 
 
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
@@ -131,7 +131,8 @@ The user would like to view a body-location image
 1. Navigate to the records page through search
 2. Click on the problem/record you would like to view
 
-![](https://i.imgur.com/Lgcl2tc.png?1)
+![](https://i.imgur.com/weEt6em.png?1)
+![](https://i.imgur.com/6qRvvKv.png?1)
 ![](https://i.imgur.com/WWqICqx.png?1)
 
 # View geo-location record
@@ -161,8 +162,12 @@ The user would like to view a slideshow of all the images
 The user would like to search for specific information
 
 1. The user will click the magnifying glass in the navigation bar
-2. The user will type in keywords
-    1. Keywords related to Records
-    2. Keywords related to Problems
+2. The user will select what to search for
+    1. Record
+    2. Problems
+3. The user will further select either
+    1. geo-location
+    2. body-location
+4. The user will type in a keyword to search for
 
-![](https://i.imgur.com/Lgcl2tc.png?1)
+![](https://imgur.com/VLXYHeS.png)
