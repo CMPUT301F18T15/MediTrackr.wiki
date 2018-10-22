@@ -9,25 +9,25 @@
 |**Basic Flow**||
 ||1. The app displays the starting screen|
 ||2. The user presses the 'MediTrackr' icon|
-||3. The app prompts the user to "Sign Up"|
-||4. The user presses "Sign Up"|
+||3. The app displays the log in page|
+||4. The user presses "Sign Up" below the input text box|
 ||5. The app displays the profile creation page|
-||6. The user enters their desired user ID |
+||6. The user enters their desired username ID |
 ||7. The app verifies that the ID is not taken and indicates this with a green checkmark next to the user ID |
-||8. The user inputs their email|
-||9. The user inputs their phone number|
+||8. The user inputs their phone number|
+||9. The user inputs their email address|
 ||10. The user selects the 'Patient' icon to specify that they are a patient|
-||11. The user presses the 'CREATE' button to save their changes|
+||11. The user presses the 'CREATE ACCOUNT' button to save their changes|
 ||12. The app displays the home page of the app|
 |**Exceptions**||
 ||6.1 The user inputs a user ID less than 8 characters |
 ||6.1.1 The application informs the user that the ID must be contain at least 8 characters |
 ||7.1 The ID they have chosen is not unique|
 ||7.1.1 The user will be notified that their proposed ID is not available |
-||8.1 The user left the email input blank|
-||8.1.1 The user will be notified to enter an email|
-||9.1 The user left the phone number input blank|
-||9.1.1 The user will be notified to enter their phone number|
+||8.1 The user left the phone number input blank|
+||8.1.1 The user will be notified to enter a phone number|
+||9.1 The user left the email address input blank|
+||9.1.1 The user will be notified to enter their email address|
 |**Constraints**||
 ||1. The user ID must contain at least 8 characters |
 ||2. The user ID must be unique|
@@ -43,15 +43,15 @@
 | **Pre-condition**| The user must be logged in and the app must be running |
 | **Post-condition** | The user's profile will be updated to their edited information|
 |**Basic Flow**||
-||1. The user presses the 'Profile' view button |
-||2. The app displays the Profile view with the user's 
-||2. The user will press 'Edit' button|
-||3. The user will be able to an 'Edit Contact' screen and will be able edit either their email or phone number  |
-||4. The user will press the 'Save' button once they're finished editing |
-||5. The contact information will be updated and saved in the database|
+||1. The user presses the 'Profile' view button in the bottom bar |
+||2. The app displays the User Profile page with the user's information |
+||3. The user will press 'Edit' button|
+||4. The app will display an 'Edit Profile' screen |
+||5. The user will be able to change their email and/or phone number then press the 'Save' button once they're finished editing |
+||6. The app will update and save the contact information in the database|
 |**Exceptions**||
-||4.1 The user inputs an email or phone number that is blank |
-||4.1.1 The user will be notified that they left an email, phone number or both blank|
+||6.1 The user inputs an email or phone number that is blank |
+||6.1.1 The user will be notified that they left an email, phone number or both blank|
 |**Constraints**||
 ||1. The user must input a telephone number and email|
 |**Related Requirements**||
