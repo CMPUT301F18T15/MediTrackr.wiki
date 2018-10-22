@@ -1,29 +1,24 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| Add a problem while Offline|
+| **Title**| Add Problem While Offline|
 | **Actor** | Patient |
-| **Description/Goal** | The patient/user wants to log a problem while offline|
+| **Trigger**| The user follows the steps 1-5 from Task Basics: User Task 1 (Add Problem) while offline |
+| **Description/Goal** | The patient/user wants to add a problem while offline|
 | **Pre-condition**| The patient/user must be logged into the app in an offline mode|
 | **Post-condition** | The patient will be able to view, edit and delete the problem, as well as add further records to the problem (progression) and when the user comes back online all off the added problems will be added to the data base |
 | **Basic Flow** ||
-||1. The user will press the camera input which will prompt a new page |
-||2. The user will input the title of the problem|
-||3. The user will input a description|
-||4. The user will press on the "CREATE" button which will save problem|
-||5. The application will save all of this data as a temporary problem| 
-||6. The application will return to the 'Problems' view |
-||7. Once back online upload it into the database and delete the temporary problem|
+||1. The user follows the steps 1-5 from Task Basics: User Task 1 (Add Problem) but the app is offline|
+||2. The app saves the data locally to a file because no network is available|
+||3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks)|
+||4. Once online, the app updates the database with the newly added problem|
 | **Exceptions** | N/A|
-|| 2.1 The user enters an input which is > 30 characters|
-|| 4.1 The user enters an input which is > 300 characters|
-|**Constraints**||
-| |1. The problem title input must be <= 30 characters  |
-|| 2. The description must be <= 300 characters|
+||2.1 The local file is corrupted|
+||2.1.1 The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption|
 |**Related Requirements**||
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Delete a problem while offline|
+| **Title**| Delete Problem While Offline|
 | **Actor** | Patient |
 | **Description/Goal** | The patient/user would like to delete a problem|
 | **Pre-condition**| The patient/user must have created a problem|
