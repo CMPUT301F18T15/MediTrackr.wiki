@@ -1,14 +1,14 @@
 # Storyboard
 Click and drag the new image to a new tab for best resolution or check out the PDF file at https://drive.google.com/open?id=1lZEh-yE1uCTnTp983dSToSkjQ_-9Idax
 ![](https://imgur.com/uRRQQ04.png)
-
+thinking?
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
 # Login
 The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button
 
 ![](https://imgur.com/Y4Rc2lh.png)                        ![](https://imgur.com/zaESg37.png) 
 
-thinking
+
 # Add a problem
 The user will press the camera button which will prompt them with the following
 
