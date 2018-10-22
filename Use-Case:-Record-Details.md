@@ -119,9 +119,23 @@
 | :--- | --- |
 | **Title**| Add Comment to Patient's Problem|
 | **Actors**| Care Provider|
-| **Description/Goal** | |
-| **Pre-condition**| |
-| **Post-condition**| |
+| **Description/Goal** |The care provider wants to add new comment records to a problem for a given patient|
+| **Pre-condition**| The care provider is logged into the app, the app is running, the care provider has at least one patient|
+| **Post-condition**| The care provider adds a comment record to a problem |
 |**Basic Flow**||
+||1. The care provider selects a button to view their patients|
+||2. The app displays a list of the patients of the care provider|
+||3. The care provider selects a patient|
+||4. The app displays a list of the problems of that patient|
+||5. The care provider selects a problem belonging to the patient selected|
+||6. The app displays a list of the problem's records|
+||7. The care provider selects the Add Record button|
+||8. The app computes the current timestamp and stores it in the record. Then the app displays an edit screen allowing the care provider to input a new comment|
+||9. The care provider adds a new comment and presses "CREATE"|
+||10. The app saves the comment record to the selected problem and returns to step 6 where the new comment record is now displayed|
 |**Exceptions**||
+|| 2.1 The care provider does not have any patients |
+|| 2.1.1 The app displays an empty patient list and displays a message indicating that there are no patients yet |
+|| 4.1 The selected patient does not have any problems |
+|| 4.1.1 The app displays a message indicating that this patient has yet to add a problem |
 |**Constraints**||
