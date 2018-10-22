@@ -1,15 +1,17 @@
 | ID| Use Case 1|
 | :--- | --- |
 | **Title**| View Patients|
-| **Actor** | Care Provider|
+| **Actor** | Care provider|
 | **Description/Goal** | The care provider would like to view a list of their patients|
-| **Trigger** | The user will click on the list patients button|
-| **Pre-condition**| The care provider must have at least one patient assigned to them |
+| **Trigger** | The user clicks on the List Patients button|
+| **Pre-condition**| The user is logged in as a care provider and the app is running |
 | **Post-condition** | The care provider will return to a list of their patients|
 |**Basic Flow**||
-||1. The care provider will navigate to the 'Patients' view |
-||2. The care provider will be shown a list of their patients|
+||1. The care provider clicks the button to navigate to their 'Patients' view |
+||2. The app displays a scrollable list of the care provider's patients|
 |**Exceptions**||
+||2.1 The care provider has no patients|
+||2.1.1 The app displays an empty patient list with a message indicating that no patients have been added yet|
 |**Constraints**||
 ||1. The care provider must have at least one patient, or no patients will be displayed|
 |**Related Requirements**||
@@ -18,27 +20,28 @@
 | :--- | --- |
 | **Title**| Add Patient|
 | **Actor** | Care Provider |
-| **Description/Goal** | The care provider wants to add a patient they are assigned too|
-| **Trigger** | The user will click on the 'Add Patient' button in the list patients view|
-| **Pre-condition**| The care provider will press the 'Add Patient' button |
+| **Description/Goal** | The care provider wants to add a patient they are assigned to|
+| **Trigger** | The user selects the 'Add Patient' button in the list patients view|
+| **Pre-condition**| The user is logged in as a care provider and the app is running |
 | **Post-condition** | The patient will be added to the care provider list of patients they are assigned too|
 |**Basic Flow**||
-||1. The care provider will navigate to the 'Patients List' view|
-||2. The care provider will press 'Add Patient' button|
-||3. The care provider will input the user ID they would like to add |
-||4. The app will check if the user ID is a valid user|
-||5. The app will notify the patient they have been assigned a doctor|
-||6. The app will save the information and return to the 'Patients List' view|
+||1. The care provider follows the steps in Care Provider: Use Case 1 (View Patients)|
+||2. The care provider presses the 'Add Patient' button|
+||3. The app displays the Add Patient view with the option to select a patient by user ID|
+||4. The care provider inputs the user ID they would like to add and hits "ADD PATIENT" |
+||5. The app checks if the user ID is a valid user|
+||6. The app saves the patient to the care provider's patient list and notifies the patient they have been assigned a doctor|
+||7. The app returns to the 'Patients List' view|
 |**Exceptions**||
-||2.1 The user ID input is invalid or is already assigned to a care provider|
-||4.1.1 The app will display an error message|
+||4.1 The user ID input does not exist or is the ID of a care provider|
+||4.1.1 The app will display a message to the user indicating that their selected ID is invalid|
 |**Constraints**||
-||1. The user ID must be valid and must not be already assigned to a doctor|
+||1. The user ID must be valid and belong to a patient|
 |**Related Requirements**||
 
 | ID| Use Case 3|
 | :--- | --- |
-| **Title**| View a Patient's problem|
+| **Title**| View a Patient's Problems|
 | **Actor** | Care Provider|
 | **Description/Goal** | The care provider would like to view a patients problem|
 | **Trigger** | The user will click on the problems button for a patient|
