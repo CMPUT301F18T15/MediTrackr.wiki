@@ -3,6 +3,7 @@
 | **Title**| Search For Records Using General Keywords|
 | **Actors**| Patient or Care Provider|
 | **Description/Goal** | The user wants to search for a record that contains all keywords entered|
+| **Trigger** | The patient/care provider clicks on the search icon|
 | **Pre-condition**| The patient/care provider must be logged in and the app must be running|
 | **Post-condition**| The app displays the record the patient/care provider was looking for|
 |**Basic Flow**||
@@ -30,6 +31,7 @@
 | **Title**| Search For Records Using Geo-location Keywords|
 | **Actors**| Patient or Care Provider|
 | **Description/Goal** | The user wants to search for a record that contains all keywords entered|
+| **Trigger** | The patient/care provider clicks on the search icon|
 | **Pre-condition**| The patient/care provider must be logged in and the app must be running|
 | **Post-condition**| The app displays the record the patient/care provider was looking for|
 |**Basic Flow**||
