@@ -35,12 +35,15 @@ US 09.02.01 | As a patient or care provider, I want to view any attached photogr
 US 09.03.01 | As a sys admin, I want each photograph to be under 65536 bytes in size. |  |  | Unassigned |
 US 10.01.01 | As a patient, I want to specify a geo location on a map of a record. |  |  | Unassigned |
 US 10.02.01 | As a patient or provider, I want to view any geo location for a record, on a map. |  |  | Unassigned |
+
+-------------------------------------------------------------------------------------------------------------------------------------------------- Release Project Part 4
+
+| ------------- | ------------- | ------------- | ------------- | ------------- |
 US 10.03.01 | As a patient or care provider, I want to see a map of all records for a patient (that have locations). |  |  | Unassigned |
 US 11.01.01 | As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body. |  |  | Unassigned |
 US 11.02.01 | As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo. |  |  | Unassigned |
 US 11.03.01 | As a patient, I should be able to have at least 2 body location pictures. |  |  | Unassigned |
 US 11.04.01 | As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture. |  |  | Unassigned |
-
 
 -------------------------------------------------------------------------------------------------------------------------------------------------- Release Project Part 4
 | ------------- | ------------- | ------------- | ------------- | ------------- |
