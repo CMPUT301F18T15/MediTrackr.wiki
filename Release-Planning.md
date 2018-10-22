@@ -13,6 +13,9 @@ Task Basics 2 | Browse Problems | October 31|
 | Body Locations 1 | Set Body Location Photos | November 4 | 
 | Body Locations 2 | Set Body Location for Photo | November 4 | 
 | Body Locations 3 | View Body Location for Photo | November 4 | 
+| Record Details 3 | Add Geo-location to Record | November 24 | 
+| Geolocation and Maps 1 | Specify Geolocation for Record | November 25 | 
+| Geolocation and Maps 2 | View Geolocation for Record | November 25 | 
 | User Profile 1 | Create Profile | November 11 | 
 | User Profile 2 | Edit Personal Contact Information | November 11 | 
 | User Profile 3 | View User Contant Information | November 11 | 
@@ -27,9 +30,6 @@ Task Basics 2 | Browse Problems | October 31|
 | Searching 3 | Search for Records Using Body Location | November 24 |
 | Record Details 5 | Set Reminder Schedule | November 24 | 
 | Record Details 6 | Remind Patient to Take Photo | November 24 | 
-| Record Details 3 | Add Geo-location to Record | November 24 | 
-| Geolocation and Maps 1 | Specify Geolocation for Record | November 25 | 
-| Geolocation and Maps 2 | View Geolocation for Record | November 25 | 
 | Searching 2 | Search for Records Using Geo-Location Keywords | November 25 |
 | Record Details 8 | View Photo Record Slideshow | November 26 | 
 | Care Provider 1 | View Patients | November 26 | 
