@@ -140,8 +140,10 @@
 ||5. The care provider selects a problem belonging to the patient selected|
 ||6. The app displays a list of the problem's records|
 ||7. The care provider selects the record they would like to edit|
-||8. The app computes the current timestamp and stores it in the record. Then the app displays an edit record screen with a 'Doctor Comment'input text line |
-||9. The care provider adds a new comment and presses "SAVE"|
+||8. The app computes the current timestamp and stores it in the record. Then the app displays an view record screen with a 'Doctor Comment'button |
+||9. The user clicks on the 'Doctor Comment' button |
+||10. The app displays the add comment page with an input text box |
+||9. The care provider adds a new comment and presses "ADD"|
 ||10. The app saves the comment record to the selected problem and returns to step 6 where the new comment record is now displayed|
 |**Exceptions**||
 || 2.1 The care provider does not have any patients |
