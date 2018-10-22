@@ -10,15 +10,15 @@ Task Basics 2 | Browse Problems | October 31|
 | Record Details 2 | Add Record to Problem | October 31 |
 | Record Details 1 | View All Records | October 31 |
 | Record Details 4 | Add Body Location Photo to Record | November 4 |
+| Record Details 3 | Add Geo-location to Record | November 4 | 
 | Body Locations 1 | Set Body Location Photos | November 4 | 
 | Body Locations 2 | Set Body Location for Photo | November 4 | 
 | Body Locations 3 | View Body Location for Photo | November 4 | 
-| Record Details 3 | Add Geo-location to Record | November 24 | 
-| Geolocation and Maps 1 | Specify Geolocation for Record | November 25 | 
-| Geolocation and Maps 2 | View Geolocation for Record | November 25 | 
+| Geolocation and Maps 1 | Specify Geolocation for Record | November 11 | 
+| Geolocation and Maps 2 | View Geolocation for Record | November 11 | 
 | User Profile 1 | Create Profile | November 11 | 
 | User Profile 2 | Edit Personal Contact Information | November 11 | 
-| User Profile 3 | View User Contant Information | November 11 | 
+| User Profile 3 | View User Contact Information | November 11 | 
 | Searching 1 | Search for Records Using General Keywords | November 18 | 
 | Offline Behaviour 1 | Add Problem While Offline | November 18 | 
 | Offline Behaviour 2 | Delete Problem While Offline | November 18 |
