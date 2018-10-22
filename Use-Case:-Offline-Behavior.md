@@ -14,7 +14,7 @@
 | **Exceptions** | |
 ||2.1 The local file is corrupted|
 ||2.1.1 The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption|
-|**Related Requirements**||
+|**Related Requirements**|US 08.01.01|
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -31,7 +31,7 @@
 ||4. Once online, the app updates the database to remove the problem|
 | **Exceptions** | N/A|
 | **Constraints** |N/A|
-|**Related Requirements**||
+|**Related Requirements**|US 08.01.01|
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -50,4 +50,4 @@
 ||2.1 The local file is corrupted|
 ||2.1.1 The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption|
 | **Constraints** ||
-|**Related Requirements**||
+|**Related Requirements**|US 08.01.01|
