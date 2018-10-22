@@ -49,7 +49,6 @@ To add a record to the problem, the user will:
 ![](https://i.imgur.com/AgKqwOO.png?1)
 ![](https://i.imgur.com/rCRMGwe.png?1)
 ![](https://i.imgur.com/6qRvvKv.png?1)
-
 Attach a Photo
 1. Click on the 'Image' Icon
 2. Take your photo
