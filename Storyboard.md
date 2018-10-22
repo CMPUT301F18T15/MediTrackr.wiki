@@ -74,8 +74,9 @@ To edit a record the user will do the following:
 
 ![](https://i.imgur.com/MSBzrP6.png?1)
 ![](https://i.imgur.com/AgKqwOO.png?1)
-![](https://i.imgur.com/s4snnAa.png?1)
 ![](https://i.imgur.com/6qRvvKv.png?1)
+![](https://i.imgur.com/s4snnAa.png?1)
+
 
 # View Profile
 A user can view or edit their own profile
