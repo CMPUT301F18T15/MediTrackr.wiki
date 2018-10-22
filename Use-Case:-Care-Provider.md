@@ -50,7 +50,7 @@
 | **Post-condition** | Once they care provider is finished viewing a patients problem, they will be returned to the 'Patients List' view |
 |**Basic Flow**||
 ||1. After following the steps in Use Case 1, the care provider finds the patient whose problems they would like to view and clicks on the patient's name |
-||2. The app displays the "Problems" view screen and presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
+||2. The app displays the profile view screen which presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
 |**Exceptions**||
 ||2.1 The selected patient has not created any problems beforehand|
 ||2.1.1 The app displays an empty page with no problems|
