@@ -22,6 +22,7 @@
 | |1. There can be no more than 10 photos|
 || 2. Each photo must be less 65536 bytes|
 |**Related Requirements**||
+|**Related Requirements**|US 09.01.01, US 09.01.02, US 09.03.01|
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -38,3 +39,4 @@
 | **Exceptions** |N/A|
 | **Constraints** |N/A|
 |**Related Requirements**||
+|**Related Requirements**|US 09.02.01|
