@@ -4,48 +4,116 @@ Click and drag the new image to a new tab for best resolution or check out the P
 
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
 # Login
-The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button
+The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button.
+
+1. Username - The unique user ID the user will register with
+2. Phone Number - The user's phone number
+3. Email - The user's email address
 
 ![](https://imgur.com/Y4Rc2lh.png)                        ![](https://imgur.com/zaESg37.png) 
 
-will this stick
+
 # Add a problem
-The user will press the camera button which will prompt them with the following
+The user will press the camera button which will prompt them to tap either:
+1. Record
+2. Problem
+3. Input the information pertaining too the problem
+    1. Title
+    2. Date
+    3. Description
+    4. Press 'Save'
+5. Return too the 'Problems' page
 
-![](https://i.imgur.com/86yOLhd.png?1.png)
+![](https://i.imgur.com/MSBzrP6.png?1)
+![](https://i.imgur.com/USwASyV.png?1)
+![](https://i.imgur.com/AgKqwOO.png?1)
 
-Afterwards, once a problem is added, they will be shown their problems list
-
-![](https://i.imgur.com/56Tslbi.png?1.png)
 
 # Add a Record
-To add a record to the problem, the user will press which problem they would like to add a record too. A record pages will appear and they can press which problem they would like to add a record too. Afterwards they can input all the information necessary to the record. After saving the record they will 
+To add a record to the problem, the user will:
 
-![](https://i.imgur.com/86yOLhd.png?1)
-![](https://i.imgur.com/56Tslbi.png?1.png)
-![](https://imgur.com/6LWdYBj.png)
-![](https://i.imgur.com/4P7cOFZ.png?1.png)
+1. Press the camera button
+2. Press the records button
+3. Choose which problem they would like to add a record too
+4. They will input the following information
+    1. Title (optional)
+    2. Date (mandatory)
+    3. Description (optional)
+    4. Geo-location (optional)
+    5. Body location (optional)
+    6. Photo (optional)
+5. Return to records page
+
+![](https://i.imgur.com/MSBzrP6.png?1)
+![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/rCRMGwe.png?1)
+![](https://i.imgur.com/6qRvvKv.png?1)
+
 
 # Edit a Record
-![](https://i.imgur.com/86yOLhd.png?1)
-![](https://i.imgur.com/56Tslbi.png?1.png)
-![](https://imgur.com/6LWdYBj.png)
-![](https://i.imgur.com/kqsYx3U.png?1.png)
+
+To edit a record the user will do the following:
+
+1. Press the left most button on the bottom navigation bar
+2. Select the problem associated with the record
+3. Tap on whichever record they would like to edit
+4. Edit the record
+    1. Title (optional)
+    2. Date (mandatory)
+    3. Description (optional)
+    4. Geo-location (optional)
+    5. Body location (optional)
+    6. Photo (optional)
+5. Return to Records page
+
+![](https://i.imgur.com/MSBzrP6.png?1)
+![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/rCRMGwe.png?1)
+![](https://i.imgur.com/s4snnAa.png?1)
 
 # View Profile
-A user can view their profile and edit it through clicking the User icon on the navigation bar
+A user can view or edit their own profile
 
-![](https://i.imgur.com/Ry9JOSW.png?1.png)
+1. Press the right most 'User' icon on the navigation bar
+2. View Profile
+
+![](https://i.imgur.com/9xsoAX1.png?1)
+
+# Edit Profile
+
+1. Press the right most 'User' icon on the navigation bar
+2. Edit the profile
+    1. Press edit username
+    2. Press edit phone number
+    3. Press edit email
+3. Save
+
+![](https://i.imgur.com/9xsoAX1.png?1)
+![](https://i.imgur.com/ZmGGZou.png?2)
 
 # Add a Patient
+The doctor would like to add a patient
 
-![](https://i.imgur.com/ItNEaOr.png?1.png)
-![](https://i.imgur.com/MiDwtOn.png?1.png)
+1. Click the left most icon on the navigation bar
+2. Tap the "+" button
+3. Input the patient user ID
+4. Wait for 1 second
+5. Verify that is the patient
+6. Press 'Add'
+
+![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/qv7bIqb.png?1)
+![](https://i.imgur.com/HwM4WuP.png?1)
 
 # View a patient
+View a patient
+The doctor would like to view a patient
 
-![](https://i.imgur.com/nG43hNS.png?1.png)
-![](https://i.imgur.com/yI8cc37.png?1.png)
+1. Click the left most icon on the navigation bar
+2. Click on a patient
+
+![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/9HwsJyF.png?1)
 
 # View body-location image
 
