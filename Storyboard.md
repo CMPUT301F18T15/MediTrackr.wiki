@@ -118,7 +118,6 @@ The doctor would like to add a patient
 ![](https://i.imgur.com/HwM4WuP.png?1)
 
 # View a patient
-View a patient
 The doctor would like to view a patient
 
 1. Click the left most icon on the navigation bar
