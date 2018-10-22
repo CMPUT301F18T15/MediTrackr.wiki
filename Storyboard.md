@@ -124,7 +124,7 @@ The doctor would like to view a patient
 1. Click the left most icon on the navigation bar
 2. Click on a patient
 
-![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/dAeyNZJ.png?1)
 ![](https://i.imgur.com/9HwsJyF.png?1)
 
 # View body-location image
