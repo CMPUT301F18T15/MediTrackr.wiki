@@ -143,7 +143,7 @@ The user would like to view a geo-location
 
 ![](https://i.imgur.com/weEt6em.png?1)
 ![](https://i.imgur.com/6qRvvKv.png?1)
-![](https://i.imgur.com/7UrQcyj.png?1)
+![](https://i.imgur.com/fpLm71f.png?1)
 
 # Slideshow
 The user would like to view a slideshow of all the images
