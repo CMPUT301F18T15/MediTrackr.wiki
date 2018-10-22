@@ -166,8 +166,9 @@ The user would like to search for specific information
     1. Record
     2. Problems
 3. The user will further select either
-    1. geo-location
-    2. body-location
+    1. By Keyword
+    2. By Geo-location
+    3. By body-location
 4. The user will type in a keyword to search for
 
 ![](https://imgur.com/VLXYHeS.png)
