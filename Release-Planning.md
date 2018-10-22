@@ -25,8 +25,8 @@ Task Basics 2 | Browse Problems | October 31|
 | Offline Behaviour 3 | Edit Problem While Offline | November 18 |
 
 ## _Project Part 5_
-| USE CASE | TITLE | ESTIMATED COMPLETION | TASK DEVELOPER(S) |
-| ------------- | ------------- | ------------- | ------------- |
+| USE CASE | TITLE | ESTIMATED COMPLETION |
+| ------------- | ------------- | ------------- |
 | Searching 3 | Search for Records Using Body Location | November 24 |
 | Record Details 5 | Set Reminder Schedule | November 24 | 
 | Record Details 6 | Remind Patient to Take Photo | November 24 | 
