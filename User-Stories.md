@@ -83,8 +83,9 @@ All of this information was taken from Abram Hindle's user story cases for CMPUT
 
 ## Offline Behaviour
 
-US 08.01.01 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
-Photographs
+* US 08.01.01 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+
+## Photographs
 
 * US 09.01.01 As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
 
