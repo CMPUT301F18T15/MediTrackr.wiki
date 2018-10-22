@@ -22,7 +22,7 @@
 || 2. The description must be <= 300 characters|
 |**Related Requirements**||
 
-| ID| Use Case 3|
+| ID| Use Case 2|
 | :--- | --- |
 | **Title**| Browse Problems|
 | **Actor** | Patient |
@@ -37,7 +37,7 @@
 ||2.1.1 The app displays an empty page with no problems|
 | **Constraints** |N/A|
 
-| ID| Use Case 4|
+| ID| Use Case 3|
 | :--- | --- |
 | **Title**| Delete Problem|
 | **Actor** | Patient |
@@ -57,7 +57,7 @@
 | **Constraints** |N/A|
 |**Related Requirements**||
 
-| ID| Use Case 5|
+| ID| Use Case 4|
 | :--- | --- |
 | **Title**| Edit Problem|
 | **Actor** | Patient |

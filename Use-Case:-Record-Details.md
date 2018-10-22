@@ -142,3 +142,28 @@
 || 4.1 The selected patient does not have any problems |
 || 4.1.1 The app displays a message indicating that this patient has yet to add a problem |
 |**Constraints**||
+
+| ID| Use Case 8|
+| :--- | --- |
+| **Title**| View Photo Record Slideshow|
+| **Actors**| Patient|
+| **Description/Goal** |The patient would like to animate their photo records to show to their doctor|
+| **Pre-condition**| The patient is logged into the app, the app is running, the patient has at least one problem and at least one photo record to animate |
+| **Post-condition**| The patient can view and animate a slideshow of their photo records for a selected problem |
+|**Basic Flow**||
+||1. The user follows Record Details: Use Case 1 to view the records for a problem|
+||2. The app displays the problem's records to the user|
+||3. The user selects the Slideshow button|
+||4. The app switches to "Slideshow mode", displaying the first picture (ordered chronologically by timestamp)|
+||5. The user swipes to the right |
+||6. The app displays the next photo in the chronological order|
+||7. The user swipes to the left|
+||8. The app displays the previous photo in the chronological order|
+||9. The user presses "DONE" to exit the slideshow|
+||10. The app exits slideshow mode and returns to step 2|
+|**Exceptions**||
+|| 6.1 The current photo is the last photo in the order |
+|| 6.1.1 There is no next photo, so the app does nothing |
+|| 8.1 The current photo is the previous photo in the order |
+|| 8.1.1 There is no previous photo, so the app does nothing  |
+|**Constraints**||
