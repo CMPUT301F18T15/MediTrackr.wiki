@@ -32,7 +32,7 @@
 ||1. The user ID must contain at least 8 characters |
 ||2. The user ID must be unique|
 ||3. The user must input a telephone number and email|
-|**Related Requirements**||
+|**Related Requirements**|US 03.01.01, US 03.01.02, US 03.01.03 |
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -54,7 +54,7 @@
 ||6.1.1 The user will be notified that they left an email, phone number or both blank|
 |**Constraints**||
 ||1. The user must input a telephone number and email|
-|**Related Requirements**||
+|**Related Requirements**|US 03.02.01|
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -71,8 +71,7 @@
 ||4. The app returns to the previous screen|
 |**Exceptions**||
 |**Constraints**||
-|**Related Requirements**||
-
+|**Related Requirements**|US 03.03.01|
 
 
 
