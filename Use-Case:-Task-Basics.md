@@ -21,7 +21,7 @@
 |**Constraints**||
 | |1. The problem title input must be <= 30 characters  |
 || 2. The description must be <= 300 characters|
-|**Related Requirements**||
+|**Related Requirements**|US 01.01.01 US 01.01.02 US 01.01.03  |
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -38,6 +38,7 @@
 ||2.1 The user has not created any problems beforehand|
 ||2.1.1 The app displays an empty page with no problems|
 | **Constraints** |N/A|
+|**Related Requirements**|US 01.02.01 |
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -58,7 +59,7 @@
 ||4.1 The user presses "No" when prompted|
 ||4.1.1 The app does not delete the selected problem and returns to step 2|
 | **Constraints** |N/A|
-|**Related Requirements**||
+|**Related Requirements**|US 01.04.01|
 
 | ID| Use Case 4|
 | :--- | --- |
@@ -87,6 +88,5 @@
 ||1. Title/Description/Date cannot be empty|
 ||2. Title must be no more than 30 characters|
 ||3. Description must be no more than 300 characters|
-|**Related Requirements**||
-
+|**Related Requirements**|US 01.03.01|
 
