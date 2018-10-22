@@ -31,7 +31,7 @@
 * What is an Injury?, https://injuryprevention.bmj.com/content/10/2/69, Last Accessed: Oct 20, 2018
 
 # Competitors
-Other apps exist for tracking and logging medical information. Four of the largest include GenieMD (a holistic app designed for all medical tracking), CapzulePHR (allows tracking many things in one place), Andaman7 (allows moving data easily between hospital databases), and iBlueButton (an app for coordinating care of patients who may require a high number of care providers). None of these four apps specialize in tracking photos. One app that does specialize in photos is PicSafe. PicSafe stores and transfers medical images securely, but is designed for physicians rather than patients.
+Other apps exist for tracking and logging medical information. Four of the largest include GenieMD (a holistic app designed for all medical tracking), CapzulePHR (allows tracking many things in one place), Andaman7 (allows moving data easily between hospital databases), and iBlueButton (an app for coordinating care of patients who may require a high number of care providers). None of these four apps specialize in tracking photos. One app that does specialize in photos is PicSafe. PicSafe stores and transfers medical images securely, but is designed for physicians only rather than both physicians and patients.
 
 ## Competitor Information Sources
 * 4 Top Medical Records Apps to Manage Your Healthcare (Apple and Android), https://www.healthedeals.com/blog/learn/4-top-apps-for-organizing-your-medical-records/, Last Accessed: Oct 22, 2018   
