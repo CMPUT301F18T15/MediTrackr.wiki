@@ -21,17 +21,18 @@
 | **Title**| Add Patient|
 | **Actor** | Care Provider |
 | **Description/Goal** | The care provider wants to add a patient they are assigned to|
-| **Trigger** | The user selects the 'Add Patient' button in the list patients view|
+| **Trigger** | The user selects the '+' button in the list patients view|
 | **Pre-condition**| The user is logged in as a care provider and the app is running |
 | **Post-condition** | The patient will be added to the care provider list of patients they are assigned too|
 |**Basic Flow**||
 ||1. The care provider follows the steps in Care Provider: Use Case 1 (View Patients) to view the patients they are assigned to|
-||2. The care provider presses the 'Add Patient' button|
-||3. The app displays the Add Patient view with the option to select a patient by user ID|
-||4. The care provider inputs the user ID they would like to add and hits "ADD PATIENT" |
-||5. The app checks if the user ID is a valid user|
-||6. The app saves the patient to the care provider's patient list and notifies the patient they have been assigned a doctor|
-||7. The app returns to the 'Patients List' view|
+||2. The care provider presses the '+' button|
+||3. The app displays the Add Patient view with the option to search a patient by user ID|
+||4. The care provider inputs the user ID they would like to add |
+||5. The app displays the user's mini profile information to confirm with the user if the right id was entered|
+||6. The user clicks the "ADD" button |
+||7. The app saves the patient to the care provider's patient list and notifies the patient they have been assigned a doctor|
+||8. The app returns to the 'Patients List' view|
 |**Exceptions**||
 ||4.1 The user ID input does not exist or is the ID of a care provider|
 ||4.1.1 The app will display a message to the user indicating that their selected ID is invalid|
@@ -48,7 +49,7 @@
 | **Pre-condition**| The care provider is viewing a list of their assigned patients|
 | **Post-condition** | Once they care provider is finished viewing a patients problem, they will be returned to the 'Patients List' view |
 |**Basic Flow**||
-||1. The care provider finds the patient whose problems they would like to view and presses the patient's View Problems button|
+||1. After following the steps in Use Case 1, the care provider finds the patient whose problems they would like to view and clicks on the patient's name |
 ||2. The app displays the "Problems" view screen and presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
 |**Exceptions**||
 ||2.1 The selected patient has not created any problems beforehand|
