@@ -8,7 +8,7 @@ The user will be prompted with the following login page, if they choose to creat
 
 ![](https://imgur.com/Y4Rc2lh.png)                        ![](https://imgur.com/zaESg37.png) 
 
-edit 
+thinking
 # Add a problem
 The user will press the camera button which will prompt them with the following
 
