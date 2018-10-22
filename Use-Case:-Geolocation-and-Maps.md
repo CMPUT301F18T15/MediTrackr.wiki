@@ -14,8 +14,8 @@
 ||1.1.1 The app gives the user the yes/no option whether or not they want to change the geo-location for that record |
 ||1.1.2 If the user enters yes continue to step 2 and overwrite previous geo-location |
 ||1.1.3 If the user enters no cancel the process and go back to record page |
-|**Constraints**||
-N/A Including geo-location information is only optional for creating a record |
+|**Constraints**||N/A Including geo-location information is only optional for creating a record |
+|**Related Requirements**|US 10.01.01|
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -31,8 +31,8 @@ N/A Including geo-location information is only optional for creating a record |
 |**Exceptions**||
 ||2.1 There is no geo-location for the selected record |
 ||2.1.1 The app will display a "No geo-location added for this record" message
-|**Constraints**||
-N/A Including geo-location information is only optional for creating a record |
+|**Constraints**||N/A Including geo-location information is only optional for creating a record |
+|**Related Requirements**|US 10.02.01|
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -51,3 +51,4 @@ N/A Including geo-location information is only optional for creating a record |
 ||3.1.1 The app displays an empty map|
 |**Constraints**||
 N/A Including geo-location information is only optional for creating a record |
+|**Related Requirements**|US 10.03.01|
