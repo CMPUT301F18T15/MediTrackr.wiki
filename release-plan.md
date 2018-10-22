@@ -7,7 +7,6 @@
 US 01.01.01 | As a patient I want to record my problems, each denoted with a title, date started, and a brief description. | 1 | 1 | Unassigned |
 US 01.01.02 | (added 2018-02-14) As a patient, I want the maximum length of the task title to be at least 30 characters. | 1 | 1 | Unassigned |	
 US 01.01.03 | (added 2018-02-14) As a patient, I want the maximum length of the task description to be at least 300 characters. | 1 | 1 | Unassigned |
--------------------------------------------------------------------------------------------------------------------------------------------------- Release Project Part 4
 US 01.02.01 | As a patient, I want to view a list of my problems, with their titles, dates, and number of records. | 1 | 1 | Unassigned |
 US 01.03.01 | (revised 2018-02-16) As a patient, I want to edit the details for any one of my problems. |  |  | Unassigned |
 US 01.04.01 | As a patient, I want to delete a problem of mine. | 1 | 1 | Unassigned |
@@ -43,6 +42,7 @@ US 11.03.01 | As a patient, I should be able to have at least 2 body location pi
 US 11.04.01 | As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture. |  |  | Unassigned |
 
 
+-------------------------------------------------------------------------------------------------------------------------------------------------- Release Project Part 4
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
 
