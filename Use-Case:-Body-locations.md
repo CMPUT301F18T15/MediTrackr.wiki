@@ -35,7 +35,7 @@
 ||5. The user taps on the photo in the selected location|
 ||6. The app asks the user to confirm that their selected body location is correct|
 ||7. The user presses "Yes" on the prompt|
-||8. The app saves the position tapped as the body location for the photo being added to the record|
+||8. The app saves the position tapped as the body location and the body location photo used to the photo being added to the record|
 |**Exceptions**||
 ||7.1 The user presses "No" on the prompt|
 ||7.1.1 The app does not save the position and returns to step 4|
@@ -50,5 +50,9 @@
 | **Pre-condition**| The user is viewing a record which has at least one photo, and the user has uploaded two body location photos, front and back|
 | **Post-condition**| The user can see the point location of the record photo on their front or back body location photo |
 |**Basic Flow**||
+||1. The user selects the "View Body Location" button for a photo in a selected record|
+||2. The app finds the body location photo (front or back) and the selected body location and displays the body location photo with a pin demonstrating the body location selected|  
 |**Exceptions**||
+|2.1 The user does not have a body location selected for this photo|
+|2.1.1 The app informs the user that there is no body location to view for this photo|
 |**Constraints**||
