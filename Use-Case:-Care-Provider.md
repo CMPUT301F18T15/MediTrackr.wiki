@@ -3,6 +3,7 @@
 | **Title**| View Patients|
 | **Actor** | Care Provider|
 | **Description/Goal** | The care provider would like to view a list of their patients|
+| **Trigger** | The user will click on the list patients button|
 | **Pre-condition**| The care provider must have at least one patient assigned to them |
 | **Post-condition** | The care provider will return to a list of their patients|
 |**Basic Flow**||
@@ -18,6 +19,7 @@
 | **Title**| Add Patient|
 | **Actor** | Care Provider |
 | **Description/Goal** | The care provider wants to add a patient they are assigned too|
+| **Trigger** | The user will click on the 'Add Patient' button in the list patients view|
 | **Pre-condition**| The care provider will press the 'Add Patient' button |
 | **Post-condition** | The patient will be added to the care provider list of patients they are assigned too|
 |**Basic Flow**||
@@ -39,6 +41,7 @@
 | **Title**| View a Patient's problem|
 | **Actor** | Care Provider|
 | **Description/Goal** | The care provider would like to view a patients problem|
+| **Trigger** | The user will click on the problems button for a patient|
 | **Pre-condition**| The care provider must be viewing a list of their assigned patients|
 | **Post-condition** | Once they care provider is finished viewing a patients problem, they will be returned to the 'Patients List' view |
 |**Basic Flow**||
