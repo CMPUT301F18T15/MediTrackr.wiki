@@ -12,4 +12,4 @@
 |**Exceptions**||
 ||2.1 The care provider (user) is not assigned to any patients |
 ||2.1.1 The app informs the user that there does not yet exist an assigned patient and that the list is empty |
-
+|**Related Requirements**|US 06.01.01 |
