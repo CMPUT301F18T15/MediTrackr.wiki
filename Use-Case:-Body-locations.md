@@ -53,6 +53,6 @@
 ||1. The user selects the "View Body Location" button for a photo in a selected record|
 ||2. The app finds the body location photo (front or back) and the selected body location and displays the body location photo with a pin demonstrating the body location selected|  
 |**Exceptions**||
-|2.1 The user does not have a body location selected for this photo|
-|2.1.1 The app informs the user that there is no body location to view for this photo|
+||2.1 The user does not have a body location selected for this photo|
+||2.1.1 The app informs the user that there is no body location to view for this photo|
 |**Constraints**||
