@@ -1,5 +1,7 @@
 Use cases in order of planned completion -- use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
+Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
+
 ## _Project Part 4_
 | USE CASE | TITLE | ESTIMATED COMPLETION |
 | ------------- | ------------- | ------------- |
@@ -12,8 +14,8 @@ Task Basics 2 | Browse Problems | October 31|
 | Record Details 4 | Add Body Location Photo to Record | November 4 |
 | Record Details 3 | Add Geo-location to Record | November 4 | 
 | Body Locations 1 | Set Body Location Photos | November 4 | 
-| Body Locations 2 | Set Body Location for Photo | November 4 | 
-| Body Locations 3 | View Body Location for Photo | November 4 | 
+| Body Locations 2 | Add Body Location To Photo | November 4 | 
+| Body Locations 3 | View Body Location | November 4 | 
 | Geolocation and Maps 1 | Specify Geolocation for Record | November 11 | 
 | Geolocation and Maps 2 | View Geolocation for Record | November 11 | 
 | User Profile 1 | Create Profile | November 11 | 
