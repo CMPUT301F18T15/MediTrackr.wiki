@@ -45,14 +45,13 @@
 | **Actor** | Care Provider|
 | **Description/Goal** | The care provider would like to view a patients problems. Each problem should include a title, date started, and number of records associated with the problem|
 | **Trigger** | The user will click on the problems button for a patient|
-| **Pre-condition**| The care provider must be viewing a list of their assigned patients|
+| **Pre-condition**| The care provider is viewing a list of their assigned patients|
 | **Post-condition** | Once they care provider is finished viewing a patients problem, they will be returned to the 'Patients List' view |
 |**Basic Flow**||
-||1. The care provider follows the steps in Care Provider: Use Case 1 (View Patients) to view the patients they are assigned to|
-||2. The care provider finds the patient whose problems they would like to view and presses the patient's View Problems button|
-||3. The app displays the "Problems" view screen and presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
+||1. The care provider finds the patient whose problems they would like to view and presses the patient's View Problems button|
+||2. The app displays the "Problems" view screen and presents the user with a list of their problems, including title, date started, and number of records associated with the problem |
 |**Exceptions**||
-||3.1 The selected patient has not created any problems beforehand|
-||3.1.1 The app displays an empty page with no problems|
+||2.1 The selected patient has not created any problems beforehand|
+||2.1.1 The app displays an empty page with no problems|
 |**Constraints**||
 |**Related Requirements**||
