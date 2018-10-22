@@ -167,7 +167,7 @@
 ||6. The app displays the next photo in the chronological order|
 ||7. The user swipes to the left|
 ||8. The app displays the previous photo in the chronological order|
-||9. The user presses "DONE" to exit the slideshow|
+||9. The user presses the back button to exit the slideshow|
 ||10. The app exits slideshow mode and returns to step 2|
 |**Exceptions**||
 || 6.1 The current photo is the last photo in the order |
