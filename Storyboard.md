@@ -1,6 +1,6 @@
 # Storyboard
 Click and drag the new image to a new tab for best resolution or check out the PDF file at https://drive.google.com/open?id=1lZEh-yE1uCTnTp983dSToSkjQ_-9Idax
-![](https://imgur.com/uRRQQ04.png)
+![](https://imgur.com/sDoQBh8.png)
 
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
 # Login
@@ -100,10 +100,12 @@ The doctor would like to add a patient
 4. Wait for 1 second
 5. Verify that is the patient
 6. Press 'Add'
+7. Return to patients list
 
-![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/dAeyNZJ.png?1)
 ![](https://i.imgur.com/qv7bIqb.png?1)
 ![](https://i.imgur.com/HwM4WuP.png?1)
+![](https://i.imgur.com/dAeyNZJ.png?1)
 
 # View a patient
 View a patient
