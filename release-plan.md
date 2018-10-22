@@ -11,19 +11,19 @@ US 01.02.01 | As a patient, I want to view a list of my problems, with their tit
 US 01.03.01 | (revised 2018-02-16) As a patient, I want to edit the details for any one of my problems. |  |  | Unassigned |
 US 01.04.01 | As a patient, I want to delete a problem of mine. | 1 | 1 | Unassigned |
 US 01.05.01 | As a patient I want to add records (photos, locations, comments) to problems. | 1 | 1 | Unassigned |
-US 02.01.01 As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc. |  |  | Unassigned |
-US 02.02.01 As a patient, I want to add records to problems. |  |  | Unassigned |
-US 02.03.01 As a patient, records can have a geo-location. |  |  | Unassigned |
-US 02.04.01 As a patient, records can have a body location. |  |  | Unassigned |
-US 02.05.01 As a patient, records can have a title and comment. |  |  | Unassigned |
-US 02.06.01 As a patient, records can have a photo. |  |  | Unassigned |
-US 02.07.01 As care provider, I want to add new comment records to a problem for my patients. |  |  | Unassigned |
-US 02.08.01 As a patient, records have a timestamp. |  |  | Unassigned |
-US 02.09.01 As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident. |  |  | Unassigned |
-US 02.10.01 As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.		|  |  | Unassigned |
-US 04.01.01 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords. |  |  | Unassigned |
-US 04.02.01 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location. |  |  | Unassigned |
-US 04.02.01 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location. |  |  | Unassigned |
+US 02.01.01 | As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc. |  |  | Unassigned |
+US 02.02.01 | As a patient, I want to add records to problems. |  |  | Unassigned |
+US 02.03.01 | As a patient, records can have a geo-location. |  |  | Unassigned |
+US 02.04.01 | As a patient, records can have a body location. |  |  | Unassigned |
+US 02.05.01 | As a patient, records can have a title and comment. |  |  | Unassigned |
+US 02.06.01 | As a patient, records can have a photo. |  |  | Unassigned |
+US 02.07.01 | As care provider, I want to add new comment records to a problem for my patients. |  |  | Unassigned |
+US 02.08.01 | As a patient, records have a timestamp. |  |  | Unassigned |
+US 02.09.01 | As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident. |  |  | Unassigned |
+US 02.10.01 | As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.		|  |  | Unassigned |
+US 04.01.01 | As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords. |  |  | Unassigned |
+US 04.02.01 | As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location. |  |  | Unassigned |
+US 04.02.01 | As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location. |  |  | Unassigned |
 US 06.01.01 | As a care provider, I want to view a list of patients I am assigned to. |  |  | Unassigned |
 US 07.01.01 | As a care provider, I want to add patients that I am assigned to. |  |  | Unassigned |
 US 07.01.01 | As a care provider, I want to want to browse my patients problems. |  |  | Unassigned |
