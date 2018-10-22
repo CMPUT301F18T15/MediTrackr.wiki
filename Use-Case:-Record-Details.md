@@ -3,6 +3,7 @@
 | **Title**| View All Records|
 | **Actors**| Patient, Care Provider|
 | **Description/Goal** | Allow the user to view all the records for a given problem|
+| **Trigger** | The user clicks on the list icon (leftmost icon) on the bottom bar|
 | **Pre-condition**| The user must be logged in and the app must be running|
 | **Post-condition**| The list of records to a problem will be displayed as a list, where each displays the title, description, and photo|
 |**Basic Flow**||
@@ -21,9 +22,10 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Add Record to Problem|
+| **Title**| Add Records|
 | **Actors**| Patient|
 | **Description/Goal** | Add a record to a problem|
+| **Trigger** | The user will click on the camera icon on the bottom bar|
 | **Pre-condition**| The user must be logged in and the app must be running|
 | **Post-condition**| The record will be added to a problem|
 |**Basic Flow**||
@@ -32,15 +34,12 @@
 ||3. The user selects the record option |
 ||4. The app displays a list of problems |
 ||5. The user selects the problem they want to add their record to |
-||6. The app computes the current timestamp for the record.
-||7. The app displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
-||8. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "CREATE" |
-||9. The app saves this record to the selected problem and returns to step 2 |  
+||6. The app computes the current timestamp for the record and displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
+||7. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "Enter" |
+||8. The app saves this record to the selected problem and returns to step 2 |  
 |**Exceptions**||
 || 4.1 The user does not have any problems |
 || 4.1.1 The app displays a message indicating that the user has yet to add a problem |
-|| 8.1 The user has entered a title which is > 30 characters|
-|| 8.1.1 The app informs the user that their title is too long and returns to step 7|
 |**Constraints**||
 ||1. The user must have at least one problem |
 
@@ -49,6 +48,7 @@
 | **Title**| Add Geo-location to Record|
 | **Actors**| Patient|
 | **Description/Goal** | Allow the user to add a Geo-location to the record|
+| **Trigger** | The user clicks on the geo-location button on the record page|
 | **Pre-condition**| The user must be logged in, the app must be running, the app should have permission to use the GPS location tracker, and the location tracker must be turned on|
 | **Post-condition**| The record will contain the Geo-location|
 |**Basic Flow**||
@@ -59,111 +59,4 @@
 |**Exceptions**||
 ||0.1 The app cannot access the GPS location tracker |
 ||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
-|**Constraints**||
-
-| ID| Use Case 4|
-| :--- | --- |
-| **Title**| Add Body Location to Record|
-| **Actors**| Patient|
-| **Description/Goal** | Allow the user to add a body location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, the user must have edited |
-| **Post-condition**| The record will contain the body location|
-|**Basic Flow**||
-||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a body location button |
-||3. The user clicks the body location button |
-||4. The app allows the user to select a body location photo (front or back) which they have previously uploaded |
-||5. The user selects a body location photo|
-||6. The app displays the selected body location photo |
-||7. The user touches a desired spot on the location photo |
-||8. The app converts the touch into a body location based on the part of the body selected, and returns to the add record screen. The selected body location is displayed in the record.| 
-|**Exceptions**||
-||4.1 The user has not previously uploaded a body location photo|
-||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
-|**Constraints**||
-
-| ID| Use Case 5|
-| :--- | --- |
-| **Title**| Set Reminder Schedule|
-| **Actors**| Patient|
-| **Description/Goal** | Allow the user to schedule reminders for a given problem|
-| **Pre-condition**| The user must be logged in, the app must be running|
-| **Post-condition**| The reminder schedule will be set and saved|
-|**Basic Flow**||
-||1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar |
-||2. The app displays a list of problems |
-||3. The user selects a problem |
-||4. The app displays the edit problem page|
-||5. The user selects the settings for the given problem|
-||6. The app displays the settings page|
-||7. The user indicates that they would like to set reminders for the problem|
-||8. The app allows the user to select a reminder schedule (ie, Every Monday at 5pm)|
-||9. The user selects a reminder schedule and hits "SAVE"|
-||10. The app saves the reminder schedule and returns to step 2|
-|**Exceptions**||
-|**Constraints**||
-
-| ID| Use Case 6|
-| :--- | --- |
-| **Title**| Remind Patient To Take Photo|
-| **Actors**| Patient|
-| **Description/Goal** | The patient wants help taking consistent photos for their records of a problem |
-| **Pre-condition**| The user is a patient, the app is running (possibly in the background) and the user has previously set a reminder schedule|
-| **Post-condition**| The user sees a notification reminding them to add a new record for the given problem|
-|**Basic Flow**||
-||1. The app registers that it is currently time to remind the user based on the reminder schedule|
-||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified|
-||3. The user taps on the notification|
-||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record|
-|**Exceptions**||
-|**Constraints**||
-
-| ID| Use Case 7|
-| :--- | --- |
-| **Title**| Add Comment to Patient's Problem|
-| **Actors**| Care Provider|
-| **Description/Goal** |The care provider wants to add new comment records to a problem for a given patient|
-| **Pre-condition**| The care provider is logged into the app, the app is running, the care provider has at least one patient|
-| **Post-condition**| The care provider adds a comment record to a problem |
-|**Basic Flow**||
-||1. The care provider selects a button to view their patients|
-||2. The app displays a list of the patients of the care provider|
-||3. The care provider selects a patient|
-||4. The app displays a list of the problems of that patient|
-||5. The care provider selects a problem belonging to the patient selected|
-||6. The app displays a list of the problem's records|
-||7. The care provider selects the Add Record button|
-||8. The app computes the current timestamp and stores it in the record. Then the app displays an edit screen allowing the care provider to input a new comment|
-||9. The care provider adds a new comment and presses "CREATE"|
-||10. The app saves the comment record to the selected problem and returns to step 6 where the new comment record is now displayed|
-|**Exceptions**||
-|| 2.1 The care provider does not have any patients |
-|| 2.1.1 The app displays an empty patient list and displays a message indicating that there are no patients yet |
-|| 4.1 The selected patient does not have any problems |
-|| 4.1.1 The app displays a message indicating that this patient has yet to add a problem |
-|**Constraints**||
-
-| ID| Use Case 8|
-| :--- | --- |
-| **Title**| View Photo Record Slideshow|
-| **Actors**| Patient|
-| **Description/Goal** |The patient would like to animate their photo records to show to their doctor|
-| **Pre-condition**| The patient is logged into the app, the app is running, the patient has at least one problem and at least one photo record to animate |
-| **Post-condition**| The patient can view and animate a slideshow of their photo records for a selected problem |
-|**Basic Flow**||
-||1. The user follows Record Details: Use Case 1 to view the records for a problem|
-||2. The app displays the problem's records to the user|
-||3. The user selects the Slideshow button|
-||4. The app switches to "Slideshow mode", displaying the first picture (ordered chronologically by timestamp)|
-||5. The user swipes to the right |
-||6. The app displays the next photo in the chronological order|
-||7. The user swipes to the left|
-||8. The app displays the previous photo in the chronological order|
-||9. The user presses "DONE" to exit the slideshow|
-||10. The app exits slideshow mode and returns to step 2|
-|**Exceptions**||
-|| 6.1 The current photo is the last photo in the order |
-|| 6.1.1 There is no next photo, so the app does nothing |
-|| 8.1 The current photo is the previous photo in the order |
-|| 8.1.1 There is no previous photo, so the app does nothing  |
 |**Constraints**||
