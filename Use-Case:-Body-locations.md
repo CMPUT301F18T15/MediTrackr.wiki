@@ -21,13 +21,24 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**||
+| **Title**| Set Body Location For Photo|
+| **Trigger** | The user selects the "Add Body Location" button for a photo they are adding to a record|
 | **Actors**| Patient|
-| **Description/Goal** | |
-| **Pre-condition**| The user must be logged in, the app must be running, the app has permission to access the camera, and the user is about to add a picture to a record |
-| **Post-condition**| The user has uploaded two body locations either front and or back|
+| **Description/Goal** | The user wants to indicate a body location for a photo to be added to a record, using their body location photos |
+| **Pre-condition**| The user is about to add a picture to a record and has uploaded two body location photos, front and back |
+| **Post-condition**| The user adds a new body location to the record on either the front or back body location photo|
 |**Basic Flow**||
-
 |**Exceptions**||
- in the picture |
+|**Constraints**||
+
+| ID| Use Case 3|
+| :--- | --- |
+| **Title**| View Body Location For Photo|
+| **Trigger** | The user selects the "View Body Location" button for a photo in a selected record|
+| **Actors**| Patient|
+| **Description/Goal** | The user wants to view the body locations of a photo as a point location on their body location photo (front and back) |
+| **Pre-condition**| The user is viewing a record which has at least one photo, and the user has uploaded two body location photos, front and back|
+| **Post-condition**| The user can see the point location of the record photo on their front or back body location photo |
+|**Basic Flow**||
+|**Exceptions**||
 |**Constraints**||
