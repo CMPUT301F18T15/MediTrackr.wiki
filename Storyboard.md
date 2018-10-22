@@ -4,7 +4,7 @@
 
 # Storyboard - Patient
 
-![](
+![](https://imgur.com/MnMY6Uo.png)
 
 
 The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
