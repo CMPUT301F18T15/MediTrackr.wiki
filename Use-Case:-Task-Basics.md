@@ -21,7 +21,7 @@
 |**Constraints**||
 | |1. The problem title input must be <= 30 characters  |
 || 2. The description must be <= 300 characters|
-|**Related Requirements**|US 01.01.01 US 01.01.02 US 01.01.03  |
+|**Related Requirements**|US 01.01.01, US 01.01.02, US 01.01.03 |
 
 | ID| Use Case 2|
 | :--- | --- |
