@@ -72,7 +72,8 @@ All of this information was taken from Abram Hindle's user story cases for CMPUT
 ## Patient Assigned
 
 * US 06.01.01 As a care provider, I want to view a list of patients I am assigned to.
-* Care Provider
+
+## Care Provider
 
 * US 07.01.01 As a care provider, I want to add patients that I am assigned to.
 
