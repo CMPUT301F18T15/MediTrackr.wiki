@@ -34,9 +34,9 @@
 ||3. The user selects the record option |
 ||4. The app displays a list of problems |
 ||5. The user selects the problem they want to add their record to |
-||6. The app computes the current timestamp for the record.
+||6. The app computes the current timestamp for the record.|
 ||7. The app displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
-||8. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "CREATE" |
+||8. The user inserts mandatory information (date) and optional information (title, description, photo, geo-location, body location, and photo) into the add record page and clicks "ADD" |
 ||9. The app saves this record to the selected problem and returns to step 2 |  
 |**Exceptions**||
 || 4.1 The user does not have any problems |
@@ -56,7 +56,7 @@
 | **Post-condition**| The record will contain the Geo-location|
 |**Basic Flow**||
 ||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a geo-location button |
+||2. The app displays the add record page, which contains a 'Geo-location' button |
 ||3. The user clicks the geo-location button  |
 ||4. The app enables an external GPS location tracker and retrieves the current geo-location of the user. This information is then stored in the geo-location field and displayed to the user | 
 |**Exceptions**||
@@ -66,15 +66,15 @@
 
 | ID| Use Case 4|
 | :--- | --- |
-| **Title**| Add Body Location to Record|
+| **Title**| Add Body Location Photo to Record|
 | **Actors**| Patient|
 | **Trigger** | The user follows the steps in Use Case 2: Add Records up to step 5|
 | **Description/Goal** | Allow the user to add a body location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, the user must have edited |
+| **Pre-condition**| The user must be logged in, the app must be running, and the user must have edited |
 | **Post-condition**| The record will contain the body location|
 |**Basic Flow**||
 ||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a body location button |
+||2. The app displays the add record page, which contains a 'camera' icon button |
 ||3. The user clicks the body location button |
 ||4. The app allows the user to select a body location photo (front or back) which they have previously uploaded |
 ||5. The user selects a body location photo|
@@ -133,15 +133,15 @@
 | **Pre-condition**| The care provider is logged into the app, the app is running, the care provider has at least one patient|
 | **Post-condition**| The care provider adds a comment record to a problem |
 |**Basic Flow**||
-||1. The care provider selects a button to view their patients|
+||1. The care provider selects the list button on their bottom bar to view their patients|
 ||2. The app displays a list of the patients of the care provider|
 ||3. The care provider selects a patient|
 ||4. The app displays a list of the problems of that patient|
 ||5. The care provider selects a problem belonging to the patient selected|
 ||6. The app displays a list of the problem's records|
-||7. The care provider selects the Add Record button|
-||8. The app computes the current timestamp and stores it in the record. Then the app displays an edit screen allowing the care provider to input a new comment|
-||9. The care provider adds a new comment and presses "CREATE"|
+||7. The care provider selects the record they would like to edit|
+||8. The app computes the current timestamp and stores it in the record. Then the app displays an edit record screen with a 'Doctor Comment'input text line |
+||9. The care provider adds a new comment and presses "SAVE"|
 ||10. The app saves the comment record to the selected problem and returns to step 6 where the new comment record is now displayed|
 |**Exceptions**||
 || 2.1 The care provider does not have any patients |
