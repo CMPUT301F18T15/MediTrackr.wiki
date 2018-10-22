@@ -21,16 +21,24 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Set Body Location For Photo|
-| **Trigger** | The user selects the "Add Body Location" button for a photo they are adding to a record|
+| **Title**| Add Body Location to Photo|
+| **Trigger** | The user follows steps 1-4 of Photographs: Use Case 1 (Add Photo to Record)|
 | **Actors**| Patient|
 | **Description/Goal** | The user wants to indicate the body location for a photo to be added to a record, using their body location photos |
 | **Pre-condition**| The user is about to add a picture to a record and has uploaded two body location photos, front and back |
 | **Post-condition**| The user adds a new body location to the record on either the front or back body location photo|
 |**Basic Flow**||
-||1. The user follows steps 1-8 of Record Details: Use Case 2 (Add Record to Problem) and adds a photo to the record by selecting "Add Photo"|
-||2. The app  |
+||1. The user presses "Add Body Location" on the app's prompt|
+||2. The app allows the user to select a body location photo to use for the new body location|
+||3. The user selects the front body location photo|
+||4. The app displays the front body location photo in full screen and prompts the user to tap on the appropriate location|
+||5. The user taps on the photo in the selected location|
+||6. The app asks the user to confirm that their selected body location is correct|
+||7. The user presses "Yes" on the prompt|
+||8. The app saves the position tapped as the body location for the photo being added to the record|
 |**Exceptions**||
+||7.1 The user presses "No" on the prompt|
+||7.1.1 The app does not save the position and returns to step 4|
 |**Constraints**||
 
 | ID| Use Case 3|
