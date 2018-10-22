@@ -10,12 +10,14 @@
 ||1. The user selects a record and chooses the "Add Photo" button|
 ||2. The app prompts the user to choose if they would like to take a photo or choose one from their storage|
 ||3. The user selects an option and chooses or takes a photo accordingly. The user presses the "ADD" button to add the photo to the record|
-||4. The app adds the photo to the record in local and network storage and then returns the user to the View Records display |
+||4. The app prompts the user to specify a body location for the photo (if desired)|
+||5. The user follows Body Locations: Use Case 2 (Add Body Location To Photo).
+||6. The app adds the photo to the record in local and network storage and then returns the user to the View Records display |
 | **Exceptions** | |
 || 1.1 There are already 10 photos associated with this record|
 || 1.1.1 The app informs the user that the maximum number of photos have already been selected |
-|| 5.1 The user enters a photo which is > 65536 bytes|
-|| 5.1.1 The app informs the user that the photo is too large and asks them to select a different photo |
+|| 6.1 The user enters a photo which is > 65536 bytes|
+|| 6.1.1 The app informs the user that the photo is too large and asks them to select a different photo |
 |**Constraints**||
 | |1. There can be no more than 10 photos|
 || 2. Each photo must be less 65536 bytes|
