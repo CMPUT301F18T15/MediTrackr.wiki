@@ -4,7 +4,7 @@
 | **Actors**| Patient|
 | **Trigger**| The user selects a record to edit|
 | **Description/Goal** | The user wants to specify a geo-location on a map for a record|
-| **Pre-condition**| The the user must be logged in and the app must be running, and the system's GPS location tracker must be turned on, and the user is currently viewing a record|
+| **Pre-condition**| The the user must be logged in, the app must be running, the system's GPS location tracker must be turned on, and the user must be currently viewing a record|
 | **Post-condition**| The geo-location is successfully added to the record with the photo and details|
 |**Basic Flow**||
 ||1. The user clicks on the "Add Geo-location" button for the given record  |
@@ -30,7 +30,7 @@ N/A Including geo-location information is only optional for creating a record |
 ||2. The app displays the Geo-location on a pop-up map | 
 |**Exceptions**||
 ||2.1 There is no geo-location for the selected record |
-||2.1.1 The app will display a "No geo-location added for this records" message
+||2.1.1 The app will display a "No geo-location added for this record" message
 |**Constraints**||
 N/A Including geo-location information is only optional for creating a record |
 
@@ -41,7 +41,7 @@ N/A Including geo-location information is only optional for creating a record |
 | **Trigger** | The user selects a patient's profile (Care provider) or their own profile (patient)|
 | **Description/Goal** | The user wants to see map of all records for a patient|
 | **Pre-condition**| The user must be logged in and the app must be running, and the user must be viewing the profile of a patient|
-| **Post-condition**| All the Geo-locations of records (that include a Geo-location) for a patient will be displayed on a map|
+| **Post-condition**| All the Geo-locations (of records that include a Geo-location) for a patient will be displayed on a map|
 |**Basic Flow**||
 ||1. The app displays the patient's profile page |
 ||2. The user clicks the "View All Geo-locations" option on the page |
