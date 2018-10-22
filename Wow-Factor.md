@@ -1,0 +1,4 @@
+# Statistics Pages
+Our team will create separate statistics pages for both care providers and patients. For patients, this will cover counts of a patient's problems and records, the number of photos associated with each record, app use over time (how regularly the patient is adding photos), as well as visual representations of the most common body locations and geo-locations of records and problems. The latter visual representations may be constructed as heat maps on body location photos or maps, showing the darkest colours near the most frequent locations.
+
+Care providers will be able to view the number of patients they are associated with, and be able to view the individual statistics pages for each patient. They will also be able to view their usage of the app over time, including how frequently they added comments to patient records and how long they have been associated with each patient.
