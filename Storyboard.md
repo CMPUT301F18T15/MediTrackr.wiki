@@ -156,3 +156,13 @@ The user would like to view a slideshow of all the images
 ![](https://i.imgur.com/weEt6em.png?1)
 ![](https://i.imgur.com/6qRvvKv.png?1)
 ![](https://i.imgur.com/7XIHzb3.png?1)
+
+# Searching
+The user would like to search for specific information
+
+1. The user will click the magnifying glass in the navigation bar
+2. The user will type in keywords
+    1. Keywords related to Records
+    2. Keywords related to Problems
+
+![](https://i.imgur.com/Lgcl2tc.png?1)
