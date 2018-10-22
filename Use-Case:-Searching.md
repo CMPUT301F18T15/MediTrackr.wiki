@@ -25,6 +25,7 @@
 |**Constraints**||
 ||1. The user must input a set of keywords|
 ||2. The record/problem must exist|
+|**Related Requirements**|US 04.01.01|
 
 | ID| Use Case 2|
 | :-- | --- |
@@ -54,6 +55,7 @@
 ||1. The user must input a set of keywords|
 ||2. The Geo-location must exist|
 ||3. The inputted Geo-location must contain a record/problem |
+|**Related Requirements**|US 04.02.01|
 
 | ID| Use Case 3|
 | :-- | --- |
@@ -83,3 +85,4 @@
 ||1. The user must input a set of keywords| 
 ||2. The body-location must exist|
 ||3. The inputted body-location must contain a record/problem|
+|**Related Requirements**|US 04.03.01|
