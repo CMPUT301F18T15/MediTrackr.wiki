@@ -18,6 +18,8 @@
 ||9. The app saves the second photo and returns the user to the "Add Photo" display for the record |
 |**Exceptions**|N/A|
 |**Constraints**|| 
+|**Related Requirements**|US 11.01.01, US 11.02.01, US 11.03.01|
+
 
 | ID| Use Case 2|
 | :--- | --- |
@@ -40,6 +42,7 @@
 ||7.1 The user presses "No" on the prompt|
 ||7.1.1 The app does not save the position and returns to step 4|
 |**Constraints**||
+|**Related Requirements**|US 11.01.01, US 11.02.01, US 11.03.01|
 
 | ID| Use Case 3|
 | :--- | --- |
@@ -56,3 +59,4 @@
 ||2.1 The user does not have a body location selected for this photo|
 ||2.1.1 The app informs the user that there is no body location to view for this photo|
 |**Constraints**||
+|**Related Requirements**|US 11.04.01 |
