@@ -1,5 +1,5 @@
-# MediTrackr Release Plan
 Use cases in order of planned completion -- use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
+
 ### _Project Part 4_
 | USE CASE | TITLE | ESTIMATED COMPLETION | TASK DEVELOPER(S) |
 | ------------- | ------------- | ------------- | ------------- |
@@ -20,6 +20,7 @@ Task Basics 2 | Browse Problems | November 20 | Unassigned |
 | Body Locations 1 | Set Body Location Photos | November 20 | Unassigned |
 | Body Locations 2 | Set Body Location for Photo | November 20 | Unassigned |
 | Body Locations 3 | View Body Location for Photo | November 20 | Unassigned |
+
 
 
 ### _Project Part 5_
