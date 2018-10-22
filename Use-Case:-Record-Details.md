@@ -21,7 +21,7 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Add Records|
+| **Title**| Add Record to Problem|
 | **Actors**| Patient|
 | **Description/Goal** | Add a record to a problem|
 | **Pre-condition**| The user must be logged in and the app must be running|
@@ -32,12 +32,15 @@
 ||3. The user selects the record option |
 ||4. The app displays a list of problems |
 ||5. The user selects the problem they want to add their record to |
-||6. The app computes the current timestamp for the record and displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
-||7. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "Enter" |
-||8. The app saves this record to the selected problem and returns to step 2 |  
+||6. The app computes the current timestamp for the record.
+||7. The app displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
+||8. The user inserts optional information (title, description, photo, geo-location, body location, comment) into the add record page and clicks "CREATE" |
+||9. The app saves this record to the selected problem and returns to step 2 |  
 |**Exceptions**||
 || 4.1 The user does not have any problems |
 || 4.1.1 The app displays a message indicating that the user has yet to add a problem |
+|| 8.1 The user has entered a title which is > 30 characters|
+|| 8.1.1 The app informs the user that their title is too long and returns to step 7|
 |**Constraints**||
 ||1. The user must have at least one problem |
 
