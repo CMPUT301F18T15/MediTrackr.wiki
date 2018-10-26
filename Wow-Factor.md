@@ -1,4 +1,9 @@
-# Statistics Pages
-Our team will create separate statistics pages for both care providers and patients. For patients, this will cover counts of a patient's problems and records, the number of photos associated with each record, app use over time (how regularly the patient is adding photos), as well as visual representations of the most common body locations and geo-locations of records and problems. The latter visual representations may be constructed as heat maps on body location photos or maps, showing the darkest colours near the most frequent locations.
+# Accessibility
+Our team would like to implement accessibility features to allow more users to access and experience our app fully.
 
-Care providers will be able to view the number of patients they are associated with, and be able to view the individual statistics pages for each patient. They will also be able to view their usage of the app over time, including how frequently they added comments to patient records and how long they have been associated with each patient.
+We will implement the following features roughly in order, time permitting:
+1. **High Contrast Colour Palettes:** The user will be able to select between multiple colour palettes for the app. This is designed to accommodate users with visual impairments including colour blindness.
+2. **Layout and Font Scaling:** The user will be able to select from at least three layouts (for example, small, medium, and large), allowing the app to scale and use larger fonts and images at each level. This is to help the visually impaired use our app more effectively. 
+3. **Introductory Wizard:** Upon launching the app and visiting a page for the first time, the user will be greeted by an introductory Wizard that will guide them through the most common features of using the app. This will allow users who are less familiar or comfortable with technology to use our app more effectively.
+
+Features may be added or changed as needed given the time constraints of this project.
