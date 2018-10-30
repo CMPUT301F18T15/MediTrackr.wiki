@@ -17,7 +17,7 @@
 * [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
 
 ## Project Part 3
-*UML Class Diagram
+* [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
 
 ## Project Part 4
 
