@@ -18,6 +18,7 @@
 
 ## Project Part 3
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
+* [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Feedback)
 
 ## Project Part 4
 
