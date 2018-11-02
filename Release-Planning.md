@@ -56,35 +56,91 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- |
 | Record Details 3: Add Geo-location to Record || November 9 | |
 
-| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 1: Set Body Location Photos || November 11 | |
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Record Details 4: Add Body Location Photo to Record || November 11 ||
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Body Locations 2: Add Body Location To Photo || November 11 || 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Body Locations 3: View Body Location || November 11 | |
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record || November 14 || 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 2: View Geolocation for Record || November 14 || 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Searching 1: Search for Records Using General Keywords || November 16 || 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 1: Add Problem While Offline || November 18 | |
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 2: Delete Problem While Offline || November 18 ||
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 3: Edit Problem While Offline || November 18 ||
 
 ## _Project Part 5_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Searching 3: Search for Records Using Body Location || November 24 |
-| Record Details 5: Set Reminder Schedule || November 24 | 
-| Record Details 6: Remind Patient to Take Photo || November 24 | 
-| Searching 2: Search for Records Using Geo-Location Keywords || November 25 |
-| Record Details 8: View Photo Record Slideshow || November 26 | 
-| Care Provider 1: View Patients || November 26 | 
-| Patient Assigned 1: View Assigned Patient List || November 26 | 
-| Care Provider 2: Add Patient || November 26 | 
-| Care Provider 3: View a Patient's Problems || November 26 | 
-| Record Details 7: Add Comment to Patient's Problem || December 1 | 
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient || December 1 | 
-| Wow Factor 1: Making a Photo Notification || December 1 |
 
- ## _Testing Timeline_
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
+| Record Details 5: Set Reminder Schedule || November 24 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Record Details 6: Remind Patient to Take Photo || November 24 |
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- | 
+| Searching 2: Search for Records Using Geo-Location Keywords || November 25 |
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Record Details 8: View Photo Record Slideshow || November 26 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Care Provider 1: View Patients || November 26 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Patient Assigned 1: View Assigned Patient List || November 26 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Care Provider 2: Add Patient || November 26 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Care Provider 3: View a Patient's Problems || November 26 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Record Details 7: Add Comment to Patient's Problem || December 1 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient || December 1 | 
+
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Wow Factor 1: Making a Photo Notification || December 1 |
