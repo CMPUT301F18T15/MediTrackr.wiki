@@ -1,0 +1,1 @@
+The glossary and release planning sections have been updated based on the feedback given in Part 2.
