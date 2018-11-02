@@ -3,28 +3,28 @@ Use cases in order of planned completion -- use cases that are experimental will
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
 ## _Project Part 4_
-| USE CASE | TITLE | ESTIMATED COMPLETION |
-| ------------- | ------------- | ------------- |
-Task Basics 1 | Add Problem | October 31 |
-Task Basics 3 | Delete Problem | October 31 |
-Task Basics 4 | Edit Problem | October 31 |
-Task Basics 2 | Browse Problems | October 31|
-| Record Details 2 | Add Record to Problem | October 31 |
-| Record Details 1 | View All Records | October 31 |
-| Record Details 4 | Add Body Location Photo to Record | November 4 |
-| Record Details 3 | Add Geo-location to Record | November 4 | 
-| Body Locations 1 | Set Body Location Photos | November 4 | 
-| Body Locations 2 | Add Body Location To Photo | November 4 | 
-| Body Locations 3 | View Body Location | November 4 | 
-| Geolocation and Maps 1 | Specify Geolocation for Record | November 11 | 
-| Geolocation and Maps 2 | View Geolocation for Record | November 11 | 
-| User Profile 1 | Create Profile | November 11 | 
-| User Profile 2 | Edit Personal Contact Information | November 11 | 
-| User Profile 3 | View User Contact Information | November 11 | 
-| Searching 1 | Search for Records Using General Keywords | November 18 | 
-| Offline Behaviour 1 | Add Problem While Offline | November 18 | 
-| Offline Behaviour 2 | Delete Problem While Offline | November 18 |
-| Offline Behaviour 3 | Edit Problem While Offline | November 18 |
+| USE CASE | TITLE | ESTIMATED COMPLETION ||
+| ------------- | ------------- | ------------- |------------- |
+Task Basics 1 | Add Problem | October 31 ||
+Task Basics 3 | Delete Problem | October 31 ||
+Task Basics 4 | Edit Problem | October 31 ||
+Task Basics 2 | Browse Problems | October 31||
+| Record Details 2 | Add Record to Problem | October 31 ||
+| Record Details 1 | View All Records | October 31 ||
+| Record Details 4 | Add Body Location Photo to Record | November 4 ||
+| Record Details 3 | Add Geo-location to Record | November 4 | |
+| Body Locations 1 | Set Body Location Photos | November 4 | |
+| Body Locations 2 | Add Body Location To Photo | November 4 || 
+| Body Locations 3 | View Body Location | November 4 | |
+| Geolocation and Maps 1 | Specify Geolocation for Record | November 11 || 
+| Geolocation and Maps 2 | View Geolocation for Record | November 11 || 
+| User Profile 1 | Create Profile | November 11 | |
+| User Profile 2 | Edit Personal Contact Information | November 11 || 
+| User Profile 3 | View User Contact Information | November 11 | |
+| Searching 1 | Search for Records Using General Keywords | November 18 || 
+| Offline Behaviour 1 | Add Problem While Offline | November 18 | |
+| Offline Behaviour 2 | Delete Problem While Offline | November 18 ||
+| Offline Behaviour 3 | Edit Problem While Offline | November 18 ||
 
 ## _Project Part 5_
 | USE CASE | TITLE | ESTIMATED COMPLETION |
