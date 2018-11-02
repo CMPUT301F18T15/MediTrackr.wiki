@@ -58,10 +58,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |
-||2. Create the profile creation page for inputting user personal information. | November 5 | Orest |
+||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |
 ||3. Link the profile creation page to the Sign Up button | November 5 | Orest |
-||| November 6 | Orest |
-|Testing | Test: |||
+||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. | November 6 | Orest |
+||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |
+|Testing | Test: Check that attempting to add the same username twice does not work. |||
 
 | USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
