@@ -60,132 +60,140 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |
 ||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |
 ||3. Link the profile creation page to the Sign Up button | November 5 | Orest |
-||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. | November 6 | Orest |
+||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |
 ||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |
-|Testing | Test: Check that attempting to add the same username twice does not work. |||
+|Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|
 
 | USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| User Profile 2: Edit Personal Contact Information || November 7 || 
-|Testing | Test: |||
+| User Profile 2: Edit Personal Contact Information |1. Create a profile page for a given user to view once they are signed in to the app, with an edit button. | November 7 |Gillien| 
+| |2. Create an edit profile screen that will display when the user presses the edit button with the ability to edit contact information (phone, email). | November 7 |Gillien| 
+| |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Gillien| 
+|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7||
 
 | USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| User Profile 3: View User Contact Information || November 7 | |
-|Testing | Test: |||
+| User Profile 3: View User Contact Information | Implement the ability to click on a username to view the contact information of a user's profile. Create a new view to display only this information. | November 7 | Kyle |
+|Testing | Test: Clicking on a username shows the contact information and user ID only, but none of the regular editing information. |November 7| Kyle |
+|Testing | Test: Run all JUnit tests for Patient and Care Provider, which should now pass. |November 7| Kyle |
 
 | USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 3: Add Geo-location to Record || November 9 | |
+| Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | David |
+||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | David |
+||3. Store this as the geo-location for the record persistently. | November 9 | David |
+
+| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Veronica |
+||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
+||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
+
+| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Record Details 4: Add Body Location Photo to Record |1. In the record adding screen, add a field for adding a body location to a record photo. | November 12 | Veronica|
+||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
+||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
+||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
+|Testing | Test: Check that the body location displays in the record view after saving. |||
+
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Body Locations 2: Add Body Location To Photo || November 13 | Veronica | 
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Body Locations 1: Set Body Location Photos || November 11 | |
+| Body Locations 3: View Body Location || November 13 | Veronica |
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 4: Add Body Location Photo to Record || November 11 ||
+| Geolocation and Maps 1: Specify Geolocation for Record || November 14 |David| 
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Body Locations 2: Add Body Location To Photo || November 11 || 
+| Geolocation and Maps 2: View Geolocation for Record || November 14 |David| 
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Body Locations 3: View Body Location || November 11 | |
+| Searching 1: Search for Records Using General Keywords || November 16 |Kyle| 
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 1: Specify Geolocation for Record || November 14 || 
+| Offline Behaviour 1: Add Problem While Offline || November 18 | Orest, Gillien|
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 2: View Geolocation for Record || November 14 || 
+| Offline Behaviour 2: Delete Problem While Offline || November 18 |Orest, Gillien|
 |Testing | Test: |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Searching 1: Search for Records Using General Keywords || November 16 || 
-|Testing | Test: |||
-
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 1: Add Problem While Offline || November 18 | |
-|Testing | Test: |||
-
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 2: Delete Problem While Offline || November 18 ||
-|Testing | Test: |||
-
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 3: Edit Problem While Offline || November 18 ||
+| Offline Behaviour 3: Edit Problem While Offline || November 18 |Orest, Gillien|
 |Testing | 1. |||
 
 ## _Project Part 5_
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Searching 3: Search for Records Using Body Location || November 24 |
+| Searching 3: Search for Records Using Body Location || November 20 |Veronica|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 5: Set Reminder Schedule || November 24 | 
+| Record Details 5: Set Reminder Schedule || November 21 |Muhammad| 
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 6: Remind Patient to Take Photo || November 24 |
+| Record Details 6: Remind Patient to Take Photo || November 21 |Muhammad|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | 
-| Searching 2: Search for Records Using Geo-Location Keywords || November 25 |
+| Searching 2: Search for Records Using Geo-Location Keywords || November 22 |David|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 8: View Photo Record Slideshow || November 26 | 
+| Record Details 8: View Photo Record Slideshow || November 22 |Orest|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Care Provider 1: View Patients || November 26 | 
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- ||
+| Care Provider 1: View Patients || November 24 | Gillien|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Patient Assigned 1: View Assigned Patient List || November 26 | 
+| Patient Assigned 1: View Assigned Patient List || November 24 | Gillien|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 2: Add Patient || November 26 | 
+| Care Provider 2: Add Patient || November 24 | Muhammad|
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 3: View a Patient's Problems || November 26 | 
+| Care Provider 3: View a Patient's Problems || November 24 |Veronica |
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 7: Add Comment to Patient's Problem || December 1 |
+| Record Details 7: Add Comment to Patient's Problem || November 26 |Veronica|
 |Testing | 1. ||| 
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient || December 1 | 
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient || November 26 |David |
 |Testing | 1. |||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Wow Factor: Accessibility || December 1 |
-|Testing | 1. |||
+| Wow Factor: Accessibility |1. Implement colour blindness options for the app (different colour palettes). | December 1 |Orest|
+|Testing | Test: |||
