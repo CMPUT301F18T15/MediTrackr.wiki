@@ -7,7 +7,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 ||
 || 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 ||
-|Testing |Test that an empty problem list view page displays when the problem view button is pressed. | October 31 ||
+|Testing | 1. Test that an empty problem list view page displays when the problem view button is pressed. | October 31 ||
 
 | USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -15,6 +15,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || 2. Connect the above page to the camera input button| November 1 ||
 || 3. Ensure that the problem is added to the problem list view. | November 1 ||
 || 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 ||
+|Testing | 1. |||
 
 
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
@@ -22,17 +23,20 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1||
 || 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1||
 || 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1||
+|Testing | 1. |||
 
 | USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 ||
 || 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 ||
 || 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 ||
+|Testing | 1. |||
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 ||
 || 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 ||
+|Testing | 1. |||
 
 | USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -40,108 +44,135 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |2. Create a page for adding new records with space for a title and description | November 3 ||
 | |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 ||
 | |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 ||
+|Testing | 1. |||
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | User Profile 1: Create Profile || November 7 | |
+|Testing | 1. |||
 
 | USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | User Profile 2: Edit Personal Contact Information || November 7 || 
+|Testing | 1. |||
 
 | USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | User Profile 3: View User Contact Information || November 7 | |
+|Testing | 1. |||
 
 | USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 3: Add Geo-location to Record || November 9 | |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 1: Set Body Location Photos || November 11 | |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 4: Add Body Location Photo to Record || November 11 ||
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 2: Add Body Location To Photo || November 11 || 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 3: View Body Location || November 11 | |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record || November 14 || 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 2: View Geolocation for Record || November 14 || 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Searching 1: Search for Records Using General Keywords || November 16 || 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 1: Add Problem While Offline || November 18 | |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 2: Delete Problem While Offline || November 18 ||
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 3: Edit Problem While Offline || November 18 ||
+|Testing | 1. |||
 
 ## _Project Part 5_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Searching 3: Search for Records Using Body Location || November 24 |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 5: Set Reminder Schedule || November 24 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 6: Remind Patient to Take Photo || November 24 |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | 
 | Searching 2: Search for Records Using Geo-Location Keywords || November 25 |
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 8: View Photo Record Slideshow || November 26 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Care Provider 1: View Patients || November 26 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Patient Assigned 1: View Assigned Patient List || November 26 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Care Provider 2: Add Patient || November 26 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Care Provider 3: View a Patient's Problems || November 26 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 7: Add Comment to Patient's Problem || December 1 | 
+| Record Details 7: Add Comment to Patient's Problem || December 1 |
+|Testing | 1. ||| 
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient || December 1 | 
+|Testing | 1. |||
 
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Wow Factor 1: Making a Photo Notification || December 1 |
+| Wow Factor: Accessibility || December 1 |
+|Testing | 1. |||
