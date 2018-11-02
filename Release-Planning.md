@@ -42,7 +42,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- |
 | Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 ||
 || 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 ||
-|Testing | Test: |||
+|Testing | Test: When the record view button is pressed, an empty list view is displayed, and it is different for different problems selected. | October 31 ||
+|| Test: Pressing the back button returns the user to the problem view page. | October 31 ||
 
 | USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -50,7 +51,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |2. Create a page for adding new records with space for a title and description | November 3 ||
 | |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 ||
 | |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 ||
-|Testing | Test: |||
+|Testing | Test: Adding a photo record to a problem is persistent. | November 4||
+|| Test: Adding a text record to a problem is persistent. | November 3||
+|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message. | November 4||
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
