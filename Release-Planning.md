@@ -10,6 +10,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 ||
 || 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 ||
 |Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 ||
+|| Test: Pressing the back button returns the user to the home page. | October 31 ||
 
 | USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
