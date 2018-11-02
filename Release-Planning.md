@@ -3,8 +3,8 @@ Use cases in order of planned completion -- use cases that are experimental will
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
 ## _Project Part 4_
-| USE CASE | TITLE | ESTIMATED COMPLETION ||
-| ------------- | ------------- | ------------- |------------- |
+| USE CASE | TITLE | DESCRIPTION |ESTIMATED COMPLETION |ASSIGNED TEAM MEMBER(S)|
+| ------------- | ------------- |------------- | ------------- |------------- |
 Task Basics 1 | Add Problem | October 31 ||
 Task Basics 3 | Delete Problem | October 31 ||
 Task Basics 4 | Edit Problem | October 31 ||
