@@ -70,7 +70,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | User Profile 2: Edit Personal Contact Information |1. Create a profile page for a given user to view once they are signed in to the app, with an edit button. | November 7 |Gillien| 
 | |2. Create an edit profile screen that will display when the user presses the edit button with the ability to edit contact information (phone, email). | November 7 |Gillien| 
 | |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Gillien| 
-|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7||
+|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7|Gillien| 
 
 | USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -96,7 +96,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
 ||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
 ||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
-|Testing | Test: Check that the body location displays in the record view after saving. |||
+|Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
 
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -157,7 +157,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | 
 | Searching 2: Search for Records Using Geo-Location Keywords |Follow steps in Use Case description. | November 22 |David|
-|Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. |||
+|Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
