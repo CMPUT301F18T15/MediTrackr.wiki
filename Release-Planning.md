@@ -131,10 +131,12 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
 |Testing | Test: |||
+
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
 |Testing | Test: |||
+
 ## _Project Part 5_
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
