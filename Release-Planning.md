@@ -5,10 +5,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ## _Project Part 4_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-Task Basics 1: Add Problem || October 31 ||
-Task Basics 3 | Delete Problem || October 31 ||
-Task Basics 4 | Edit Problem || October 31 ||
-Task Basics 2 | Browse Problems || October 31||
+|Task Basics 1: Add Problem || October 31 ||
+|Task Basics 3: Delete Problem || October 31 ||
+|Task Basics 4: Edit Problem || October 31 ||
+|Task Basics 2: Browse Problems || October 31||
 | Record Details 2: Add Record to Problem || October 31 ||
 | Record Details 1: View All Records || October 31 ||
 | Record Details 4: Add Body Location Photo to Record || November 4 ||
