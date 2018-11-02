@@ -53,7 +53,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|
 |Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|
 || Test: Adding a text record to a problem is persistent. | November 3|Orest|
-|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message. | November 4|Orest|
+|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|
+|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
@@ -100,68 +101,68 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | 
-|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |||
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | 
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Body Locations 3: View Body Location |Follow steps in Use Case description. | November 13 | Veronica |
-|Testing | Test: |||
+|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica |
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
-|Testing | Test: |||
+|Testing | Test: Check that selecting a geolocation for a record is persistent and displays in  the record view in some visible way. |November 14 |David| 
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
-|Testing | Test: |||
+|Testing | Test: Check that if you add a geolocation to a record, the view displays the correct location added. | November 14 |David| 
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
-|Testing | Test: |||
+|Testing | Test: Search for keywords that do and do not exist in records, and ensure that view is correct. |November 16 |Kyle| 
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 1: Add Problem While Offline |Follow steps in Use Case description. | November 18 | Orest, Gillien|
-|Testing | Test: |||
+|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest, Gillien|
 
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
-|Testing | Test: |||
+|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest, Gillien|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
-|Testing | Test: |||
+|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest, Gillien|
 
 ## _Project Part 5_
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Searching 3: Search for Records Using Body Location |Follow steps in Use Case description. | November 20 |Veronica|
-|Testing | Test: |||
+|Testing | Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 5: Set Reminder Schedule |Follow steps in Use Case description. | November 21 |Muhammad| 
-|Testing | Test: |||
+|Testing | Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 6: Remind Patient to Take Photo |Follow steps in Use Case description. | November 21 |Muhammad|
-|Testing | Test: |||
+|Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | 
 | Searching 2: Search for Records Using Geo-Location Keywords |Follow steps in Use Case description. | November 22 |David|
-|Testing | Test: |||
+|Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. |||
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 | Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|
-|Testing | Test: |||
+|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
