@@ -1,23 +1,5 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| View Patients|
-| **Actor** | Care provider|
-| **Description/Goal** | The care provider would like to view a list of their patients|
-| **Trigger** | The user clicks on the List Patients button|
-| **Pre-condition**| The user is logged in as a care provider and the app is running |
-| **Post-condition** | The care provider will return to a list of their patients|
-|**Basic Flow**||
-||1. The care provider clicks the button to navigate to their 'Patients' view |
-||2. The app displays a scrollable list of the care provider's patients|
-|**Exceptions**||
-||2.1 The care provider has no patients|
-||2.1.1 The app displays an empty patient list with a message indicating that no patients have been added yet|
-|**Constraints**||
-||1. The care provider must have at least one patient, or no patients will be displayed|
-|**Related Requirements**|US 07.01.01 |
-
-| ID| Use Case 2|
-| :--- | --- |
 | **Title**| Add Patient|
 | **Actor** | Care Provider |
 | **Description/Goal** | The care provider wants to add a patient they are assigned to|
