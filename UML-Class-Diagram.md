@@ -4,5 +4,4 @@ The model classes are very stream-lined and include a high degree of coupling. W
 
 Getters and Setters are not included, as they are singletons. 
 
-![](https://imgur.com/Q20xFo6.png)
-
+![](https://imgur.com/7VTuXGt.png)
