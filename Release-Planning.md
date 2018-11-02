@@ -18,10 +18,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 3: Delete Problem |  | November 1 ||
-|| 2. Add an X button to each problem that can be pressed by the user. | November 1||
-|| 3. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1||
-|| 4. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1||
+|Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1||
+|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1||
+|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1||
 
 | USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
