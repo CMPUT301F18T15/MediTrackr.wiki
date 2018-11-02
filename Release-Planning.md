@@ -9,6 +9,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || 2. Connect the above page to the camera input button|||
 || 3. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
 || 4. Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
+
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 3: Delete Problem | 1. Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. | November 1 ||
