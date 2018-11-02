@@ -7,8 +7,8 @@
 |Care Provider| A person who assists in preventing, identifying, or treating medical conditions for one or more patients, the secondary user of the app|
 |User ID| The unique login ID or username used by a user to log into the app|
 |Search| A user can search for their specific medical issues through keywords|
-|Problem| An injury or disease which the a patient is able to track/monitor through comments, photos and descriptions in the app and for which the patient is currently being treated by a care provider|
-|Geo-location| A Google map pin showing where the medical issue occurred and was first tracked|
+|Problem| An injury or disease which the patient is able to track/monitor through comments, photos and descriptions in the app and for which the patient is currently being treated by a care provider|
+|Geo-location| A pin showing the position on a map of Earth where the medical issue occurred and was first tracked|
 |Body location| The specific part of the body where the record photo was taken, as indicated by the user on a body location photo of themselves | 
 |Body location photo| One of two photos uploaded by the user to the app. The first is a photo of their front body and the second is a photo of the back of their body (both are full-body images)|
 |Healthcare| Efforts made to maintain or restore physical, mental, or emotional well-being especially by trained and licensed professionals (care providers)|
