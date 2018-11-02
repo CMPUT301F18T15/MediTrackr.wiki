@@ -1,4 +1,4 @@
-Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Internal deadlines with specific tasks have due dates and are assigned to specific developers.  
+Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Internal deadlines with specific tasks have due dates and are assigned to specific developers. **Any Use Case whose Subtasks section says "Follow steps in Use Case description" will have subtasks filled in later as we determine in more detail what needs to be done for those cases.**
 
 Use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
@@ -99,99 +99,97 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Body Locations 2: Add Body Location To Photo || November 13 | Veronica | 
-|Testing | Test: |||
+| Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | 
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |||
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Body Locations 3: View Body Location || November 13 | Veronica |
+| Body Locations 3: View Body Location |Follow steps in Use Case description. | November 13 | Veronica |
 |Testing | Test: |||
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 1: Specify Geolocation for Record || November 14 |David| 
+| Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
 |Testing | Test: |||
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 2: View Geolocation for Record || November 14 |David| 
+| Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
 |Testing | Test: |||
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Searching 1: Search for Records Using General Keywords || November 16 |Kyle| 
+| Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
 |Testing | Test: |||
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 1: Add Problem While Offline || November 18 | Orest, Gillien|
+| Offline Behaviour 1: Add Problem While Offline |Follow steps in Use Case description. | November 18 | Orest, Gillien|
 |Testing | Test: |||
 
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 2: Delete Problem While Offline || November 18 |Orest, Gillien|
+| Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
 |Testing | Test: |||
-
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Offline Behaviour 3: Edit Problem While Offline || November 18 |Orest, Gillien|
-|Testing | 1. |||
-
+| Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
+|Testing | Test: |||
 ## _Project Part 5_
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Searching 3: Search for Records Using Body Location || November 20 |Veronica|
-|Testing | 1. |||
+| Searching 3: Search for Records Using Body Location |Follow steps in Use Case description. | November 20 |Veronica|
+|Testing | Test: |||
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 5: Set Reminder Schedule || November 21 |Muhammad| 
-|Testing | 1. |||
+| Record Details 5: Set Reminder Schedule |Follow steps in Use Case description. | November 21 |Muhammad| 
+|Testing | Test: |||
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 6: Remind Patient to Take Photo || November 21 |Muhammad|
-|Testing | 1. |||
+| Record Details 6: Remind Patient to Take Photo |Follow steps in Use Case description. | November 21 |Muhammad|
+|Testing | Test: |||
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | 
-| Searching 2: Search for Records Using Geo-Location Keywords || November 22 |David|
-|Testing | 1. |||
+| Searching 2: Search for Records Using Geo-Location Keywords |Follow steps in Use Case description. | November 22 |David|
+|Testing | Test: |||
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 8: View Photo Record Slideshow || November 22 |Orest|
-|Testing | 1. |||
+| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|
+|Testing | Test: |||
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- ||
-| Care Provider 1: View Patients || November 24 | Gillien|
-|Testing | 1. |||
+| Care Provider 1: View Patients |Follow steps in Use Case description. | November 24 | Gillien|
+|Testing | Test: |||
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Patient Assigned 1: View Assigned Patient List || November 24 | Gillien|
-|Testing | 1. |||
+| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Gillien|
+|Testing | Test: |||
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 2: Add Patient || November 24 | Muhammad|
-|Testing | 1. |||
+| Care Provider 2: Add Patient |Follow steps in Use Case description. | November 24 | Muhammad|
+|Testing | Test: |||
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 3: View a Patient's Problems || November 24 |Veronica |
-|Testing | 1. |||
+| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Veronica |
+|Testing | Test: |||
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 7: Add Comment to Patient's Problem || November 26 |Veronica|
-|Testing | 1. ||| 
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Veronica|
+|Testing | Test: |||
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient || November 26 |David |
-|Testing | 1. |||
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
+|Testing | Test: |||
 
 | USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
