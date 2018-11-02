@@ -5,27 +5,29 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ## _Project Part 4_
 | USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | October 31 ||
-|| 2. Connect the above page to the camera input button| October 31 ||
-|| 3. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 ||
-|| 4. Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 ||
+|Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 ||
+|| 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 ||
 
 | USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 3: Delete Problem | 1. Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. | November 1 ||
+|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 ||
+|| 2. Connect the above page to the camera input button| November 1 ||
+|| 3. Ensure that the problem is added to the problem list view. | November 1 ||
+|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 ||
+
+
+| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+|Task Basics 3: Delete Problem |  | November 1 ||
 || 2. Add an X button to each problem that can be pressed by the user. | November 1||
 || 3. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1||
 || 4. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1||
 
-| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 ||
 || 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 ||
 || 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 ||
-
-| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-|Task Basics 2: Browse Problems || November 1||
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
