@@ -164,7 +164,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: |||
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- ||
+| ------------- |------------- | ------------- |------------- |
 | Care Provider 1: View Patients |Follow steps in Use Case description. | November 24 | Gillien|
 |Testing | Test: |||
 
