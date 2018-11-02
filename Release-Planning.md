@@ -5,39 +5,39 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ## _Project Part 4_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 1: Add Problem | Create new page of app where input text boxes for "Title" and "Problem Description" are displayed, connect this page to the camera input button, allow inputting title and description and ensure that the problem saves locally (to a local storage file) when a CREATE button is pressed.| October 31 ||
-|Task Basics 3: Delete Problem | Create the problem list view and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage. | October 31 ||
-|Task Basics 4: Edit Problem || October 31 ||
-|Task Basics 2: Browse Problems || October 31||
-| Record Details 2: Add Record to Problem || October 31 ||
-| Record Details 1: View All Records || October 31 ||
-| Record Details 4: Add Body Location Photo to Record || November 4 ||
-| Record Details 3: Add Geo-location to Record || November 4 | |
-| Body Locations 1: Set Body Location Photos || November 4 | |
-| Body Locations 2: Add Body Location To Photo || November 4 || 
-| Body Locations 3: View Body Location || November 4 | |
-| Geolocation and Maps 1: Specify Geolocation for Record || November 11 || 
-| Geolocation and Maps 2: View Geolocation for Record || November 11 || 
-| User Profile 1: Create Profile || November 11 | |
-| User Profile 2: Edit Personal Contact Information || November 11 || 
-| User Profile 3: View User Contact Information || November 11 | |
-| Searching 1: Search for Records Using General Keywords || November 18 || 
+|Task Basics 1: Add Problem | Create new page of app where input text boxes for "Title" and "Problem Description" are displayed, connect this page to the camera input button, allow inputting title and description and ensure that the problem saves locally (to a local storage file) when a CREATE button is pressed.| November 1 ||
+|Task Basics 3: Delete Problem | Create the problem list view and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage. | November 1 ||
+|Task Basics 4: Edit Problem || November 1 ||
+|Task Basics 2: Browse Problems || November 1||
+| Record Details 2: Add Record to Problem || November 3 ||
+| Record Details 1: View All Records || November 3 ||
+| User Profile 1: Create Profile || November 7 | |
+| User Profile 2: Edit Personal Contact Information || November 7 || 
+| User Profile 3: View User Contact Information || November 7 | |
+| Record Details 3: Add Geo-location to Record || November 9 | |
+| Body Locations 1: Set Body Location Photos || November 11 | |
+| Record Details 4: Add Body Location Photo to Record || November 11 ||
+| Body Locations 2: Add Body Location To Photo || November 11 || 
+| Body Locations 3: View Body Location || November 11 | |
+| Geolocation and Maps 1: Specify Geolocation for Record || November 14 || 
+| Geolocation and Maps 2: View Geolocation for Record || November 14 || 
+| Searching 1: Search for Records Using General Keywords || November 16 || 
 | Offline Behaviour 1: Add Problem While Offline || November 18 | |
 | Offline Behaviour 2: Delete Problem While Offline || November 18 ||
 | Offline Behaviour 3: Edit Problem While Offline || November 18 ||
 
 ## _Project Part 5_
-| USE CASE | TITLE | ESTIMATED COMPLETION |
-| ------------- | ------------- | ------------- |
-| Searching 3 | Search for Records Using Body Location | November 24 |
-| Record Details 5 | Set Reminder Schedule | November 24 | 
-| Record Details 6 | Remind Patient to Take Photo | November 24 | 
-| Searching 2 | Search for Records Using Geo-Location Keywords | November 25 |
-| Record Details 8 | View Photo Record Slideshow | November 26 | 
-| Care Provider 1 | View Patients | November 26 | 
-| Patient Assigned 1 | View Assigned Patient List | November 26 | 
-| Care Provider 2 | Add Patient | November 26 | 
-| Care Provider 3 | View a Patient's Problems | November 26 | 
-| Record Details 7 | Add Comment to Patient's Problem | December 1 | 
-| Geolocation and Maps 3 | Show all Geolocations Associated with Patient | December 1 | 
-| Wow Factor 1 | Making a Photo Notification | December 1 | 
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
+| Searching 3: Search for Records Using Body Location | November 24 |
+| Record Details 5: Set Reminder Schedule | November 24 | 
+| Record Details 6: Remind Patient to Take Photo | November 24 | 
+| Searching 2: Search for Records Using Geo-Location Keywords | November 25 |
+| Record Details 8: View Photo Record Slideshow | November 26 | 
+| Care Provider 1: View Patients | November 26 | 
+| Patient Assigned 1: View Assigned Patient List | November 26 | 
+| Care Provider 2: Add Patient | November 26 | 
+| Care Provider 3: View a Patient's Problems | November 26 | 
+| Record Details 7: Add Comment to Patient's Problem | December 1 | 
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient | December 1 | 
+| Wow Factor 1: Making a Photo Notification | December 1 | 
