@@ -5,14 +5,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ## _Project Part 4_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 1: Add Problem | Create new page of app where input text boxes for "Title" and "Problem Description" are displayed, connect this page to the camera input button, allow inputting title and description and ensure that the problem saves locally (to a local storage file) when a CREATE button is pressed.| November 1 ||
-|Task Basics 3: Delete Problem | Create the problem list view and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage. | November 1 ||
-|Task Basics 4: Edit Problem || November 1 ||
-|Task Basics 2: Browse Problems || November 1||
-| Record Details 2: Add Record to Problem || November 3 ||
-| Record Details 1: View All Records || November 3 ||
-| User Profile 1: Create Profile || November 7 | |
-| User Profile 2: Edit Personal Contact Information || November 7 || 
+|Task Basics 1: Add Problem | Create new page of app where input text boxes for "Title" and "Problem Description" are displayed, connect this page to the camera input button, allow inputting title and description and ensure that the problem saves locally (to a local storage file) when a CREATE button is pressed.| November 1 |Orest|
+|Task Basics 3: Delete Problem | Create the problem list view and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage. | November 1 |David|
+|Task Basics 4: Edit Problem || November 1 |Muhammad|
+|Task Basics 2: Browse Problems || November 1|Veronica|
+| Record Details 2: Add Record to Problem || November 3 |Gillien|
+| Record Details 1: View All Records || November 3 |Kyle|
+| User Profile 1: Create Profile || November 7 |Orest |
+| User Profile 2: Edit Personal Contact Information || November 7 |David| 
 | User Profile 3: View User Contact Information || November 7 | |
 | Record Details 3: Add Geo-location to Record || November 9 | |
 | Body Locations 1: Set Body Location Photos || November 11 | |
