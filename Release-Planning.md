@@ -165,35 +165,31 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 1: View Patients |Follow steps in Use Case description. | November 24 | Gillien|
-|Testing | Test: |||
+| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Gillien|
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Gillien|
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Gillien|
-|Testing | Test: |||
+| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Muhammad|
+|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Muhammad|
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 2: Add Patient |Follow steps in Use Case description. | November 24 | Muhammad|
-|Testing | Test: |||
+| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Veronica |
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Veronica |
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Veronica |
-|Testing | Test: |||
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Veronica|
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Veronica|
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Veronica|
-|Testing | Test: |||
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
+|Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
-|Testing | Test: |||
-
-| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Wow Factor: Accessibility |1. Implement colour blindness options for the app (different colour palettes). | December 1 |Orest|
-|Testing | Test: |||
+| Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
+||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
+|Testing | Test: Test that all pages display correctly according to the colour palette selected for each palette. | November 26 |Orest|
