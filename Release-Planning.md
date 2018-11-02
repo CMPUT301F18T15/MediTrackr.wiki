@@ -3,28 +3,54 @@ Use cases in order of planned completion. The ordering below shows the explicit 
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
 ## _Project Part 4_
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 ||
 || 2. Connect the above page to the camera input button|||
 || 3. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
 || 4. Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
 
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 3: Delete Problem | 1. Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. | November 1 ||
 || 2. Add an X button to each problem that can be pressed by the user. |||
 || 3. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". |||
 || 4. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |||
+| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 |Task Basics 4: Edit Problem | Ensure that each problem in the list view has an edit button. When pressed, the edit button should display an edit view allowing the user to edit the title, description, or date started of a problem. When the user presses SAVE, the problem must be updated in the list view and stored persistently in local storage.| November 1 ||
 |Task Basics 4: Edit Problem | Ensure that each problem in the list view has an edit button. When pressed, the edit button should display an edit view allowing the user to edit the title, description, or date started of a problem. When the user presses SAVE, the problem must be updated in the list view and stored persistently in local storage.| November 1 ||
+
+| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 |Task Basics 2: Browse Problems || November 1||
+
+| USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Record Details 2: Add Record to Problem || November 3 ||
+
+| USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Record Details 1: View All Records || November 3 ||
+
+| USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | User Profile 1: Create Profile || November 7 | |
+
+| USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | User Profile 2: Edit Personal Contact Information || November 7 || 
+
+| USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | User Profile 3: View User Contact Information || November 7 | |
+
+| USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Record Details 3: Add Geo-location to Record || November 9 | |
+
+| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| ------------- |------------- | ------------- |------------- |
 | Body Locations 1: Set Body Location Photos || November 11 | |
 | Record Details 4: Add Body Location Photo to Record || November 11 ||
 | Body Locations 2: Add Body Location To Photo || November 11 || 
