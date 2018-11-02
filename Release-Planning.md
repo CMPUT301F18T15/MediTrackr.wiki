@@ -12,6 +12,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 |Gillien|
 || Test: Pressing the back button returns the user to the home page. | October 31 |Gillien|
 
+| ------------- |------------- | ------------- |------------- |
 |Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Kyle|
 || 2. Connect the above page to the camera input button| November 1 |Kyle|
 || 3. Ensure that the problem is added to the problem list view. | November 1 |Kyle|
