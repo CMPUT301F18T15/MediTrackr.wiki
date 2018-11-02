@@ -1,4 +1,4 @@
-Use cases in order of planned completion -- use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
+Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
