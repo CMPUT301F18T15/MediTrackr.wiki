@@ -30,11 +30,16 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 2: Add Record to Problem || November 3 ||
+| Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 ||
+|| 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 ||
 
 | USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 1: View All Records || November 3 ||
+| Record Details 2: Add Record to Problem | 1. | November 3 ||
+| || November 3 ||
+| || November 3 ||
+
+
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
