@@ -5,12 +5,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ## _Project Part 4_
 | USE CASE | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-|Task Basics 1: Add Problem | Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 ||
-|| Connect the above page to the camera input button|||
-|| Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
-|| Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
-
-|Task Basics 3: Delete Problem | Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage persistently. | November 1 ||
+|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 ||
+|| 2. Connect the above page to the camera input button|||
+|| 3. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
+|| 4. Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
+|Task Basics 3: Delete Problem | 1. Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. | November 1 ||
+|| 2. Add an X button to each problem that can be pressed by the user. |||
+|| 3. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". |||
+|| 4. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |||
 |Task Basics 4: Edit Problem | Ensure that each problem in the list view has an edit button. When pressed, the edit button should display an edit view allowing the user to edit the title, description, or date started of a problem. When the user presses SAVE, the problem must be updated in the list view and stored persistently in local storage.| November 1 ||
 |Task Basics 2: Browse Problems || November 1||
 | Record Details 2: Add Record to Problem || November 3 ||
