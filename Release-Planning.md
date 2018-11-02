@@ -18,7 +18,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || 2. Connect the above page to the camera input button| November 1 ||
 || 3. Ensure that the problem is added to the problem list view. | November 1 ||
 || 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 ||
-|Testing | Test: |||
+|Testing | Test: Adding a title >30 characters is not allowed. | November 1||
+|| Test: Adding a description >300 characters is not allowed. | November 1||
+| | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1||
 
 
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
@@ -26,14 +28,15 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1||
 || 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1||
 || 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1||
-|Testing | Test: |||
+|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1||
+|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1||
 
 | USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 ||
 || 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 ||
 || 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 ||
-|Testing | Test: |||
+|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1||
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
