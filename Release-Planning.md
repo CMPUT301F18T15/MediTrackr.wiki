@@ -5,15 +5,16 @@ Use cases that are experimental will be tried early on to minimize debugging eff
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
 ## _Project Part 4_
-| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 | Gillien|
 || 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 |Gillien|
 |Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 |Gillien|
 || Test: Pressing the back button returns the user to the home page. | October 31 |Gillien|
 
-|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Kyle|
+| USE CASE | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
+|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Kyle|
 || 2. Connect the above page to the camera input button| November 1 |Kyle|
 || 3. Ensure that the problem is added to the problem list view. | November 1 |Kyle|
 || 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Kyle|
