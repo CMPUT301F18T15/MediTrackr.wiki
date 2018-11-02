@@ -9,6 +9,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || Connect the above page to the camera input button|||
 || Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
 || Ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.|||
+
 |Task Basics 3: Delete Problem | Create the problem list view (and ensure that a problem view button is created) and ensure that problems added appear in the list. Add an X button to each problem that can be pressed by the user. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". If yes, make sure the problem is removed from the list and local file storage persistently. | November 1 ||
 |Task Basics 4: Edit Problem | Ensure that each problem in the list view has an edit button. When pressed, the edit button should display an edit view allowing the user to edit the title, description, or date started of a problem. When the user presses SAVE, the problem must be updated in the list view and stored persistently in local storage.| November 1 ||
 |Task Basics 2: Browse Problems || November 1||
