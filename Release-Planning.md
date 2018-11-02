@@ -50,14 +50,17 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|
 | |2. Create a page for adding new records with space for a title and description | November 3 |Orest|
 | |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|
-| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Prest|
+| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|
 |Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|
 || Test: Adding a text record to a problem is persistent. | November 3|Orest|
 || Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message. | November 4|Orest|
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| User Profile 1: Create Profile || November 7 | |
+| User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |
+||2. Create the profile creation page for inputting user personal information. | November 5 | Orest |
+||3. Link the profile creation page to the Sign Up button | November 5 | Orest |
+||| November 6 | Orest |
 |Testing | Test: |||
 
 | USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
