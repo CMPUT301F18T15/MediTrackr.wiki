@@ -35,11 +35,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 2: Add Record to Problem | 1. | November 3 ||
-| || November 3 ||
-| || November 3 ||
-
-
+| Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 ||
+| |2. Create a page for adding new records with space for a title and description | November 3 ||
+| |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 ||
+| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 ||
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
