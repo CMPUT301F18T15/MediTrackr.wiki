@@ -5,26 +5,26 @@ Use cases that are experimental will be tried early on to minimize debugging eff
 Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
 ## _Project Part 4_
-| USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-|Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 | Gillien|
-|| 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 |Gillien|
-|Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 |Gillien|
-|| Test: Pressing the back button returns the user to the home page. | October 31 |Gillien|
+| USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |----------|
+|Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 | Orest| November 10|
+|| 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 |Orest|November 10|
+|Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 |Orest|November 10|
+|| Test: Pressing the back button returns the user to the home page. | October 31 |Orest|November 10|
 
-| USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Kyle|
-|| 2. Connect the above page to the camera input button| November 1 |Kyle|
-|| 3. Ensure that the problem is added to the problem list view. | November 1 |Kyle|
-|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Kyle|
-|Testing | Test: Adding a title >30 characters is not allowed. | November 1|Kyle|
-|| Test: Adding a description >300 characters is not allowed. | November 1|Kyle|
-| | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1|Kyle|
+| USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |----------|
+|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Orest |November 10|
+|| 2. Connect the above page to the camera input button| November 1 |Kyle|TO DO|
+|| 3. Ensure that the problem is added to the problem list view. | November 1 |Orest|November 10|
+|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Orest|TO DO|
+|Testing | Test: Adding a title >30 characters is not allowed. | November 1|Orest|November 10|
+|| Test: Adding a description >300 characters is not allowed. | November 1|Orest|November 10|
+| | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1|Orest|November 10|
 
 
-| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
+| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------ |
 |Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|David|
 || 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|David|
 || 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|David|
@@ -56,14 +56,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|
 || Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|
 
-| USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE |
 | ------------- |------------- | ------------- |------------- |
-| User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |
-||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |
-||3. Link the profile creation page to the Sign Up button | November 5 | Orest |
-||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |
-||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |
-|Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|
+| User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |November 10|
+||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |November 10|
+||3. Link the profile creation page to the Sign Up button | November 5 | Orest |November 10|
+||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |TO DO|
+||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |November 10|
+|Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|November 10|
 
 | USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
