@@ -100,23 +100,23 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | 
-|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | 
+| Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | |
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |Follow steps in Use Case description. | November 13 | Veronica |
-|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica |
+| Body Locations 3: View Body Location |Follow steps in Use Case description. | November 13 | Veronica | |
+|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
-|Testing | Test: Check that selecting a geolocation for a record is persistent and displays in  the record view in some visible way. |November 14 |David| 
+| Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| |
+|Testing | Test: Check that selecting a geolocation for a record is persistent and displays in  the record view in some visible way. |November 14 |David| |
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
-|Testing | Test: Check that if you add a geolocation to a record, the view displays the correct location added. | November 14 |David| 
+| Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| |
+|Testing | Test: Check that if you add a geolocation to a record, the view displays the correct location added. | November 14 |David| |
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
