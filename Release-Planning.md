@@ -13,7 +13,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || Test: Pressing the back button returns the user to the home page. | October 31 |Orest|November 10|
 
 | USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |----------|
+| ------------- |------------- | ------------- |------------- | ----------|
 |Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Orest |November 10|
 || 2. Connect the above page to the camera input button| November 1 |Kyle|TO DO|
 || 3. Ensure that the problem is added to the problem list view. | November 1 |Orest|November 10|
@@ -150,47 +150,47 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Remind Patient to Take Photo |Follow steps in Use Case description. | November 21 |Muhammad|
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | 
+| ------------- |------------- | ------------- |------------- |  ----------|
 | Searching 2: Search for Records Using Geo-Location Keywords |Follow steps in Use Case description. | November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|
 |Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Gillien|
 |Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Gillien|
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Muhammad|
 |Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Muhammad|
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Veronica |
 |Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Veronica |
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Veronica|
 |Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Veronica|
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
 ||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
 |Testing | Test: Test that all pages display correctly according to the colour palette selected for each palette. | November 26 |Orest|
