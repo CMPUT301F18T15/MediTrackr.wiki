@@ -84,7 +84,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | David |
 ||3. Store this as the geo-location for the record persistently. | November 9 | David |
 
-| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Veronica |
 ||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
