@@ -31,7 +31,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|David|
 || Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|David|
 
-| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |
 |Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 |Muhammad|
 || 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 |Muhammad|
@@ -78,8 +78,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: Clicking on a username shows the contact information and user ID only, but none of the regular editing information. |November 7| Orest |November 13|
 |Testing | Test: Run all JUnit tests for Patient and Care Provider, which should now pass. |November 7| Orest |November 13|
 
-| USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
+| USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------- |
 | Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | David |
 ||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | David |
 ||3. Store this as the geo-location for the record persistently. | November 9 | David |
@@ -90,8 +90,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
 ||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
 
-| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
+| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
 | Record Details 4: Add Body Location Photo to Record |1. In the record adding screen, add a field for adding a body location to a record photo. | November 12 | Veronica|
 ||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
 ||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
@@ -113,7 +113,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
 |Testing | Test: Check that selecting a geolocation for a record is persistent and displays in  the record view in some visible way. |November 14 |David| 
 
-| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |  COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |
 | Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| 
 |Testing | Test: Check that if you add a geolocation to a record, the view displays the correct location added. | November 14 |David| 
@@ -128,7 +128,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Offline Behaviour 1: Add Problem While Offline |Follow steps in Use Case description. | November 18 | Orest, Gillien|
 |Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest, Gillien|
 
-| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |
 | Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest, Gillien|
