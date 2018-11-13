@@ -38,26 +38,26 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 |Muhammad|
 |Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Muhammad|
 
-| USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 |Veronica|
-|| 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 |Veronica|
-|Testing | Test: When the record view button is pressed, an empty list view is displayed, and it is different for different problems selected. | November 3 |Veronica|
-|| Test: Pressing the back button returns the user to the problem view page. | November 3|Veronica|
+| USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |----------- |
+| Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 |Orest| November 13|
+|| 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 |Orest|November 13|
+|Testing | Test: When the record view button is pressed, an empty list view is displayed, and it is different for different problems selected. | November 3 |Orest|November 13|
+|| Test: Pressing the back button returns the user to the problem view page. | November 3|Orest|November 13|
 
 | USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
-| Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|
-| |2. Create a page for adding new records with space for a title and description | November 3 |Orest|
-| |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|
-| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|
-|Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|
-|| Test: Adding a text record to a problem is persistent. | November 3|Orest|
-|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|
-|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|
+| Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|November 13|
+| |2. Create a page for adding new records with space for a title and description | November 3 |Orest|November 13|
+| |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|November 13||
+| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|TODO|
+|Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|November 13|
+|| Test: Adding a text record to a problem is persistent. | November 3|Orest|November 13|
+|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|TODO|
+|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|TODO|
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE |
-| ------------- |------------- | ------------- |------------- |
+| ------------- |------------- | ------------- |------------- | ----------|
 | User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |November 10|
 ||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |November 10|
 ||3. Link the profile creation page to the Sign Up button | November 5 | Orest |November 10|
@@ -72,11 +72,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Gillien| 
 |Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7|Gillien| 
 
-| USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| User Profile 3: View User Contact Information | Implement the ability to click on a username to view the contact information of a user's profile. Create a new view to display only this information. | November 7 | Kyle |
-|Testing | Test: Clicking on a username shows the contact information and user ID only, but none of the regular editing information. |November 7| Kyle |
-|Testing | Test: Run all JUnit tests for Patient and Care Provider, which should now pass. |November 7| Kyle |
+| USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |COMPLETED ON DATE |
+| ------------- |------------- | ------------- |------------- |------------- |
+| User Profile 3: View User Contact Information | Implement the ability to click on a username to view the contact information of a user's profile. Create a new view to display only this information. | November 7 | Orest | November 13|
+|Testing | Test: Clicking on a username shows the contact information and user ID only, but none of the regular editing information. |November 7| Orest |November 13|
+|Testing | Test: Run all JUnit tests for Patient and Care Provider, which should now pass. |November 7| Orest |November 13|
 
 | USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
 | ------------- |------------- | ------------- |------------- |
