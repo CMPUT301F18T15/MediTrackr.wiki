@@ -98,17 +98,17 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
 |Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
 
-| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | |
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
 
-| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Body Locations 3: View Body Location |Follow steps in Use Case description. | November 13 | Veronica | |
 |Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
 
-| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
+| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |Follow steps in Use Case description. | November 14 |David| |
 |Testing | Test: Check that selecting a geolocation for a record is persistent and displays in  the record view in some visible way. |November 14 |David| |
