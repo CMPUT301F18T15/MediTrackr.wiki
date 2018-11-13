@@ -45,8 +45,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: When the record view button is pressed, an empty list view is displayed, and it is different for different problems selected. | November 3 |Orest|November 13|
 || Test: Pressing the back button returns the user to the problem view page. | November 3|Orest|November 13|
 
-| USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
+| USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------|
 | Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|November 13|
 | |2. Create a page for adding new records with space for a title and description | November 3 |Orest|November 13|
 | |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|November 13||
@@ -65,12 +65,12 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |November 10|
 |Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|November 10|
 
-| USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |
-| ------------- |------------- | ------------- |------------- |
-| User Profile 2: Edit Personal Contact Information |1. Create a profile page for a given user to view once they are signed in to the app, with an edit button. | November 7 |Gillien| 
-| |2. Create an edit profile screen that will display when the user presses the edit button with the ability to edit contact information (phone, email). | November 7 |Gillien| 
-| |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Gillien| 
-|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7|Gillien| 
+| USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------- |
+| User Profile 2: Edit Personal Contact Information |1. Create a profile page for a given user to view once they are signed in to the app, with an edit button. | November 7 |Orest| November 13|
+| |2. Create an edit profile screen that will display when the user presses the edit button with the ability to edit contact information (phone, email). | November 7 |Orest| November 13|
+| |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Orest| November 13|
+|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7|Orest| November 13|
 
 | USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |COMPLETED ON DATE |
 | ------------- |------------- | ------------- |------------- |------------- |
