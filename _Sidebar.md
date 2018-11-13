@@ -21,5 +21,6 @@
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Feedback)
 
 ## Project Part 4
+* [Meeting Notes](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4-Meeting-Notes)
 
 ## Project Part 5
