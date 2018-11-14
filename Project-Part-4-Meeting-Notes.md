@@ -12,8 +12,8 @@ Everyone should look at the code base and have a very high-level understanding o
 |Addressing Feedback| Orest | Create a more Object Orientated Design / Update UML | Nov. 18 |
 |Code Base of Prototype| Orest/Gillien| Ensure the code base is consistent (documentation, coding style etc). Must be synchronized with Unit Tests and UML Diagram| Nov. 18|
 |Code Documentation | Gilliean/Kyle| On going process. Kyle: Javadocs. Gillien: Documentation |Nov. 16|
-|Test Cases| Muhammad| Create unit tests for the new model, and create application unit tests|Nov. 18|
-|Object-Oriented Design| Orest | Update UML diagram to meet OO design. This is an on-going process |Nov. 18|
+|Test Cases| Muhammad| Create unit tests for the new model, and create application unit tests.|Nov. 18|
+|Object-Oriented Design| Orest | Update UML diagram to meet OO design. This is an on-going process and will continually change. |Nov. 18|
 |Reuse Statement| David| Follow a preset format (on discord) for acknowledging other peoples code |Nov. 18|
-|Coding the Project| Orest/Muhammah/Veronica| Implement offline behaviour, figure out the following: photos/bodylocation/geolocation | Nov. 18|
+|Coding the Project| Everyone| Implement offline behaviour, figure out the following: photos/bodylocation/geolocation | Nov. 18|
 
