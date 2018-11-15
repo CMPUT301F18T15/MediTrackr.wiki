@@ -15,9 +15,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 |Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Orest |November 10|
-|| 2. Connect the above page to the camera input button| November 1 |Kyle|TO DO|
+|| 2. Connect the above page to the camera input button| November 1 |Orest|November 14|
 || 3. Ensure that the problem is added to the problem list view. | November 1 |Orest|November 10|
-|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Orest|TO DO|
+|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Orest|November 14|
 |Testing | Test: Adding a title >30 characters is not allowed. | November 1|Orest|November 10|
 || Test: Adding a description >300 characters is not allowed. | November 1|Orest|November 10|
 | | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1|Orest|November 10|
@@ -25,18 +25,18 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |------------ |
-|Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|David|
-|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|David|
-|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|David|
-|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|David|
-|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|David|
+|Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|Orest|November 14|
+|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|Orest|TO DO|
+|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|Orest|TO DO|
+|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|Orest| TO DO|
+|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|Orest|TO DO |
 
 | USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-|Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 |Muhammad|
-|| 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 |Muhammad|
-|| 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 |Muhammad|
-|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Muhammad|
+|Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 |Orest|November 14|
+|| 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 |Orest|November 14|
+|| 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 |Orest|November 14|
+|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Orest|TO DO|
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |----------- |
@@ -61,7 +61,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |November 10|
 ||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |November 10|
 ||3. Link the profile creation page to the Sign Up button | November 5 | Orest |November 10|
-||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |TO DO|
+||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |November 14|
 ||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |November 10|
 |Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|November 10|
 
@@ -80,13 +80,13 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |------------- |
-| Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | David |
-||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | David |
-||3. Store this as the geo-location for the record persistently. | November 9 | David |
+| Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | Orest | November 14|
+||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | Orest | To Do|
+||3. Store this as the geo-location for the record persistently. | November 9 | Orest | November 14|
 
 | USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Veronica |
+| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Orest | November 14|
 ||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
 ||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
 
@@ -125,18 +125,18 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Offline Behaviour 1: Add Problem While Offline |Follow steps in Use Case description. | November 18 | Orest, Gillien|
-|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest, Gillien|
+| Offline Behaviour 1: Add Problem While Offline |Follow steps in Use Case description. | November 18 | Orest| November 14|
+|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
 
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
-|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest, Gillien|
+| Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest| November 14|November 14|
+|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest, Gillien|
-|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest, Gillien|
+| Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest| November 14|
+|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
 
 ## _Project Part 5_
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -166,23 +166,23 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Gillien|
-|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Gillien|
+| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|TODO|
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Muhammad|
-|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Muhammad|
+| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Veronica |
-|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Veronica |
+| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |TODO|
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Veronica|
-|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Veronica|
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| TODO|
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|TODO|
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
