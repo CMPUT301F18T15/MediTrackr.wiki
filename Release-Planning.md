@@ -26,10 +26,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |------------ |
 |Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|Orest|November 14|
-|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|Orest|TO DO|
-|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|Orest|TO DO|
-|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|Orest| TO DO|
-|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|Orest|TO DO |
+|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|Orest|November 15|
+|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|Orest|November 15|
+|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|Orest| November 15|
+|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|Orest|November 15|
 
 | USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
