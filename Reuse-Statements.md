@@ -1,3 +1,5 @@
+Documentation of all instances of software reuse to give proper credit to the original developers. Approval for the use of third-party libraries was obtained as appropriate and stated under the column heading _License_, where applicable.
+
 ## _Reuse Statements_
 | Author | URL | Usage Description | Last Accessed | License|
 | ------------- |------------- | ------------- |------------- |----------|
