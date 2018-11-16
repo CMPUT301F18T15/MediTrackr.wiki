@@ -101,6 +101,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Body Locations 2: Add Body Location To Photo |Follow steps in Use Case description. | November 13 | Veronica | |
+| Body Locations 2: Add Body Location To Photo |1. display front and back Body Location photos | November 13 | Veronica | |
+| |2. Enlarge Body Location photo selected to display full screen | November 13 | Veronica | |
+| |3. Allow user to place pin | November 13 | Veronica | |
+| |4. pop up prompt to confirm user is content with pin placement | November 13 | Veronica | |
+| |5. save which body location photo was used and pin placement | November 13 | Veronica | |
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
