@@ -125,6 +125,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
+| Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
 |Testing | Test: Search for keywords that do and do not exist in records, and ensure that view is correct. |November 16 |Kyle| 
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
