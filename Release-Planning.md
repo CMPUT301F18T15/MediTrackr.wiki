@@ -199,7 +199,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 6: Remind Patient to Take Photo |Follow steps in Use Case description. | November 21 |Muhammad|
+| Record Details 6: Remind Patient to Take Photo |1. The app registers that it is currently time to remind the user based on the reminder schedule| November 21 |Muhammad|
+||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
+||3. The user taps on the notification| November 21 |Muhammad|
+||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record| November 21 |Muhammad|
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
