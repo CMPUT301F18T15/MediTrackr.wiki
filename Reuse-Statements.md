@@ -8,4 +8,4 @@ Documentation of all instances of software reuse to give proper credit to the or
 | Google |https://github.com/google/gson|serialize and deserialize Java objects to JSON|2.8.5 / November 6 2018|Apache 2.0|
 |Searchly|https://github.com/searchbox-io/Jest/tree/master/jest-droid|Java HTTP Rest client for ElasticSearch|2.0.0 / November 6 2018|Apache 2.0|
 |code-mc|https://github.com/code-mc/material-icon-lib|Material Icon Library|November 6, 2018|Apache 2.0|
-||||||
+|Junit|https://junit.org/junit5/| testing framework for Java|November 6, 2018|Eclipse Public License 2.0|
