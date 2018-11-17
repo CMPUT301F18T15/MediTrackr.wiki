@@ -130,6 +130,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | | |  || |
 | Geolocation and Maps 3: View Geolocation for Record |1. add a button "View All Geo-locations" | November 14 |Orest| November 16|
 | |2. The app displays a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | |
+| |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest | |
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
