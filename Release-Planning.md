@@ -160,8 +160,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Offline Behaviour 1: Add Problem While Offline |User hits 'Save' while offline | November 18 | Orest| |
-|  |1. User hits 'Save' while offline | November 18 | Orest| November 14|
+| Offline Behaviour 1: Add Problem While Offline |1. User hits 'Save' while offline | November 18 | Orest| |
 |  |2. The app saves the data locally to a file because no network is available | November 18 | Orest| |
 |  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest| |
 |  |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 | Orest||
@@ -170,7 +169,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 2: Delete Problem While Offline |Follow steps in Use Case description. | November 18 |Orest| November 14|November 14|
+| Offline Behaviour 2: Delete Problem While Offline |1. User hits 'Delete' button while offline | November 18 |Orest| November 14|November 14|
+| |2. The app deletes the app from local storage. | November 18 |Orest| November 14| |
+| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14| |
+| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| |
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
