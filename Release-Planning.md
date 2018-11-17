@@ -109,7 +109,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |The user selects the "View Body Location" button for a photo in a selected record | November 13 | Veronica | |
+| Body Locations 3: View Body Location |1. create "View Body Location" button while viewing a record| November 13 | Veronica | |
+||2. Display proper body location photo and pin|November 13 | Veronica||
 |Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
