@@ -115,17 +115,13 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |1. make a button for user to add geolocation | November 14 | Orest | November 16 |
-| |2. The app derives the user's current location through the system's GPS tracking system and add the geo-location information to the record | November 14 | Orest | |
-| |3. IF: there is already a saved geolocation for record THEN: The app gives the user the yes/no option whether or not they want to change the geo-location for that record  | November 14 | Orest | |
-| |4. IF: the user enters yes continue to previous step THEN: overwrite previous geo-location| November 14 | Orest | |
-| |5. IF: If the user enters no cancel the process and go back to record page | November 14 | nov 16 | |
+| |2. The app derives the user's current location through the system's GPS tracking system and add the geo-location information to the record | November 14 | Orest | November 16|
+| |3. User can click on the GPS icon which will open a Google map and allow for them to specify a location|November 14|Orest|November 16|
 |Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 2: View Geolocation for Record |1. add a button "View Geo-location" which will show the geolocation of the current record | November 14 |Orest| November 16|
-| |2. The app displays the Geo-location on a pop-up map | November 14 | Orest | |
-| |3. IF: There is no geo-location for the selected record THEN: The app will display a "No geo-location added for this record" message  | November 14 | Orest | |
+| Geolocation and Maps 2: View Geolocation for Record |1. | November 14 |Orest| November 16|
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 | | |  || |
 | Geolocation and Maps 3: View Geolocation for Record |1. add a button "View All Geo-locations" | November 14 |Orest| November 16|
@@ -161,7 +157,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 5: Set Reminder Schedule |Follow steps in Use Case description. | November 21 |Muhammad| 
+| Record Details 5: Set Reminder Schedule |Follow steps in Use Case description. | November 21 |Orest| November 15| 
 |Testing | Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -182,7 +178,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
-|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|TODO|
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
@@ -192,12 +188,12 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
-|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |TODO|
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| TODO|
-|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|TODO|
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
