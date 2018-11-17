@@ -205,8 +205,17 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 5: Set Reminder Schedule |Follow steps in Use Case description. | November 21 |Orest| November 15| 
-|Testing | Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
+| Record Details 5: Set Reminder Schedule |1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar | November 21 |Orest| November 15|
+|  |2. The app displays a list of problems | November 21 |Orest| November 15| 
+|  |3. The user selects a problem | November 21 |Orest| November 15| 
+|  |4. The app displays the edit problem page | November 21 |Orest| November 15| 
+|  |5. The user selects the settings for the given problem | November 21 |Orest| November 15| 
+|  |6. The app displays the settings page | November 21 |Orest| November 15|
+|  |7. The user indicates that they would like to set reminders for the problem | November 21 |Orest| November 15|
+|  |8. The app allows the user to select a reminder schedule (ie, Every Monday at 5pm) | November 21 |Orest| November 15|
+|  |9. The user selects a reminder schedule and hits "SAVE" | November 21 |Orest| November 15|
+|  |10. The app saves the reminder schedule and returns to step 2 | November 21 |Orest| November 15|
+|| Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
