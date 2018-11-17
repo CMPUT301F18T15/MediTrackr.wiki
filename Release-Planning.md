@@ -190,7 +190,6 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||7.1 The user wants to enter a new search and uses the search input line to type in a new set of body location keywords|November 20 |Veronica||
 ||7.1.1 The app allows the user to backspace previous search entry and enter a new search set of body location keywords|November 20 |Veronica||
 ||8. The app displays the corresponding record/problem|November 20 |Veronica||
-|Testing | Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
 || Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
