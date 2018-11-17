@@ -7,4 +7,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 | Elastic NV |https://www.elastic.co| web based full text search engine |‎6.4.3 / November 6, 2018|Apache 2.0|
 | Google |https://github.com/google/gson|serialize and deserialize Java objects to JSON|2.8.5 / November 6 2018|Apache 2.0|
 |Searchly|https://github.com/searchbox-io/Jest/tree/master/jest-droid|Jest Droid is a Java HTTP Rest client for ElasticSearch|2.0.0 / November 6 2018|Apache 2.0|
+|code-mc|https://github.com/code-mc/material-icon-lib|Material Icon Library|November 6, 2018|Apache 2.0|
 ||||||
