@@ -12,4 +12,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 |Place Picker|https://developers.google.com/places/android-sdk/placepicker|||Creative Commons Attribution 3.0 License and Apache 2.0|
 ||https://www.youtube.com/watch?v=urLA8z6-l3k|Map tutorial||||
 ||https://blog.sendbird.com/android-chat-tutorial-building-a-messaging-ui|Chat messaging|||
-||https://github.com/smilefam/SendBird-Android/blob/master/app/src/main/java/com/sendbird/android/sample/utils/DateUtils.java|DateUtils|||
+||https://github.com/smilefam/SendBird-
+Android/blob/master/app/src/main/java/com/sendbird/android/sample/utils/DateUtils.java|DateUtils|||
