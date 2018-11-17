@@ -4,4 +4,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 | Author | URL | Usage Description | Last Accessed | License|
 | ------------- |------------- | ------------- |------------- |----------|
 | Name of the website or organization | The web address where the software was obtained | Where and how the software was used in our code (briefly) | The date when the software was retrieved | The license of the software or a statement of obtained approval|
+| Elastic NV |https://www.elastic.co| web based full text search engine |‎6.4.3 / November 6, 2018|Apache 2.0|
 ||||||
