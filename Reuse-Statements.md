@@ -10,6 +10,6 @@ Documentation of all instances of software reuse to give proper credit to the or
 |code-mc|https://github.com/code-mc/material-icon-lib|Material Icon Library|November 6, 2018|Apache 2.0|
 |Junit|https://junit.org/junit5/| testing framework for Java|November 6, 2018|Eclipse Public License 2.0|
 |Google|https://developers.google.com/places/android-sdk/placepicker|Place picker|November 16 2018|Creative Commons Attribution 3.0 License and Apache 2.0|
-|Mitch Tabian|https://www.youtube.com/watch?v=urLA8z6-l3k|Map tutorial||November 16, 2018|Apache 2.0|
+|Mitch Tabian|https://www.youtube.com/watch?v=urLA8z6-l3k|Map tutorial|November 16, 2018|Apache 2.0|
 |Sendbird|https://blog.sendbird.com/android-chat-tutorial-building-a-messaging-ui|Chat messaging tutorial|November 16, 2018|Apache 2.0|
 |Sendbird|https://github.com/smilefam/SendBird-Android/blob/master/app/src/main/java/com/sendbird/android/sample/utils/DateUtils.java|DateUtils Implementation|November 16, 2018 |Apache 2.0|
