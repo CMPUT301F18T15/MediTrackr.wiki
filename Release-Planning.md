@@ -177,7 +177,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 3: Edit Problem While Offline |Follow steps in Use Case description. | November 18 |Orest| November 14|
+| Offline Behaviour 3: Edit Problem While Offline |1. after a user finishes updating problem while offline | November 18 |Orest| November 14|
+|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| |
+|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| |
+|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| |
+|  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
 
 ## _Project Part 5_
