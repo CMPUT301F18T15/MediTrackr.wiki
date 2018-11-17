@@ -207,7 +207,20 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |  ----------|
-| Searching 2: Search for Records Using Geo-Location Keywords |Follow steps in Use Case description. | November 22 |David|
+| Searching 2: Search for Records Using Geo-Location Keywords |1. The user presses the search icon on the bottom bar| November 22 |David|
+||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
+||3. The user clicks on the 'Record' or 'Problem' check box and selects the 'Geo-location' option from the drop down menu| November 22 |David|
+||4. The app enables the input search line| November 22 |David|
+||5. The user types a set of comma-separated Geo-location keywords and presses the enter button| November 22 |David|
+||6. The app retrieves and displays a list of records/problems that are in the vicinity of the inputted Geo-location keywords| November 22 |David|
+||6.1 The user has clicked enter but has left the search input line blank| November 22 |David|
+||6.1.1 The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 22 |David|
+||6.2 The user enters a set of Geo-location keywords that do not match any records/problems| November 22 |David|
+||6.2.1 Instead of showing a list the app informs the user that there are no existing records/problems from the corresponding Geo-location or its vicinity| November 22 |David|
+||7. The user selects the record/problem that they were searching for| November 22 |David|
+||7.1 The user wants to enter a new search and uses the search input line to type in a new set of keywords| November 22 |David|
+||7.1.1 The app allows the user to backspace previous search entry and enter a new set of Geo-location keywords
+||8. The app displays the corresponding record/problem| November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
