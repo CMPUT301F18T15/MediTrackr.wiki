@@ -115,6 +115,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |1. make a button for user to add geolocation | November 14 | Orest | November 16 |
+| |2. The app derives the user's current location through the system's GPS tracking system and add the geo-location information to the record | Orest | Nov 16 | |
+| |3. IF: there is already a saved geolocation for record THEN: The app gives the user the yes/no option whether or not they want to change the geo-location for that record  | Orest | nov 16 | |
+| |4. IF: the user enters yes continue to previous step THEN: overwrite previous geo-location| orest | nov 16 | |
+| |5. IF: If the user enters no cancel the process and go back to record page | Orest | nov 16 | |
 |Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
