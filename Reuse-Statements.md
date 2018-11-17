@@ -6,5 +6,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 | Name of the website or organization | The web address where the software was obtained | Where and how the software was used in our code (briefly) | The date when the software was retrieved | The license of the software or a statement of obtained approval|
 | Elastic NV |https://www.elastic.co| web based full text search engine |‎6.4.3 / November 6, 2018|Apache 2.0|
 | Google |https://github.com/google/gson|serialize and deserialize Java objects to JSON|2.8.5 / November 6 2018|Apache 2.0|
-|Searchly|www.searchly.com|Jest Droid is a Java HTTP Rest client for ElasticSearch|2.0.0 / November 6 2018|Apache 2.0|
+|Searchly|https://github.com/searchbox-io/Jest/tree/master/jest-droid|Jest Droid is a Java HTTP Rest client for ElasticSearch|2.0.0 / November 6 2018|Apache 2.0|
 ||||||
