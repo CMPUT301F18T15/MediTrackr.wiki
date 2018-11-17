@@ -130,7 +130,18 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
+| Searching 1: Search for Records Using General Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
+|  |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
+|  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 16 |Kyle|
+|  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 16 |Kyle|
+|  |4. The app enables the input search line | November 16 |Kyle| 
+|  |5. The user types a set of comma-separated keywords and presses the enter button | November 16 |Kyle| 
+|  |6. The app retrieves and displays a list of records/problems that precisely match the inputted set of keywords | November 16 |Kyle| 
+|  |6.1 IF: user clicks enter but has left the search input line blank THEN:The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 |Kyle| 
+|  |6.2 IF: user enters a set of keywords that do not match any records/problems THEN: the app informs the user that there are no existing records/problems that match the inputted| November 16 |Kyle| 
+|  |7. The user selects the record/problem that they were searching for | November 16 |Kyle| 
+|  |7.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: The app allows the user to backspace previous search entry and enter a new set of keywords| November 16 |Kyle|
+|  |8. The app displays the corresponding record/problem | November 16 |Kyle| 
 | Searching 1: Search for Records Using General Keywords |Follow steps in Use Case description. | November 16 |Kyle| 
 |Testing | Test: Search for keywords that do and do not exist in records, and ensure that view is correct. |November 16 |Kyle| 
 
