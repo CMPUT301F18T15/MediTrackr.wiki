@@ -121,7 +121,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 2: View Geolocation for Record |1. | November 14 |Orest| November 16|
+| Geolocation and Maps 2: View Geolocation for Record |1. The user selects the "View Geo-location" option on the current record | November 14 |Orest| November 16|
+| |2. The app displays the Geo-location on a pop-up map| November 14 |Orest| November 16|
+| |2.1 IF: There is no geo-location for the selected record THEN: The app will display a "No geo-location added for this record" message | November 14 |Orest| November 16|
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 | | |  || |
 | Geolocation and Maps 3: View Geolocation for Record |1. add a button "View All Geo-locations" | November 14 |Orest| November 16|
