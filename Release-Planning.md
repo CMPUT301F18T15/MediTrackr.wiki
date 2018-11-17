@@ -119,8 +119,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |David| |
-|Testing | Test: Check that if you add a geolocation to a record, the view displays the correct location added. | November 14 |David| |
+| Geolocation and Maps 2: View Geolocation for Record |Follow steps in Use Case description. | November 14 |Orest| November 16|
+|Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
