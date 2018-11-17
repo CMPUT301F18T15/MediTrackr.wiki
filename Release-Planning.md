@@ -219,7 +219,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||6.2.1 Instead of showing a list the app informs the user that there are no existing records/problems from the corresponding Geo-location or its vicinity| November 22 |David|
 ||7. The user selects the record/problem that they were searching for| November 22 |David|
 ||7.1 The user wants to enter a new search and uses the search input line to type in a new set of keywords| November 22 |David|
-||7.1.1 The app allows the user to backspace previous search entry and enter a new set of Geo-location keywords
+||7.1.1 The app allows the user to backspace previous search entry and enter a new set of Geo-location keywords| November 22 |David|
 ||8. The app displays the corresponding record/problem| November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
