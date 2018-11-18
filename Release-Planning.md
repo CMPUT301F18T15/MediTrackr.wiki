@@ -128,8 +128,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 | | |  || |
 | Geolocation and Maps 3: View Geolocation for Record |1. add a button "View All Geo-locations" | November 14 |Orest| November 16|
-| |2. The app displays a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | |
-| |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest | |
+| |2. The app displays a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
+| |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
@@ -170,17 +170,17 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 2: Delete Problem While Offline |1. User hits 'Delete' button while offline | November 18 |Orest| November 14|November 14|
-| |2. The app deletes the app from local storage. | November 18 |Orest| November 14| |
-| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14| |
-| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| |
+| |2. The app deletes the app from local storage. | November 18 |Orest| November 14|November 17|
+| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14|November 17|
+| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| TODO|
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 3: Edit Problem While Offline |1. after a user finishes updating problem while offline | November 18 |Orest| November 14|
-|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| |
-|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| |
-|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| |
+|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| November 17|
+|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
+|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest|November 17|
 |  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
 
