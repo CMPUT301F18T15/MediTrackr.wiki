@@ -86,41 +86,12 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Orest | November 14|
-||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
-||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
-
-| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- | ------------- | ------------- |
-| Record Details 4: Add Body Location Photo to Record |1. In the record adding screen, add a field for adding a body location to a record photo. | November 12 | Veronica|
-||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
-||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
-||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
-|Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
-
-| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-|  Body Locations 2: Add Body Location To Photo |1. display front and back Body Location photos | November 13 | Veronica | |
-| |2. Enlarge Body Location photo selected to display full screen | November 13 | Veronica | |
-| |3. Allow user to place pin | November 13 | Veronica | |
-| |4. pop up prompt to confirm user is content with pin placement | November 13 | Veronica | |
-| |5. save which body location photo was used and pin placement | November 13 | Veronica | |
-|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
-
-| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |1. create "View Body Location" button while viewing a record| November 13 | Veronica | |
-||2. Display proper body location photo and pin|November 13 | Veronica||
-|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
-
-| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |1. make a button for user to add geolocation | November 14 | Orest | November 16 |
 | |2. The app derives the user's current location through the system's GPS tracking system and add the geo-location information to the record | November 14 | Orest | November 16|
 | |3. User can click on the GPS icon which will open a Google map and allow for them to specify a location|November 14|Orest|November 16|
 |Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
 
-| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 2: View Geolocation for Record |1. The user selects the "View Geo-location" option on the current record | November 14 |Orest| November 16|
 | |2. The app displays the Geo-location on a pop-up map| November 14 |Orest| November 16|
@@ -131,7 +102,90 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |2. The app displays a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
 | |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
 
+
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Offline Behaviour 1: Add Problem While Offline |1. User hits 'Save' while offline | November 18 | Orest| November 16 |
+|  |2. The app saves the data locally to a file because no network is available | November 18 | Orest|November 16 |
+|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
+|  |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 | Orest||
+|  |4. Once online, the app updates the database with the newly added problem | November 18 | Orest| November 16|
+|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
+
+| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Offline Behaviour 2: Delete Problem While Offline |1. User hits 'Delete' button while offline | November 18 |Orest| November 14|November 14|
+| |2. The app deletes the app from local storage. | November 18 |Orest| November 14|November 17|
+| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14|November 17|
+| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| TODO|
+|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
+
+| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Offline Behaviour 3: Edit Problem While Offline |1. after a user finishes updating problem while offline | November 18 |Orest| November 14|
+|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| November 17|
+|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
+|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest|November 17|
+|  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
+|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
+
+| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
+
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|November 17|
+|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
+
+| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
+
+| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
+
+| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
+
+## _Project Part 5_
+
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Orest | November 14|
+||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
+||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
+
+| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Record Details 4: Add Body Location Photo to Record |1. In the record adding screen, add a field for adding a body location to a record photo. | November 12 | Veronica|
+||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
+||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
+||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
+|Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
+
+| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+|  Body Locations 2: Add Body Location To Photo |1. display front and back Body Location photos | November 13 | Veronica | |
+| |2. Enlarge Body Location photo selected to display full screen | November 13 | Veronica | |
+| |3. Allow user to place pin | November 13 | Veronica | |
+| |4. pop up prompt to confirm user is content with pin placement | November 13 | Veronica | |
+| |5. save which body location photo was used and pin placement | November 13 | Veronica | |
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
+
+| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 3: View Body Location |1. create "View Body Location" button while viewing a record| November 13 | Veronica | |
+||2. Display proper body location photo and pin|November 13 | Veronica||
+|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
+
+| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
 |  |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
@@ -158,61 +212,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |  |8. The app displays the corresponding record/problem | November 16 |Kyle|   
 |Testing | Test: Search for keywords that do and do not exist in records, and ensure that view is correct. |November 16 |Kyle| 
 
-| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- | ------------- | ------------- |
-| Offline Behaviour 1: Add Problem While Offline |1. User hits 'Save' while offline | November 18 | Orest| November 16 |
-|  |2. The app saves the data locally to a file because no network is available | November 18 | Orest|November 16 |
-|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
-|  |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 | Orest||
-|  |4. Once online, the app updates the database with the newly added problem | November 18 | Orest| November 16|
-|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
-
-| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 2: Delete Problem While Offline |1. User hits 'Delete' button while offline | November 18 |Orest| November 14|November 14|
-| |2. The app deletes the app from local storage. | November 18 |Orest| November 14|November 17|
-| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14|November 17|
-| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| TODO|
-|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
-
-| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 3: Edit Problem While Offline |1. after a user finishes updating problem while offline | November 18 |Orest| November 14|
-|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| November 17|
-|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
-|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest|November 17|
-|  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
-|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
-
-| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
-|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
-
-| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|November 17|
-|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
-
-| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
-|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
-
-| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
-|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
-
-
-
-| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
-|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
-
-## _Project Part 5_
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 3: Search for Records Using Body Location |1. The user presses the search icon on the bottom bar| November 20 |Veronica||
 ||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location)|November 20 |Veronica||
@@ -230,7 +230,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||8. The app displays the corresponding record/problem|November 20 |Veronica||
 || Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
 
-| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Record Details 5: Set Reminder Schedule |1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar | November 21 |Orest| November 15|
 |  |2. The app displays a list of problems | November 21 |Orest| November 15| 
@@ -244,7 +244,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |  |10. The app saves the reminder schedule and returns to step 2 | November 21 |Orest| November 15|
 || Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
 
-| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Remind Patient to Take Photo |1. The app registers that it is currently time to remind the user based on the reminder schedule| November 21 |Muhammad|
 ||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
@@ -252,7 +252,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record| November 21 |Muhammad|
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
-| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |  ----------|
 | Searching 2: Search for Records Using Geo-Location Keywords |1. The user presses the search icon on the bottom bar| November 22 |David|
 ||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
