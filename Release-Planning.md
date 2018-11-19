@@ -254,10 +254,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |  ----------|
-| Searching 2: Search for Records Using Geo-Location Keywords |1. The user presses the search icon on the bottom bar| November 22 |David|
+| Searching 2: Search for Records Using Geo-Location Keywords |1. The user presses the search icon on the bottom bar| November 22 |Orest|November 18| 
 ||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
 ||3. The user clicks on the 'Record' or 'Problem' check box and selects the 'Geo-location' option from the drop down menu| November 22 |David|
-||4. The app enables the input search line| November 22 |David|
+||4. The app enables the input search line| November 22 |Orest|November 18| 
 ||5. The user types a set of comma-separated Geo-location keywords and presses the enter button| November 22 |David|
 ||6. The app retrieves and displays a list of records/problems that are in the vicinity of the inputted Geo-location keywords| November 22 |David|
 ||6.1 The user has clicked enter but has left the search input line blank| November 22 |David|
