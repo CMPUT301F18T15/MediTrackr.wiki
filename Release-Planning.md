@@ -214,19 +214,16 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 3: Search for Records Using Body Location |1. The user presses the search icon on the bottom bar| November 20 |Orest|November 18| 
-||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location)|November 20 |Veronica||
-||3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu|November 20 |Veronica||
-||4. The app enables the input search line|November 20 |Orest|November 18| 
-||5. The user types a set of comma-separated body location keywords and presses the enter button|November 20 |Veronica||
-||6. The app retrieves and displays a list of records/problems that are close to the inputted set of body location keywords|November 20 |Veronica||
-||6.1 The user has clicked enter but has left the search input line blank|November 20 |Veronica||
-||6.1.1 The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank|November 20 |Veronica||
-||6.2 The user enters a set of body-location keywords that do not match any records/problems|November 20 |Veronica||
-||6.2.1 Instead of showing a list the app informs the user that there are no existing records/problems that are in the vicinity of the body location keywords entered|November 20 |Veronica||
-||7. The user selects the record/problem that they were searching for|November 20 |Veronica||
-||7.1 The user wants to enter a new search and uses the search input line to type in a new set of body location keywords|November 20 |Veronica||
-||7.1.1 The app allows the user to backspace previous search entry and enter a new search set of body location keywords|November 20 |Veronica||
-||8. The app displays the corresponding record/problem|November 20 |Veronica||
+|  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 20 |Veronica|
+|  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 20 |Veronica|
+|  |4. The app enables the input search line | November 20 |Orest| November 18| 
+|  |5. The user types a set of comma-separated keywords and presses the enter button | November 20 |Veronica|
+||6. The app retrieves and displays a list of records/problems that are close to the inputted set of body location keywords| November 20 |Veronica|
+|  |6.1 IF: user clicks enter but has left the search input line blank THEN:The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 20 |Veronica|
+|  |6.2 IF: user enters a set of keywords that do not match any records/problems THEN: the app informs the user that there are no existing records/problems that match the inputted| November 20 |Veronica|
+|  |7. The user selects the record/problem that they were searching for | November 20 |Veronica| 
+|  |7.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: The app allows the user to backspace previous search entry and enter a new set of keywords| November 20 |Veronica|
+|  |8. The app displays the corresponding record/problem | November 20 |Veronica|
 || Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
