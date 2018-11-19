@@ -81,7 +81,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |------------- |
 | Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | Orest | November 14|
-||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | Orest | To Do|
+||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | Orest | November 14|
 ||3. Store this as the geo-location for the record persistently. | November 9 | Orest | November 14|
 
 | USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -188,10 +188,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
-|  |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
+|  |1. The user presses the search icon on the bottom bar | November 16 |Orest|November 18| 
 |  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 16 |Kyle|
 |  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 16 |Kyle|
-|  |4. The app enables the input search line | November 16 |Kyle| 
+|  |4. The app enables the input search line | November 16 |Orest| November 18| 
 |  |5. The user types a set of comma-separated keywords and presses the enter button | November 16 |Kyle| 
 |  |6. The app retrieves and displays a list of records/problems that precisely match the inputted set of keywords | November 16 |Kyle| 
 |  |6.1 IF: user clicks enter but has left the search input line blank THEN:The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 |Kyle| 
@@ -214,10 +214,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 3: Search for Records Using Body Location |1. The user presses the search icon on the bottom bar| November 20 |Veronica||
+| Searching 3: Search for Records Using Body Location |1. The user presses the search icon on the bottom bar| November 20 |Orest|November 18| 
 ||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location)|November 20 |Veronica||
 ||3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu|November 20 |Veronica||
-||4. The app enables the input search line|November 20 |Veronica||
+||4. The app enables the input search line|November 20 |Orest|November 18| 
 ||5. The user types a set of comma-separated body location keywords and presses the enter button|November 20 |Veronica||
 ||6. The app retrieves and displays a list of records/problems that are close to the inputted set of body location keywords|November 20 |Veronica||
 ||6.1 The user has clicked enter but has left the search input line blank|November 20 |Veronica||
