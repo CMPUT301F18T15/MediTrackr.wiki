@@ -188,7 +188,6 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
-|  |1. The user presses the search icon on the bottom bar | November 16 |Orest|November 18| 
 |  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 16 |Kyle|
 |  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 16 |Kyle|
 |  |4. The app enables the input search line | November 16 |Orest| November 18| 
