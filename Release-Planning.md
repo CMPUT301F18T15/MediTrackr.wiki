@@ -271,6 +271,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On any page the user selects on the camera icon on the bottom bar | November 26 |David |
+||2. The app displays a page to let the user pick whether they want to add a record or a problem| November 26 |David |
+||3. The user selects the record option| November 26 |David |
+||4. The app displays a list of problems| November 26 |David |
+||5. The user selects the problem they want to add their record to| November 26 |David |
+||6. The app displays the add record page, which contains a 'Geo-location' button| November 26 |David |
+||7. The user clicks the geo-location button| November 26 |David |
+||8. The app enables an external GPS location tracker and retrieves the current geo-location of the user. This information is then stored in the geo-location field and displayed to the user| November 26 |David |
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
