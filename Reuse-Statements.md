@@ -11,5 +11,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 |Junit| testing framework for Java|November 6, 2018|Eclipse Public License 2.0|https://junit.org/junit5/|
 |Google|Place picker|November 16 2018|Creative Commons Attribution 3.0 License and Apache 2.0|https://developers.google.com/places/android-sdk/placepicker|
 |Mitch Tabian|Map tutorial|November 16, 2018|Apache 2.0|https://www.youtube.com/watch?v=urLA8z6-l3k|
-|Sendbird|Chat messaging tutorial|November 16, 2018|Apache 2.0|https://blog.sendbird.com/android-chat-tutorial-building-a-messaging-ui||https://github.com/smilefam/SendBird-Android/blob/master/app/src/main/java/com/sendbird/android/sample/utils/DateUtils.java|
-|SendbirdDateUtils Implementation|November 16, 2018 |Apache 2.0|
+|Sendbird|Chat messaging tutorial|November 16, 2018|Apache 2.0|https://blog.sendbird.com/android-chat-tutorial-building-a-messaging-ui|
+|Sendbird|DateUtils Implementation|November 16, 2018 |Apache 2.0||https://github.com/smilefam/SendBird-Android/blob/master/app/src/main/java/com/sendbird/android/sample/utils/DateUtils.java|
