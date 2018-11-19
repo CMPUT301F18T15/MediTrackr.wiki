@@ -184,6 +184,33 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
 
+| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
+
+| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|November 17|
+|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
+
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
+
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
+|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
+
+
+
+| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
+
 ## _Project Part 5_
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
@@ -243,42 +270,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||8. The app displays the corresponding record/problem| November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
-| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|November 17|
-|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
-
-| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
-|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
-
-| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
-|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
-
-| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
-|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
-
-| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
-|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
-
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On any page the user selects on the camera icon on the bottom bar | November 26 |David |
-||2. The app displays a page to let the user pick whether they want to add a record or a problem| November 26 |David |
-||3. The user selects the record option| November 26 |David |
-||4. The app displays a list of problems| November 26 |David |
-||5. The user selects the problem they want to add their record to| November 26 |David |
-||6. The app displays the add record page, which contains a 'Geo-location' button| November 26 |David |
-||7. The user clicks the geo-location button| November 26 |David |
-||8. The app enables an external GPS location tracker and retrieves the current geo-location of the user. This information is then stored in the geo-location field and displayed to the user| November 26 |David |
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
