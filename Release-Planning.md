@@ -247,32 +247,29 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Remind Patient to Take Photo |1. The app registers that it is currently time to remind the user based on the reminder schedule| November 21 |Muhammad|
-||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
-||3. The user taps on the notification| November 21 |Muhammad|
-||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record| November 21 |Muhammad|
+||2. create a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
+||3. notification is clickable and  directs to problem| November 21 |Muhammad|
+||4. all steps are identical to Use Case 2 starting from step 6 to allow the user to add a record| November 21 |Muhammad|
+
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |  ----------|
-| Searching 2: Search for Records Using Geo-Location Keywords |1. The user presses the search icon on the bottom bar| November 22 |Orest|November 18| 
-||2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
-||3. The user clicks on the 'Record' or 'Problem' check box and selects the 'Geo-location' option from the drop down menu| November 22 |David|
-||4. The app enables the input search line| November 22 |Orest|November 18| 
-||5. The user types a set of comma-separated Geo-location keywords and presses the enter button| November 22 |David|
-||6. The app retrieves and displays a list of records/problems that are in the vicinity of the inputted Geo-location keywords| November 22 |David|
-||6.1 The user has clicked enter but has left the search input line blank| November 22 |David|
-||6.1.1 The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 22 |David|
-||6.2 The user enters a set of Geo-location keywords that do not match any records/problems| November 22 |David|
-||6.2.1 Instead of showing a list the app informs the user that there are no existing records/problems from the corresponding Geo-location or its vicinity| November 22 |David|
-||7. The user selects the record/problem that they were searching for| November 22 |David|
-||7.1 The user wants to enter a new search and uses the search input line to type in a new set of keywords| November 22 |David|
-||7.1.1 The app allows the user to backspace previous search entry and enter a new set of Geo-location keywords| November 22 |David|
-||8. The app displays the corresponding record/problem| November 22 |David|
+| Searching 2: Search for Records Using Geo-Location Keywords |1. create search icon on the bottom bar| November 22 |Orest|November 18| 
+||2. create search page that gives the user 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
+||3. The app enables the input search line| November 22 |Orest|November 18| 
+||4. search line takes a set of comma-separated Geo-location keywords and presses the enter button| November 22 |David|
+||5.  retrieve and display a list of records/problems that are in the vicinity of the inputted Geo-location keywords, each record/problem is clickable| November 22 |David|
+||5.1 IF user has clicked enter but has left the search input line blank -  create message "search line cannot be left blank" | November 22 |David|
+||5.2 IF user enters a set of Geo-location keywords that do not match any records/problems. THEN display message "there are no existing records/problems from the corresponding Geo-location or its vicinity"| November 22 |David|
+||6. Create backspace button so that user can create a new search| November 22 |David|
+||7. The app displays the corresponding record/problem| November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
 | USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient |Follow steps in Use Case description. | November 26 |David |
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 |David |
+||2. display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 |David |
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
