@@ -128,23 +128,29 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |1. Make a Patient Problem View button in the bottom navigation bar | November 24 |Orest |November 14|
+| Care Provider 3: View a Patient's Problems |1. Make a Patient Problem View button in the bottom navigation bar for patient accounts| November 24 |Orest |November 14|
 |  |2. Enable the button so that when it is clicked a user is directed to Patient Problem View page where they can view a list of the patient's problems | November 24| Orest | November 14|
 |Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |1. Make a View Slideshow | November 22 |Orest|November 17|
+| Record Details 8: View Photo Record Slideshow |1. Make an Image icon button in the Records View page | November 22 | Orest | November 17 |
+|  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that record, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
+|  |2. Make sure that the user can view a maximum of 10 photos in the slideshow | November 22 | Orest | November 17 |
 |Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Patient Assigned 1: View Assigned Patient List |Follow steps in Use Case description. | November 24 | Orest| November 14|
+| Patient Assigned 1: View Assigned Patient List |1. Make a Patient List button in the bottom navigator bar for care provider accounts | November 24 | Orest | November 14|
+|  |2. Enable the button so that when clicked a user is directed to a Patient View page that the user can scroll through | November 24 | Orest | November 14 |
 |Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
 
 | USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 1: Add Patient |Follow steps in Use Case description. | November 24 | Orest| November 14|
+| Care Provider 1: Add Patient |1. Make an Add Patient button in the Patient View page | November 24 | Orest| November 14|
+|  |2. Enable the button so that when clicked a user is directed to an Add Patient page | November 24 | Orest | November 14 |
+|  |3. Enable search functionalities in the page so that a care provider can search for a patient by inputting their patient ID or username and that the search will return the correct patient that matches the inputted patient's ID/username | November 24 | Orest | November 14|
+|  |4. Make an add and cancel button in the Add Patient button |
 |Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
