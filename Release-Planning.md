@@ -86,8 +86,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 1: Specify Geolocation for Record |1. make a button for user to add geolocation | November 14 | Orest | November 16 |
-| |2. The app derives the user's current location through the system's GPS tracking system and add the geo-location information to the record | November 14 | Orest | November 16|
+| Geolocation and Maps 1: Specify Geolocation for Record |1. Make a button for user to add geolocation in the record page | November 14 | Orest | November 16 |
+| |2. The app can request for location access permission, derive the user's current location through the system's GPS tracking system, and add the geo-location information to the record | November 14 | Orest | November 16|
 | |3. User can click on the GPS icon which will open a Google map and allow for them to specify a location|November 14|Orest|November 16|
 |Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
 
@@ -98,45 +98,43 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | |2.1 IF: There is no geo-location for the selected record THEN: The app will display a "No geo-location added for this record" message | November 14 |Orest| November 16|
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 | | |  || |
-| Geolocation and Maps 3: View Geolocation for Record |1. add a button "View All Geo-locations" | November 14 |Orest| November 16|
-| |2. The app displays a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
+| Geolocation and Maps 3: View Geolocation for Record |1. Make a button for user to view all geo-locations | November 14 |Orest| November 16|
+| |2. The app displays a map with markers that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
 | |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
 
 
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Offline Behaviour 1: Add Problem While Offline |1. User hits 'Save' while offline | November 18 | Orest| November 16 |
-|  |2. The app saves the data locally to a file because no network is available | November 18 | Orest|November 16 |
-|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
-|  |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 | Orest||
-|  |4. Once online, the app updates the database with the newly added problem | November 18 | Orest| November 16|
+| Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
+|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
+|  |2. After saving have the app display the Problem View page | November 18 | Orest||
+|  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
 |Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 2: Delete Problem While Offline |1. User hits 'Delete' button while offline | November 18 |Orest| November 14|November 14|
-| |2. The app deletes the app from local storage. | November 18 |Orest| November 14|November 17|
-| |3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest| November 14|November 17|
-| |4. Once online, the app updates the database to remove the problem | November 18 |Orest| November 14| TODO|
+| Offline Behaviour 2: Delete Problem While Offline |1. Enable delete button on problems list page such that the app deletes the app from local storage even when there is no network connection | November 18 |Orest| November 14|November 14|
+| |2. After deleting have the app display the Problem View page | November 18 |Orest| November 14|November 17|
+| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| TODO|
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Offline Behaviour 3: Edit Problem While Offline |1. after a user finishes updating problem while offline | November 18 |Orest| November 14|
-|  |2. The app updates the problem locally to a file because no network is available | November 18 |Orest| November 17|
-|  |2.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
-|  | 3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks) | November 18 |Orest|November 17|
-|  | 4. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
+| Offline Behaviour 3: Edit Problem While Offline |1. Enable edit button on problems list page such that the app can edit a problem even when there is no network connection | November 18 |Orest| November 14|
+|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
+|  |2. After saving have the app display the Problem View page | November 18 | Orest||
+|  | 3. Once online, the app updates the database with the newly added problem | November 18 |Orest| |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest|TODO|
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |Follow steps in Use Case description. | November 24 |Orest |November 14|
+| Care Provider 3: View a Patient's Problems |1. Make a Patient Problem View button in the bottom navigation bar | November 24 |Orest |November 14|
+|  |2. Enable the button so that when it is clicked a user is directed to Patient Problem View page where they can view a list of the patient's problems | November 24| Orest | November 14|
 |Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |Follow steps in Use Case description. | November 22 |Orest|November 17|
+| Record Details 8: View Photo Record Slideshow |1. Make a View Slideshow | November 22 |Orest|November 17|
 |Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
