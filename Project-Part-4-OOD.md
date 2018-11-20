@@ -3,7 +3,8 @@
 Potential Concerns or Assumptions:
 
 * Implementations
-    *  Stuff that is not implemented in Project Part 4 will have a note in the UML diagram saying that is it not implemented, this may make the code base look a bit 'funny'.
+    *  Stuff that is not implemented in Project Part 4 will have a note in the UML diagram saying that is it not implemented, this may make the code base look a bit 'funny' due to unused classes, they have a purpose and will be used in Project Part 5.
+
 * Duplicated Code
     * Currently, Adapters and Fragments between CareProvider and Patients will have duplicated code, this is on purpose. In Project Part 5 we will have custom XML flies for each CareProvider and Patient (no duplication), which requires us to have 2 separate adapters and fragments for each XML. This is hindsight preparation that we see will be required in Project Part 5 and has been currently completed in Part 4 (the double fragments/adapters).
     * Some classes currently have very little implementation, we expect to add more in part 5. For example, SearchFragment simple displays the view, in Project Part 5 it will require other classes to be completed, such as Filtering.
