@@ -1,5 +1,9 @@
 A list of tests that have been run manually on the app and any bugs/changes found during this process.
 
+Other Issues (not mentioned below):
+* Camera button does nothing. Should perhaps remove for the demo or make it take you to the problem view.
+* There is no sign out button.
+
 | _Test_ | _Expected Result_ | _Issues Found_ |
 |-------------------|----------|------------------------------|
 |Create a new patient called "patient612" and attempt to log in. | Sign up successful, view empty problem page.| None (passed)|
@@ -10,5 +14,7 @@ A list of tests that have been run manually on the app and any bugs/changes foun
 |Modify problem1 so the title is now problem. Log out and log in again.| Problem title should remain problem| None (passed)|
 |Log in to patient612 on another device.| Should now see problem instead of problem1|None (passed)|
 |Log in to patient612 on two devices simultaneously. Then add a new problem called "problem2" with description "description2". Log out of both devices. Log in on both devices. | Both should show the new problem problem2 |**Issue: The device that did not add the problem does not display the problem. Closing and reopening the app does not fix the problem. When both apps are uninstalled and reinstalled, the added problem is gone.** |
-| Create a new patient called "patient".| Sign up is not successful because username is too short.| |
-|Log in to patient612. Check that the
+| Create a new patient called "patient".| Sign up is not successful because username is too short.| **Issue: Toast simply says "You messed up kiddo, change username". This should be something more descriptive.**|
+| Create a new patient called "patient1" but leave phone and/or email blank. | Sign up is not successful because not all required fields are filled.| **Issue: Toast simply says "You messed up kiddo, change email". This should be something more descriptive.**|
+| Create a new patient called "patient612" | Sign up not successful because username is already taken | **Minor Issue: Toast says "Duplicated UserName", should maybe be "Duplicated Username" without capital N** |
+|Log in to patient612. Add a new record to "problem" called "record" with description "comment" and no photo.| Number of records in problem view goes up by 1. Record is visible in recycler view and can be clicked to view all information. Signing in and out and on another device shows the same thing. | None (successful)| 
