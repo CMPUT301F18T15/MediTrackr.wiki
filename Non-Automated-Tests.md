@@ -3,11 +3,12 @@ A list of tests that have been run manually on the app and any bugs/changes foun
 **Scroll to the bottom of the page to see a list of user stories.** If the requirement is complete and tested, a [COMPLETE] tag is placed at the start.
 
 Easy Fix: 
-* Description and title must have an enforced length with Toast message printed.
+* Problem description and title must have an enforced length with Toast message printed.
 * Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
 * Change record description hint to "Comment".
 * Make it so that users cannot edit their username.
 * After compressing photo, have a check for byte count -> if too large, print Toast.
+* Change record and problem to allow empty title, description, etc (default parameters)
 
 Other Issues (not mentioned below):
 * Camera button does nothing. Should perhaps remove for the demo or make it take you to the problem view.
@@ -88,7 +89,7 @@ This list of all user stories helps to track which are complete and incomplete i
 **Care Provider**
 * [COMPLETE] US 07.01.01: As a care provider, I want to add patients that I am assigned to.
 * [COMPLETE] US 07.01.02: As a care provider, I want to want to browse my patients problems.
-* US 07.01.03: As a care provider, I want to add comment records to my patients' problems
+* [COMPLETE] US 07.01.03: As a care provider, I want to add comment records to my patients' problems
 
 **Offline behavior**
 * US 08.01.01: As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
