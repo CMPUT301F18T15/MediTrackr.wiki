@@ -12,6 +12,7 @@ Other Issues (not mentioned below):
 * "**US 02.07.01:** As care provider, I want to add new comment records to a problem for my patients." I'm not sure the instant messaging between doctor and patient exactly follows this requirement. It seems like care providers literally should be able to add a new record to a patient's problem. Also, it might be good for patients to get a notification if their doctor has left them a message they have not yet read? If we're going all the way with this haha.
 * "**US 03.02.01:** As a patient, I want to edit the contact information in my profile." This only specifies editing contact information, but currently patients can edit their usernames as well. We shouldn't allow this since it's not specified as a requirement.
 * "**US 03.03.01:** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information." This is interesting wording. When would a username be shown? Is this part of searching? Can a patient search for other users? I'm not sure if this is something we need to implement for now.
+* It would be very nice if when adding a record, pressing the back button put up a prompt asking if you are sure you would like to discard your changes... just for quality of life. I keep pressing back and losing partial records.
 
 
 | _Test_ | _Expected Result_ | _Issues Found_ |
