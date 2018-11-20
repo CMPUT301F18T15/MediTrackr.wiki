@@ -1,5 +1,4 @@
-Documentation of all instances of software reuse to give proper credit to the original developers. Approval for the use of third-party libraries was obtained as appropriate and stated under the column heading _License_, where applicable.
-
+Documentation of all instances of software reuse to give proper credit to the original developers. Approval for the use of third-party libraries was obtained as appropriate.
 ## _Reuse Statements_
 
 Elastic NV, Web Based Database Service: https://www.elastic.co, 2018/10/24, Apache 2.0
