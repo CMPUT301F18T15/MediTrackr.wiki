@@ -187,7 +187,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
 |  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
 |  |3. Enable search functionalities on search fragment such that by choosing a general search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
-|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
 |  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
 |  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
 |  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
@@ -197,7 +197,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Searching 2: Search For Records Using Geo-location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
 |  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
 |  |3. Enable search functionalities on search fragment such that by choosing a geo-location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
-|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
 |  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
 |  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
 |  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
@@ -207,7 +207,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Searching 3: Search For Records Using Body Location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
 |  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
 |  |3. Enable search functionalities on search fragment such that by choosing a body location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
-|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
 |  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
 |  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
 |  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
@@ -220,30 +220,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 6: Remind Patient to Take Photo |1. The app registers that it is currently time to remind the user based on the reminder schedule| November 21 |Muhammad|
-||2. create a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
-||3. notification is clickable and  directs to problem| November 21 |Muhammad|
-||4. all steps are identical to Use Case 2 starting from step 6 to allow the user to add a record| November 21 |Muhammad|
+| Record Details 6: Remind Patient to Take Photo |1. Details to be determined |
 
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
-| USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- |  ----------|
-| Searching 2: Search for Records Using Geo-Location Keywords |1. create search icon on the bottom bar| November 22 |Orest|November 18| 
-||2. create search page that gives the user 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
-||3. The app enables the input search line| November 22 |Orest|November 18| 
-||4. search line takes a set of comma-separated Geo-location keywords and presses the enter button| November 22 |David|
-||5.  retrieve and display a list of records/problems that are in the vicinity of the inputted Geo-location keywords, each record/problem is clickable| November 22 |David|
-||5.1 IF user has clicked enter but has left the search input line blank -  create message "search line cannot be left blank" | November 22 |David|
-||5.2 IF user enters a set of Geo-location keywords that do not match any records/problems. THEN display message "there are no existing records/problems from the corresponding Geo-location or its vicinity"| November 22 |David|
-||6. Create backspace button so that user can create a new search| November 22 |David|
-||7. The app displays the corresponding record/problem| November 22 |David|
-|Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
-
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 |David |
-||2. display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 |David |
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 | Orest | November 18 |
+||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 | Orest | November 18
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
