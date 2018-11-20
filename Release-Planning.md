@@ -150,101 +150,75 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Care Provider 1: Add Patient |1. Make an Add Patient button in the Patient View page | November 24 | Orest| November 14|
 |  |2. Enable the button so that when clicked a user is directed to an Add Patient page | November 24 | Orest | November 14 |
 |  |3. Enable search functionalities in the page so that a care provider can search for a patient by inputting their patient ID or username and that the search will return the correct patient that matches the inputted patient's ID/username | November 24 | Orest | November 14|
-|  |4. Make an add and cancel button in the Add Patient button |
+|  |4. Make an add and cancel button in the Add Patient button | November 24 | Orest | November 24 |
+|  |5. Enable add and cancel buttons so that the user can add the patient to local memory and Elastic Search when the add button is clicked. Also so that the user can cancel the patient search when the cancel button is clicked, in other words transition back to the patient view list fragment |
 |Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |Follow steps in Use Case description. | November 26 |Orest| November 16|
+| Record Details 7: Add Comment to Patient's Problem |1. Make an add comment button on the view patient page | November 26 |Orest| November 16|
+|  |2. Enable the button so that the user is able to access a comment fragment where they can enter a comment in a textbox. Create an add and cancel button in this fragment | November 26 | Orest | November 16 |
+|  |3. Save the comment under the patient's problem in local memory and in Elastic Search | November 26 | Orest | November 16 |
 |Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
 
 ## _Project Part 5_
 
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Set Body Location Photos |1. Connect the app to the camera and allow the user to take and save a photo to the app. | November 11 | Orest | November 14|
-||2. Create the editing screen needed for adding a body location photo, with options to indicate that the photo is a front or back photo. | November 11 | Veronica |
-||3. Make sure that adding the body location photo is saved persistently to a user's profile. | November 11 | Veronica |||
+| Body Locations 1: Set Body Location Photos |1. Details still to be determined |
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Record Details 4: Add Body Location Photo to Record |1. In the record adding screen, add a field for adding a body location to a record photo. | November 12 | Veronica|
-||2. When the add body location button is pressed, allow the user to select a body location photo, which is then displayed. | November 12 | Veronica|
-||3. Allow the user to tap the body location to select a specific spot where the photo was taken. | November 12 | Veronica|
-||4. Save the pixel coordinates of this press and the ID of the body location photo as the body location. | November 12 | Veronica|
+| Record Details 4: Add Body Location Photo to Record |1. Details still to be determined |
 |Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-|  Body Locations 2: Add Body Location To Photo |1. display front and back Body Location photos | November 13 | Veronica | |
-| |2. Enlarge Body Location photo selected to display full screen | November 13 | Veronica | |
-| |3. Allow user to place pin | November 13 | Veronica | |
-| |4. pop up prompt to confirm user is content with pin placement | November 13 | Veronica | |
-| |5. save which body location photo was used and pin placement | November 13 | Veronica | |
+|  Body Locations 2: Add Body Location To Photo |1. Details to be determined |
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |1. create "View Body Location" button while viewing a record| November 13 | Veronica | |
-||2. Display proper body location photo and pin|November 13 | Veronica||
+| Body Locations 3: View Body Location |1. Details to be determined |
 |Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 1: Search for Records Using General Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
-|  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 16 |Kyle|
-|  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 16 |Kyle|
-|  |4. The app enables the input search line | November 16 |Orest| November 18| 
-|  |5. The user types a set of comma-separated keywords and presses the enter button | November 16 |Kyle| 
-|  |6. The app retrieves and displays a list of records/problems that precisely match the inputted set of keywords | November 16 |Kyle| 
-|  |6.1 IF: user clicks enter but has left the search input line blank THEN:The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 |Kyle| 
-|  |6.2 IF: user enters a set of keywords that do not match any records/problems THEN: the app informs the user that there are no existing records/problems that match the inputted| November 16 |Kyle| 
-|  |7. The user selects the record/problem that they were searching for | November 16 |Kyle| 
-|  |7.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: The app allows the user to backspace previous search entry and enter a new set of keywords| November 16 |Kyle|
-|  |8. The app displays the corresponding record/problem | November 16 |Kyle| 
-| Searching 2: Search For Records Using Geo-location Keywords |1. The user presses the search icon on the bottom bar | November 16 |Kyle| 
-|  |2. The app displays the search page and gives the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location) | November 16 |Kyle|
-|  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'Geo-location' option from the drop down menu | November 16 |Kyle|
-|  |4. The app enables the input search line | November 16 |Kyle|
-|  |5. The user types a set of comma-separated Geo-location keywords and presses the enter button | November 16 |Kyle|
-|  |6. The app retrieves and displays a list of records/problems that are in the vicinity of the inputted Geo-location keywords | November 16 |Kyle|
-|  |6.1 IF: user has clicked enter but has left the search input line blank THEN: The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 |Kyle|
-|  |6.2 IF: user enters a set of Geo-location keywords that do not match any records/problems THEN: the app informs the user that there are no existing records/problems from the corresponding Geo-location or its vicinity | November 16 |Kyle|
-|  |7. The user selects the record/problem that they were searching for | November 16 |Kyle|
-|  |7.1 IF: The user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: The app allows the user to backspace previous search entry and enter a new set of Geo-location keywords | November 16 |Kyle| 
-|  |8. The app displays the corresponding record/problem | November 16 |Kyle|   
-|Testing | Test: Search for keywords that do and do not exist in records, and ensure that view is correct. |November 16 |Kyle| 
+| Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a general search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
 
-| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 3: Search for Records Using Body Location |1. The user presses the search icon on the bottom bar| November 20 |Orest|November 18| 
-|  |2. give the user the 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop-down options: By Keyword Only/By Geo-location /By Body Location) | November 20 |Veronica|
-|  |3. The user clicks on the 'Record' or 'Problem' check box and selects the 'By Keyword' option from the drop down menu | November 20 |Veronica|
-|  |4. The app enables the input search line | November 20 |Orest| November 18| 
-|  |5. The user types a set of comma-separated keywords and presses the enter button | November 20 |Veronica|
-||6. The app retrieves and displays a list of records/problems that are close to the inputted set of body location keywords| November 20 |Veronica|
-|  |6.1 IF: user clicks enter but has left the search input line blank THEN:The app prompts the user to enter a set of keywords and indicates that the search line cannot be left blank| November 20 |Veronica|
-|  |6.2 IF: user enters a set of keywords that do not match any records/problems THEN: the app informs the user that there are no existing records/problems that match the inputted| November 20 |Veronica|
-|  |7. The user selects the record/problem that they were searching for | November 20 |Veronica| 
-|  |7.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: The app allows the user to backspace previous search entry and enter a new set of keywords| November 20 |Veronica|
-|  |8. The app displays the corresponding record/problem | November 20 |Veronica|
-|| Test: Check that a search for a body location returns appropriate photos (ie, correct body location photo specified, correct location pressed) | November 20 |Veronica|
+| Searching 2: Search For Records Using Geo-location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a geo-location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
 
-| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 5: Set Reminder Schedule |1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar | November 21 |Orest| November 15|
-|  |2. The app displays a list of problems | November 21 |Orest| November 15| 
-|  |3. The user selects a problem | November 21 |Orest| November 15| 
-|  |4. The app displays the edit problem page | November 21 |Orest| November 15| 
-|  |5. The user selects the settings for the given problem | November 21 |Orest| November 15| 
-|  |6. The app displays the settings page | November 21 |Orest| November 15|
-|  |7. The user indicates that they would like to set reminders for the problem | November 21 |Orest| November 15|
-|  |8. The app allows the user to select a reminder schedule (ie, Every Monday at 5pm) | November 21 |Orest| November 15|
-|  |9. The user selects a reminder schedule and hits "SAVE" | November 21 |Orest| November 15|
-|  |10. The app saves the reminder schedule and returns to step 2 | November 21 |Orest| November 15|
-|| Test: Check that the reminder schedule is persistent. Check that changing or deleting a reminder schedule is persistent. |November 21 |Muhammad| 
+| Searching 3: Search For Records Using Body Location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a body location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Record Details 5: Set Reminder Schedule |1. On the add record page make a set of frequency reminder buttons | November 27 | Orest | November 15 |
+|  |2. Enable the button such that when the user clicks on one of the buttons, the patient will receive notifications based on the frequency that they chose | November 27 | Orest | November 15 |
+ 
+
+| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Remind Patient to Take Photo |1. The app registers that it is currently time to remind the user based on the reminder schedule| November 21 |Muhammad|
 ||2. create a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified| November 21 |Muhammad|
@@ -253,7 +227,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 |Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
-| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |  ----------|
 | Searching 2: Search for Records Using Geo-Location Keywords |1. create search icon on the bottom bar| November 22 |Orest|November 18| 
 ||2. create search page that gives the user 2 check boxes on top (record/problem) and a drop down menu below for method of search (drop down options: By Keyword Only/By Geo-location /By Body Location)| November 22 |David|
@@ -266,13 +240,13 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||7. The app displays the corresponding record/problem| November 22 |David|
 |Testing | Test: Check that the geolocation keywords return valid records, and that a keyword not close to any geolocation does not return any records. Check that returned records are unique to this patient. | November 22 |David|
 
-| USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 |David |
 ||2. display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 |David |
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
-| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
 ||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
