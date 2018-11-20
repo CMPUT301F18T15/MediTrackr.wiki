@@ -14,7 +14,6 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Glossary-and-Information-Source)
 * [User Storyboard](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Storyboard)
 * [User Stories](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories)
-* [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
 
 ## Project Part 3
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
@@ -25,5 +24,6 @@
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4-Feedback)
 * [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
 * [Non-Automated Tests](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Non-Automated-Tests)
+* [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
 
 ## Project Part 5
