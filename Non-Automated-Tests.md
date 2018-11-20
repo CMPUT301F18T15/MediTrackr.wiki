@@ -55,8 +55,8 @@ This list of all user stories helps to track which are complete and incomplete i
 
 **Task Basics**
 * [COMPLETE] US 01.01.01: As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
-* US 01.01.02 (added 2018-02-14): As a patient, I want the maximum length of the task title to be at least 30 characters.
-* US 01.01.03 (added 2018-02-14): As a patient, I want the maximum length of the task description to be at least 300 characters.
+* [COMPLETE] US 01.01.02 (added 2018-02-14): As a patient, I want the maximum length of the task title to be at least 30 characters.
+* [COMPLETE] US 01.01.03 (added 2018-02-14): As a patient, I want the maximum length of the task description to be at least 300 characters.
 * [COMPLETE] US 01.02.01: As a patient, I want to view a list of my problems, with their titles, dates, and number of records.
 * [COMPLETE] US 01.03.01 (revised 2018-02-16): As a patient, I want to edit the details for any one of my problems.
 * [COMPLETE] US 01.04.01: As a patient, I want to delete a problem of mine.
@@ -69,7 +69,7 @@ This list of all user stories helps to track which are complete and incomplete i
 * US 02.04.01: As a patient, records can have a body location.
 * [COMPLETE] US 02.05.01: As a patient, records can have a title and comment.
 * [COMPLETE] US 02.06.01: As a patient, records can have a photo.
-* US 02.07.01: As care provider, I want to add new comment records to a problem for my patients.
+* [COMPLETE] US 02.07.01: As care provider, I want to add new comment records to a problem for my patients.
 * [COMPLETE] US 02.08.01: As a patient, records have a timestamp.
 * US 02.09.01: As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
 * [COMPLETE] US 02.10.01: As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
@@ -95,11 +95,11 @@ This list of all user stories helps to track which are complete and incomplete i
 * [COMPLETE] US 07.01.03: As a care provider, I want to add comment records to my patients' problems
 
 **Offline behavior**
-* US 08.01.01: As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+* [COMPLETE] US 08.01.01: As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
 
 **Photographs**
 * [COMPLETE] US 09.01.01: As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
-* US 09.01.02 (added 2018-04-06): As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
+* [COMPLETE] US 09.01.02 (added 2018-04-06): As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
 * [COMPLETE] US 09.02.01: As a patient or care provider, I want to view any attached photograph for a record.
 * US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
