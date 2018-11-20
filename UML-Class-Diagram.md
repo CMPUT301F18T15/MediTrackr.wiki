@@ -12,5 +12,5 @@ For UML readability, we did not include every single arrow. For instance. LazyLo
 Getters and Setters are not included, as they are singletons. 
 
 ![](https://imgur.com/zcDRGYO.png)
-A link is provided for better quality. Highly recommended to zoom in as well, the photo is a in a PNG format.
-https://imgur.com/zcDRGYO.png
+A link is provided for better quality.
+https://www.lucidchart.com/documents/view/ade23790-03a9-40bb-9297-f263e5619060
