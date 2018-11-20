@@ -1,15 +1,17 @@
 A list of tests that have been run manually on the app and any bugs/changes found during this process.
 
+**Scroll to the bottom of the page to see a list of user stories.** If the requirement is complete and tested, a [COMPLETE] tag is placed at the start.
+
 Other Issues (not mentioned below):
 * Camera button does nothing. Should perhaps remove for the demo or make it take you to the problem view.
 * There is no sign out button.
 * When a problem has a long description, it is cut off with "..." and the only way to view the full description is to click the edit button? We should consider either not cutting it off or having a different way to view the full problem.
 * After adding multiple problems in a row, pressing the back button a bunch of times to log out caused UI glitches. 
 * After adding a problem, pressing back does nothing the first time (ie, add a problem, then hit back to log out -> nothing happens unless back is pressed twice).
-* "US 02.05.01: As a patient, records can have a title and comment." Currently, the "comment" field is called description. We should change the hint to say Comment instead.
-* "US 02.07.01: As care provider, I want to add new comment records to a problem for my patients." I'm not sure the instant messaging between doctor and patient exactly follows this requirement. It seems like care providers literally should be able to add a new record to a patient's problem. Also, it might be good for patients to get a notification if their doctor has left them a message they have not yet read? If we're going all the way with this haha.
-* "US 03.02.01: As a patient, I want to edit the contact information in my profile." This only specifies editing contact information, but currently patients can edit their usernames as well. We shouldn't allow this since it's not specified as a requirement.
-* "US 03.03.01:As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information." This is interesting wording. When would a username be shown? Is this part of searching? Can a patient search for other users? I'm not sure if this is something we need to implement for now.
+* "**US 02.05.01:** As a patient, records can have a title and comment." Currently, the "comment" field is called description. We should change the hint to say Comment instead.
+* "**US 02.07.01:** As care provider, I want to add new comment records to a problem for my patients." I'm not sure the instant messaging between doctor and patient exactly follows this requirement. It seems like care providers literally should be able to add a new record to a patient's problem. Also, it might be good for patients to get a notification if their doctor has left them a message they have not yet read? If we're going all the way with this haha.
+* "**US 03.02.01:** As a patient, I want to edit the contact information in my profile." This only specifies editing contact information, but currently patients can edit their usernames as well. We shouldn't allow this since it's not specified as a requirement.
+* "**US 03.03.01:** As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information." This is interesting wording. When would a username be shown? Is this part of searching? Can a patient search for other users? I'm not sure if this is something we need to implement for now.
 
 
 | _Test_ | _Expected Result_ | _Issues Found_ |
