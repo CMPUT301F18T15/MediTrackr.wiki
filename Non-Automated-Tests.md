@@ -5,6 +5,7 @@ Other Issues (not mentioned below):
 * There is no sign out button.
 * When a problem has a long description, it is cut off with "..." and the only way to view the full description is to click the edit button? We should consider either not cutting it off or having a different way to view the full problem.
 * After adding multiple problems in a row, pressing the back button a bunch of times to log out caused UI glitches. 
+* After adding a problem, pressing back does nothing the first time (ie, add a problem, then hit back to log out -> nothing happens unless back is pressed twice).
 
 | _Test_ | _Expected Result_ | _Issues Found_ |
 |-------------------|----------|------------------------------|
@@ -26,3 +27,4 @@ Other Issues (not mentioned below):
 | Add a problem with description of exactly 300 characters (I copied the qwerty title above 10 times) | Should add successfully. | None (passed). |
 | Try to edit the above problem description to add one extra character. | Should not be allowed, error message should print. |**Issue: Problem with 301 character title is added anyway!** |
 | Add a problem with a description of 301 characters | Should not be allowed or added successfully, error message Toast should print. | **Issue: Problem with 301 character title is edited anyway!**| 
+| Delete two problems from patient612 consecutively. Log out and in again. | Problems should be removed | **Issue: After deleting a problem that has just been edited, pressing the back button crashes the app.** Problems still delete persistently though. |
