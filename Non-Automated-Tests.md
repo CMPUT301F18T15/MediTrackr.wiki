@@ -2,6 +2,12 @@ A list of tests that have been run manually on the app and any bugs/changes foun
 
 **Scroll to the bottom of the page to see a list of user stories.** If the requirement is complete and tested, a [COMPLETE] tag is placed at the start.
 
+Easy Fix: 
+* Description and title must have an enforced length with Toast message printed.
+* Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
+* Change record description hint to "Comment".
+* Make it so that users cannot edit their username.
+
 Other Issues (not mentioned below):
 * Camera button does nothing. Should perhaps remove for the demo or make it take you to the problem view.
 * There is no sign out button.
