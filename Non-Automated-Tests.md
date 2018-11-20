@@ -7,6 +7,7 @@ Easy Fix:
 * Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
 * Change record description hint to "Comment".
 * Make it so that users cannot edit their username.
+* After compressing photo, have a check for byte count -> if too large, print Toast.
 
 Other Issues (not mentioned below):
 * Camera button does nothing. Should perhaps remove for the demo or make it take you to the problem view.
