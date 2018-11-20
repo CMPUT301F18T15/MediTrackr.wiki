@@ -4,12 +4,12 @@ A list of tests that have been run manually on the app and any bugs/changes foun
 
 Easy Fix: 
 * Test constructors (responding to feedback)
-* Problem description and title must have an enforced length with Toast message printed.
-* Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
-* Change record description hint to "Comment".
-* Make it so that users cannot edit their username.
-* After compressing photo, have a check for byte count -> if too large, print Toast.
-* Change record and problem to allow empty title, description, etc (default parameters)
+* [FIXED] Problem description and title must have an enforced length with Toast message printed.
+* [FIXED] Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
+* [FIXED] Change record description hint to "Comment".
+* Make it so that users cannot edit their username. Edit Muhammad's intent test.
+* [TODO PART 5] After compressing photo, have a check for byte count -> if too large, print Toast.
+* [FIXED] Change record and problem to allow empty title, description, etc (default parameters)
 * Resolve issues with PlaceInfo class (remove? use different constructor?)
 * Make camera button do nothing but have gradient background
 
