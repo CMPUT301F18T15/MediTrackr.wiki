@@ -3,6 +3,7 @@ A list of tests that have been run manually on the app and any bugs/changes foun
 **Scroll to the bottom of the page to see a list of user stories.** If the requirement is complete and tested, a [COMPLETE] tag is placed at the start.
 
 Easy Fix: 
+* Test constructors (responding to feedback)
 * Problem description and title must have an enforced length with Toast message printed.
 * Stop patient from taking an 11th photo (ie, check last spot in array is null, print Toast message).
 * Change record description hint to "Comment".
