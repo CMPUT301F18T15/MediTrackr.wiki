@@ -86,7 +86,7 @@ This list of all user stories helps to track which are complete and incomplete i
 * [CLARIFICATION NEEDED] US 03.07.01 As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
 
 **Searching**
-* US 04.01.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
+* [COMPLETE] US 04.01.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
 * US 04.02.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 * US 04.03.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
