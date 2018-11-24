@@ -109,8 +109,8 @@ This list of all user stories helps to track which are complete and incomplete i
 
 **Geolocation and Maps**
 * [COMPLETE] US 10.01.01: As a patient, I want to specify a geo location on a map of a record.
-* US 10.02.01: As a patient or provider, I want to view any geo location for a record, on a map.
-* US 10.03.01: As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+*  US 10.02.01: As a patient or provider, I want to view any geo location for a record, on a map.
+* [COMPLETE] US 10.03.01: As a patient or care provider, I want to see a map of all records for a patient (that have locations).
 
 **Body-locations**
 * US 11.01.01: As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body.
