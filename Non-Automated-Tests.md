@@ -105,7 +105,7 @@ This list of all user stories helps to track which are complete and incomplete i
 * [COMPLETE] US 09.01.01: As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
 * [COMPLETE] US 09.01.02 (added 2018-04-06): As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
 * [COMPLETE] US 09.02.01: As a patient or care provider, I want to view any attached photograph for a record.
-* US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
+* [COMPLETE] US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.
 
 **Geolocation and Maps**
 * [COMPLETE] US 10.01.01: As a patient, I want to specify a geo location on a map of a record.
