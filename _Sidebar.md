@@ -29,3 +29,4 @@
 ## Project Part 5
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4:-Feedback)
 * [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
+* [Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
