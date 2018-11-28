@@ -22,7 +22,6 @@
 ## Project Part 4
 * [Meeting Notes](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4-Meeting-Notes)
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4-Feedback)
-* [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
 * [Non-Automated Tests](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Non-Automated-Tests)
 * [Potential OOD Concerns](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4-OOD)
 
@@ -30,3 +29,4 @@
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4:-Feedback)
 * [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
 * [Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
+* [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
