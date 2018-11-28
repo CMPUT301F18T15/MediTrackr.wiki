@@ -1,0 +1,19 @@
+# Feedback
+
+### Issues
+1. Timeout, port, and hostname should be made into named constants in NetworkCheckController
+      1. 
+
+2. Explicit output from the JavaDoc utility tool should be included in the repo, as per assignment description.
+      1. 
+
+3. It looks like in SaveLoadController that the saveProfile function doc describes saving to the database, but I think you just mean to disk here.
+      1. 
+4. As of right now most of the query logic/implementation seems to be handled by the ElasticSearch Controllers. Controllers are generally for mediating between Models and Views,
+and it would be ideal to have the model classes perform their own respective queries/database interactions (perhaps via static methods or using a separate data access layer), rather than bloating the controller logic.
+     1. 
+
+5. Coupling the database/query logic with the controller too much reduces the capacity to use the same controller with different data access/persistence implementations. The controller should be primarily concerned with figuring out 'what' to do,
+and delegate the 'how' to the model classes or  data access layer, rather than caring too much about the details of elastic search itself.
+     1. 
+
