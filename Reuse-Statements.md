@@ -22,3 +22,5 @@ Documentation of all instances of software reuse to give proper credit to the or
 **Android Documentation**, Understanding how to program in Android: https://developer.android.com/, 2018/11/20
 
 **Azure**, Vision API to do image recognition: https://github.com/Azure/azure-mobile-apps-android-client, 2018/11/25, Apache 2.0
+
+**Zxing Android Embedded**, Barcode scanning library for Android: https://github.com/journeyapps/zxing-android-embedded, 2018/11/25, Apache 2.0
