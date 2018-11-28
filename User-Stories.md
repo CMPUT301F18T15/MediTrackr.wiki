@@ -8,7 +8,7 @@
 * [Offline Behaviour](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#offline-behaviour)
 * [Geolocation and Maps](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#geolocation-and-maps)
 * [Body-locations](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#body-locations)
-
+* [Sys-Admin](https://github.com/CMPUT301F18T15/MediTrackr/wiki/User-Stories#sys-admin)
 All of this information was taken from Abram Hindle's user story cases for CMPUT301 Project on October 19th 2018.
 
 ## Task Basics
