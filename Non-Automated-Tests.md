@@ -87,7 +87,7 @@ This list of all user stories helps to track which are complete and incomplete i
 
 **Searching**
 * **[COMPLETE]** US 04.01.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
-* US 04.02.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
+* **[COMPLETE]** US 04.02.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
 * US 04.03.01: As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
 
 **Patient Assigned**
