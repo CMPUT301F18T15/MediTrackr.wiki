@@ -22,16 +22,17 @@ Here is a list of things that still need to be done as soon as possible. Ideally
 5. Make sure reuse statement is up to date.
 
 6. "For each source file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues." ([Part 5 Description](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=3186799)). The following is an example of a template you must use for this (go into edit mode to view and copy it properly). **There must be no errors in spelling or grammar in this header. All sentences and class names must be properly capitalized.**
-<pre>/*--------------------------------------------------------------------------
+<pre>
+/*--------------------------------------------------------------------------
  * FILE: CustomInfoWindowAdapter.java
  * 
  * PURPOSE: Creates a custom window scaling so that the display matches the
  *          user's device size. 
  * 
  * 
- *    Apache 2.0 License Notice
+ *                   Apache 2.0 License Notice
  *
- *    Copyright 2018 CMPUT301F18T15
+ *                  Copyright 2018 CMPUT301F18T15
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -45,5 +46,6 @@ Here is a list of things that still need to be done as soon as possible. Ideally
  * See the License for the specific language governing permissions and
  * limitations under the License.
  *
- --------------------------------------------------------------------------*/</pre>
+ --------------------------------------------------------------------------*/
+</pre>
 7. Write a script for the demo presentation. This can be done without needing the finished app. Come up with a storyline that walks a patient and care provider through logging in and using the app that shows off the app's features.  
