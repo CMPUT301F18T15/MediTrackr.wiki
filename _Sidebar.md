@@ -30,3 +30,4 @@
 * [Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
 * [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
+* [To Dos](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
