@@ -30,9 +30,9 @@ Here is a list of things that still need to be done as soon as possible. Ideally
  *          user's device size. 
  * 
  * 
- *                   Apache 2.0 License Notice
+ *          Apache 2.0 License Notice
  *
- *                  Copyright 2018 CMPUT301F18T15
+ *        Copyright 2018 CMPUT301F18T15
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
