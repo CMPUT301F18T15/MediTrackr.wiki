@@ -1,5 +1,6 @@
 Here is a list of things that still need to be done as soon as possible. Ideally, midnight tonight. None of them are hard.
 
+## To Dos
 1.  **Add the following new user stories ([from here](https://eclass.srv.ualberta.ca/mod/page/view.php?id=3186790)) as use cases to the wiki.** Some of them are already part of current use cases. Check before you add a new use case. If you're not sure, ask.
 * US 11.05.01 *new* As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.
 * US 11.06.01 *new* As a patient, I should be able to add body location photos.
@@ -45,7 +46,7 @@ Here is a list of things that still need to be done as soon as possible. Ideally
 </pre>
 5. Write a script for the demo presentation. This can be done without needing the finished app. Come up with a storyline that walks a patient and care provider through logging in and using the app that shows off the app's features. 
 
-_Tasks for Sunday_
+## Tasks for Sunday
 6. **Update the UML diagram** for the app to reflect the current version of the project.
 
 7. **Make sure reuse statement is up to date.** 
