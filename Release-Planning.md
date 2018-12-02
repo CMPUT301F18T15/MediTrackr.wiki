@@ -235,3 +235,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
 ||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
 |Testing | Test: Test that all pages display correctly according to the colour palette selected for each palette. | November 26 |Orest|
+
+| USE CASE 33 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
+||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
+|Testing | Test: Design remains consistent from different phones, and different APIs| November 27 |Gillien|
