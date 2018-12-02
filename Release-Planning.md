@@ -165,16 +165,18 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Set Body Location Photos |1. Details still to be determined |
+| Body Locations 1: Set Body Location Photos |1. When making a record, If no body location photos exist, patient is prompted to take front and back photos |
+||2. If Body location photos already exist, user should be able to choose from them 
+
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Record Details 4: Add Body Location Photo to Record |1. Details still to be determined |
+| Record Details 4: Add Body Location Photo to Record |1. When creating a record, If Body location photos already exist, user should be able to choose from them|
 |Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-|  Body Locations 2: Add Body Location To Photo |1. Details to be determined |
+|  Body Locations 2: Add Body Location To Photo |1. When adding Body Location photo, create button to indicate whether photo is front or back |
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -241,3 +243,27 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
 ||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
 |Testing | Test: Design remains consistent from different phones, and different APIs| November 27 |Gillien|
+
+| USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 4: Choose Body Location
+As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+
+| USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 5: Add Body Location Photo from Record|
+
+| USE CASE 36 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 6: Remove Body Location from photo|
+|
+| USE CASE 37 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body location 7: Label body location photos|
+
+| USE CASE 38 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+|Body location 8: store body-location photos locally on device and remotely|1. when adding new body-location photo, save to device and server| December 1| Orest||
+||2. when deleting body-location photo, delete from device and server| December 1| Orest||
+| Testing | Test photo is saved online by checking record from  different profile/device| December 1| Orest||
+| | ensure photo is deleted by checking record from  different profile/device| December 1| Orest||
