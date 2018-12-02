@@ -9,8 +9,8 @@
 |**Basic Flow**||
 ||1. The care provider follows the steps in Care Provider: Use Case 1 (View Patients) to view the patients they are assigned to|
 ||2. The care provider presses the '+' button|
-||3. The app displays the Add Patient view with the option to search a patient by user ID|
-||4. The care provider inputs the user ID they would like to add |
+||3. The app displays the Add Patient view with the option to search a patient by user ID or scan a QR code|
+||4. The care provider inputs the user ID they would like to add or clicks the scan button to scan a new QR code|
 ||5. The app displays the user's mini profile information to confirm with the user if the right id was entered|
 ||6. The user clicks the "ADD" button |
 ||7. The app saves the patient to the care provider's patient list and notifies the patient they have been assigned a doctor|
@@ -22,7 +22,7 @@
 ||1. The user ID must be valid and belong to a patient|
 |**Related Requirements**|US 07.01.02|
 
-| ID| Use Case 3|
+| ID| Use Case 2|
 | :--- | --- |
 | **Title**| View a Patient's Problems|
 | **Actor** | Care Provider|
@@ -31,7 +31,7 @@
 | **Pre-condition**| The care provider is viewing a list of their assigned patients|
 | **Post-condition** | Once the care provider is finished viewing a patient's problems, they will be returned to the 'Patients List' view |
 |**Basic Flow**||
-||1. After following the steps in Care Provider: Use Case 1 (View Patients), the care provider finds the patient whose problems they would like to view and clicks on the patient's name |
+||1. The care provider selects patient whose problems they would like to view and clicks on the patient's name |
 ||2. The app displays the profile view screen which presents the care provider with a list of the patient's problems, including title, date started, and number of records associated with the problem |
 |**Exceptions**||
 ||2.1 The selected patient has not created any problems beforehand|
