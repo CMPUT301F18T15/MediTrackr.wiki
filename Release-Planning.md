@@ -274,3 +274,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||2. when deleting body-location photo, delete from device and server| December 1| Orest||
 | Testing | Test photo is saved online by checking record from  different profile/device| December 1| Orest||
 | | ensure photo is deleted by checking record from  different profile/device| December 1| Orest||
+
+| USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+|Sys-Admin 1: all remote saving is done on elasticsearch|1. any updates/adds/deletes in the app are saved to elasticsearch server| December 1| Orest||
