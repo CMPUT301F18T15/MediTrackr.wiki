@@ -291,6 +291,10 @@ User Profile 5:Login on any device| when logging in to new device, pull profile 
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 6:QR code scanning| in User profile settings, create button for sharing QR code| December 1| Orest||
 ||2. generate QR code of user info| December 1| Orest||
+||3. in care provider's patient list, create scan new patient button| December 1| Orest||
+||4. clicking 'scan new patient' brings up QR scanner| December 1| Orest||
+||5. verify scanned code is patient on server| December 1| Orest||
+||6. scanned code is added to patient list| December 1| Orest||
 
 | USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
