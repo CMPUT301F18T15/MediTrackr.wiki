@@ -247,11 +247,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Body Location 4: Choose Body Location| 1. In add record page, create drop-down menu for choosing existing body location photo
-10. The app saves the body location associated with the record
+||2. The app saves the body location associated with the record| December 1| Orest||
 
 | USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 5: Add NEW Body Location Photo to Record|1. In Add Record page and Edit Record page, create button for adding new body-location photo| December 1| Orest||
+| Body Location 5: Add NEW Body Location Photo to Record|1. In Edit Record page, create button for adding new body-location photo| December 1| Orest||
 ||2. prompt the user to take a body photo| December 1| Orest||
 ||3. create buttons to indicate whether it is 'front' or 'back'| December 1| Orest||
 ||4. create "SAVE" button to store it| December 1| Orest||
