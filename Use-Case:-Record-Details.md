@@ -88,7 +88,7 @@
 ||4.1 The user has not previously uploaded a body location photo|
 ||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
 |**Constraints**||
-|**Related Requirements|US 02.04.01 |
+|**Related Requirements|US 02.04.01 and US 11.06.01 |
 
 | ID| Use Case 5|
 | :--- | --- |
@@ -184,3 +184,73 @@
 || 8.1.1 There is no previous photo, so the app does nothing  |
 |**Constraints**||
 |**Related Requirements**|US 02.10.01|
+
+| ID| Use Case 9|
+| :--- | --- |
+| **Title**| Choose Body Location|
+| **Actors**| Patient|
+| **Trigger** | The user clicks on a body location from a drop-down menu|
+| **Description/Goal** | When making a record the patient should be able to choose from available body locations to associate with a photo or record |
+| **Pre-condition**| The patient is logged into the app, the app is running, the patient has at least one problem, and is in the process of making a record |
+| **Post-condition**| The patient can choose the body location that is associated with their photo or record |
+|**Basic Flow**||
+||1. The user goes to the add record page|
+||2. The app displays the add record page|
+||3. The user takes a picture of their problem|
+||4. The app saves the picture and returns to add record page|
+||5. The user clicks on the drop-down menu for body locations |
+||6. The app displays a drop-down menu for body locations|
+||7. The user picks a body location for the record|
+||8. The app closes the drop-down menu and displays the chosen body location|
+||9. The user fills the remaining text boxes and clicks save|
+||10. The app saves the body location associated with the record
+|**Exceptions**||
+|| 4.1 Using the AI wow factor the app already automatically recognized the body location |
+|| 4.1.1 The Body location has already been chosen for the record so the user doesn't have to choose but drop down menu is 
+still enabled |
+|**Constraints**||
+|**Related Requirements**|US 11.05.01|
+
+| ID| Use Case 10|
+| :--- | --- |
+| **Title**| Remove Body Location Photo from Record|
+| **Actors**| Patient|
+| **Trigger** | The patient clicks on the Delete Body Location button in the Edit Record page|
+| **Description/Goal** | The patient should be able to remove a body location image from the record|
+| **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
+| **Post-condition**|  The body location photo should have been removed from the associated record|
+|**Basic Flow**||
+||1. The user navigates to the Edit Record page|
+||2. The app displays the Edit Record page|
+||3. The user clicks on a photo displayed under body location|
+||4. The app displays a yes or no popup box that verifies whether the user wants to delete the following body location photo|
+||5. The user clicks on yes verifying that they do want to delete the body location photo|
+||6. The app removes the body location photo from disk and memory, and also removes the body location photo from the Edit Record page|
+|**Exceptions**||
+||  5. The user clicks no from the popup box|
+||  5.1.1 The app does not delete the body location photo|
+|**Constraints**||
+|**Related Requirements**|US 11.07.01|
+
+| ID| Use Case 11|
+| :--- | --- |
+| **Title**| Remove Body Location Photo from Record|
+| **Actors**| Patient|
+| **Trigger** | The patient clicks on the Delete Body Location button in the Edit Record page|
+| **Description/Goal** | The patient should be able to remove a body location image from the record|
+| **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
+| **Post-condition**|  The body location photo should have been removed from the associated record|
+|**Basic Flow**||
+||1. The user navigates to the Edit Record page|
+||2. The app displays the Edit Record page|
+||3. The user clicks on a photo displayed under body location|
+||4. The app displays a yes or no popup box that verifies whether the user wants to delete the following body location photo|
+||5. The user clicks on yes verifying that they do want to delete the body location photo|
+||6. The app removes the body location photo from disk and memory, and also removes the body location photo from the Edit Record page|
+|**Exceptions**||
+||  5. The user clicks no from the popup box|
+||  5.1.1 The app does not delete the body location photo|
+|**Constraints**||
+|**Related Requirements**|US 11.07.01|
+
+
