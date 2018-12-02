@@ -78,19 +78,20 @@
 | **Title**| Login without Password|
 | **Actor** | Patient or Care Provider|
 | **Trigger** | The user will open the app|
-| **Description/Goal** | The user will login simply using their user ID without the use of a password|
-| **Pre-condition**| The user must be on a phone  |
+| **Description/Goal** | The user will login without entering or knowing about any password or security token |
+| **Pre-condition**| The user must be on a phone with the app open to the login page|
 | **Post-condition** | The user will see the email and telephone number associated with a username  |
 |**Basic Flow**||
 ||1. The user opens the app|
-||2. The user sees one field that is required for them to login |
+||2. The app displays a field for the user to enter their username or scan a QR code. No password field is displayed. |
+||3. The user selects one of the above methods of logging in and does not need to see or know about any password.
 |**Exceptions**||
 |**Constraints**||
 |**Related Requirements**|US 03.04.01|
 
 | ID| Use Case 5|
 | :--- | --- |
-| **Title**| Login on any device|
+| **Title**| Login on Different Device |
 | **Actor** | Patient or Care Provider|
 | **Trigger** | The user will open the app|
 | **Description/Goal** | The user will be able to login on a different device with their original profile|
@@ -98,48 +99,48 @@
 | **Post-condition** | The user will be logged in and see their profile on their new device |
 |**Basic Flow**||
 ||1. The user opens the app|
-||2. The user sees one field that is required for them to login |
-||3. The user will enter their login or scan a QR code|
+||2. The app displays a field for the user to enter their username or scan a QR code. |
+||3. The user enters their login or scans a QR code|
 ||4. Once they press login, they will be shown their home page|
-||5. The user will see that they are logged in on their original profile on a new device|
+||5. The user will see that they are logged in on their original profile on a new device, with all associated information from the original profile directly visible. |
 |**Exceptions**||
 |**Constraints**||
 |**Related Requirements**|US 03.05.01|
 
 | ID| Use Case 6|
 | :--- | --- |
-| **Title**| QR code Scanning|
+| **Title**| Scan QR Code|
 | **Actor** | Patient |
-| **Trigger** | The user will open the settings page|
-| **Description/Goal** | The user will share a QR code so a care provider can add their profile|
+| **Trigger** | The user opens the settings page|
+| **Description/Goal** | The app displays a unique QR code which a care provider can scan to add their profile|
 | **Pre-condition**| The user must be have an account |
 | **Post-condition** | The care provider will have successfully added the patient |
 |**Basic Flow**||
-||1. The user will navigate to their profile page|
-||2. The user will click the settings icons|
-||3. The user will be shown their QR code that they can share|
-||4. The user will share their QR code with a care provider|
+||1. The user navigates to their profile page|
+||2. The app displays the profile page with a settings icon|
+||3. The user clicks the settings icons|
+||4. The app displays the unique QR code|
+||5. The user shares their QR code with a care provider, who scans the QR code. |
+||6. The app adds the user's profile to the care provider's list of patients|
 |**Exceptions**||
 |**Constraints**||
 |**Related Requirements**|US 03.06.01|
 
 | ID| Use Case 7|
 | :--- | --- |
-| **Title**| Logging in on a new device with a QR code|
+| **Title**| Login by Scanning QR Code|
 | **Actor** | Patient |
 | **Trigger** | The user will open the QR code scanner|
 | **Description/Goal** |The user will activate their profile on a new device via the use of a QR code scanner|
 | **Pre-condition**| The user must be have an account |
 | **Post-condition** | The care provider will have successfully logged into their account on a new device via a QR code|
 |**Basic Flow**||
-||1. The user will open the app|
-||2. The user will click the QR code button|
-||3. The user will scan their own QR code from their original code|
-||4. The user will then be able to login on a new device via the scanning of the QR code|
+||1. The user opens the app|
+||2. The app displays the login page with a QR code button|
+||3. The user presses the QR code button|
+||4. The app launches the QR code scanner|
+||5. The user scans their QR code visible on another device|
+||6. The app logs the user in using the QR code|
 |**Exceptions**||
 |**Constraints**||
 |**Related Requirements**|US 03.07.01|
-
-
-
-
