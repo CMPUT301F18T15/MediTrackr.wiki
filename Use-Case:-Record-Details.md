@@ -69,7 +69,7 @@
 
 | ID| Use Case 4|
 | :--- | --- |
-| **Title**| Add Body Location Photo to Record|
+| **Title**| Add Body Location to Record|
 | **Actors**| Patient|
 | **Trigger** | The user follows the steps in Use Case 2: Add Records up to step 5|
 | **Description/Goal** | Allow the user to add a body location to the record|
@@ -82,52 +82,34 @@
 ||4. The app allows the user to select a body location photo (front or back) which they have previously uploaded |
 ||5. The user selects a body location photo|
 ||6. The app displays the selected body location photo |
-||7. The user touches a desired spot on the location photo |
+||7. The user touches a desired spot on the location photo and presses SAVE |
 ||8. The app converts the touch into a body location based on the part of the body selected, and returns to the add record screen. The selected body location is displayed in the record.| 
 |**Exceptions**||
 ||4.1 The user has not previously uploaded a body location photo|
-||4.1.1 The app informs the user that they have no body location photos and prompts them to create one now|
+||4.1.1 The app informs the user that they have no body location photos|
+||5.1.1 The user presses the SKIP button|
+||5.1.2 The app does not add a body location to the selected record|
 |**Constraints**||
 |**Related Requirements|US 02.04.01 and US 11.06.01 |
 
 | ID| Use Case 5|
 | :--- | --- |
-| **Title**| Set Reminder Schedule|
+| **Title**| Remind Patient to Take Consistent Photos |
 | **Actors**| Patient|
-| **Trigger** | On any page the user clicks on the list icon (leftmost icon) on the bottom bar|
-| **Description/Goal** | Allow the user to schedule reminders for a given problem|
-| **Pre-condition**| The user must be logged in, the app must be running|
-| **Post-condition**| The reminder schedule will be set and saved|
+| **Trigger** | The Patient takes a photo for a record or problem that already has similar photos|
+| **Description/Goal** | Allow the user to view a reminder to take consistent photos|
+| **Pre-condition**| The user must be logged in, the app must be running, the user must be in the process of adding a new record|
+| **Post-condition**| The user sees a reminder to take consistent photos|
 |**Basic Flow**||
-||1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar |
-||2. The app displays a list of problems |
-||3. The user selects a problem |
-||4. The app displays the edit problem page|
-||5. The user selects the settings for the given problem|
-||6. The app displays the settings page|
-||7. The user indicates that they would like to set reminders for the problem|
-||8. The app allows the user to select a reminder schedule (ie, Every Monday at 5pm)|
-||9. The user selects a reminder schedule and hits "SAVE"|
-||10. The app saves the reminder schedule and returns to step 2|
+||1. The user presses the camera button to add a new photo to a record they are adding |
+||2. The app displays the native camera interface, and if the user has already added a photo to this record, a small thumbnail of the previous image will be displayed in the bottom corner of the view |
+||3. The user takes the photo following the guidelines |
+||4. The app displays the add record page with the new photo visible|
 |**Exceptions**||
+||2.1.1 The user has not taken any photos for this record yet|
+||2.1.2 The app does not display a thumbnail|
 |**Constraints**||
 |**Related Requirements|US 02.09.01 |
-
-| ID| Use Case 6|
-| :--- | --- |
-| **Title**| Remind Patient To Take Photo|
-| **Actors**| Patient|
-| **Description/Goal** | The patient wants help taking consistent photos for their records of a problem |
-| **Trigger** |  The app registers that it is currently time to remind the user based on the reminder schedule|
-| **Pre-condition**| The user is a patient, the app is running (possibly in the background) and the user has previously set a reminder schedule|
-| **Post-condition**| The user sees a notification reminding them to add a new record for the given problem|
-|**Basic Flow**||
-||1. The app registers that it is currently time to remind the user based on the reminder schedule|
-||2. The app displays a popup notification to inform the user that they should add a new photo to their records for the problem. The problem name is specified|
-||3. The user taps on the notification|
-||4. The app follows all steps in Use Case 2 starting from step 6 to allow the user to add a record|
-|**Exceptions**||
-|**Constraints**||
 
 | ID| Use Case 7|
 | :--- | --- |
@@ -142,19 +124,15 @@
 ||2. The app displays a list of the patients of the care provider|
 ||3. The care provider selects a patient|
 ||4. The app displays a list of the problems of that patient|
-||5. The care provider selects a problem belonging to the patient selected|
-||6. The app displays a list of the problem's records|
-||7. The care provider selects the record they would like to edit|
-||8. The app computes the current timestamp and stores it in the record. Then the app displays an view record screen with a 'Doctor Comment'button |
-||9. The user clicks on the 'Doctor Comment' button |
-||10. The app displays the add comment page with an input text box |
-||9. The care provider adds a new comment and presses "ADD"|
-||10. The app saves the comment record to the selected problem and returns to step 6 where the new comment record is now displayed|
+||5. The care provider presses the Message text button at the top of the screen |
+||6. The app displays the messaging screen|
+||7. The care provider types and sends a message |
+||8. The app computes the current timestamp and stores the message|
 |**Exceptions**||
 || 2.1 The care provider does not have any patients |
 || 2.1.1 The app displays an empty patient list and displays a message indicating that there are no patients yet |
 || 4.1 The selected patient does not have any problems |
-|| 4.1.1 The app displays a message indicating that this patient has yet to add a problem |
+|| 4.1.1 No problems appear in the display view for the problem |
 |**Constraints**||
 |**Related Requirements**|US 02.07.01|
 
@@ -162,26 +140,24 @@
 | :--- | --- |
 | **Title**| View Photo Record Slideshow|
 | **Actors**| Patient|
-| **Trigger** | The user clicks on the geo-location button on the record page|
+| **Trigger** | The user clicks on the slideshow button for a given problem (photo thumbnail)|
 | **Description/Goal** |The patient would like to animate their photo records to show to their doctor|
 | **Pre-condition**| The patient is logged into the app, the app is running, the patient has at least one problem and at least one photo record to animate |
 | **Post-condition**| The patient can view and animate a slideshow of their photo records for a selected problem |
 |**Basic Flow**||
-||1. The user follows Record Details: Use Case 1 to view the records for a problem|
-||2. The app displays the problem's records to the user|
-||3. The user selects the Slideshow button|
-||4. The app switches to "Slideshow mode", displaying the first picture (ordered chronologically by timestamp)|
-||5. The user swipes to the right |
-||6. The app displays the next photo in the chronological order|
-||7. The user swipes to the left|
-||8. The app displays the previous photo in the chronological order|
-||9. The user presses the back button to exit the slideshow|
-||10. The app exits slideshow mode and returns to step 2|
+||1. The user selects the photo thumbnail on a problem with at least one photo record|
+||2. The app switches to "Slideshow mode", displaying the first picture (ordered chronologically by timestamp)|
+||3. The user swipes to the right |
+||4. The app displays the next photo in the chronological order|
+||5. The user swipes to the left|
+||6. The app displays the previous photo in the chronological order|
+||7. The user presses the back button to exit the slideshow|
+||8. The app exits slideshow mode and returns to step 2|
 |**Exceptions**||
-|| 6.1 The current photo is the last photo in the order |
-|| 6.1.1 There is no next photo, so the app does nothing |
-|| 8.1 The current photo is the previous photo in the order |
-|| 8.1.1 There is no previous photo, so the app does nothing  |
+|| 3.1 The current photo is the last photo in the order |
+|| 3.1.1 There is no next photo, so the app does nothing |
+|| 5.1 The current photo is the previous photo in the order |
+|| 5.1.1 There is no previous photo, so the app does nothing  |
 |**Constraints**||
 |**Related Requirements**|US 02.10.01|
 
