@@ -61,6 +61,8 @@
 |**Constraints**||
 |**Related Requirements**|US 11.04.01 |
 
+!! Assuming some use cases for now and will fix again later after implementation!!
+
 | ID| Use Case 4|
 | :--- | --- |
 | **Title**| Choose Body Location|
