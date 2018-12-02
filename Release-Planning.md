@@ -278,3 +278,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 |Sys-Admin 1: all remote saving is done on elasticsearch|1. any updates/adds/deletes in the app are saved to elasticsearch server| December 1| Orest||
+
+| USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 4: Login without Password|On login, only username is required| December 1| Orest||
+
+| USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 5:Login on any device| when logging in to new device, pull profile from server
