@@ -286,3 +286,13 @@ User Profile 4: Login without Password|On login, only username is required| Dece
 | USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 5:Login on any device| when logging in to new device, pull profile from server
+
+| USE CASE 42 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 6:QR code scanning| in User profile settings, create button for sharing QR code
+||2. generate QR code of user info| December 1| Orest||
+
+| USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 7:login in with QR code| create QR scanner button on login screen
+||2.create scanner that translates QR code into login information| December 1| Orest||
