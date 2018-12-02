@@ -253,4 +253,32 @@ still enabled |
 |**Constraints**||
 |**Related Requirements**|US 11.07.01|
 
+| ID| Use Case 12|
+| :--- | --- |
+| **Title**| Label Body Location Photos|
+| **Actors**| Patient|
+| **Trigger** | |
+| **Description/Goal** | The patient should be able to label body location photos|
+| **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
+| **Post-condition**|  The body location photo should be labeled|
+|**Basic Flow**||
+|**Exceptions**||
+||  |
+|**Constraints**||
+|**Related Requirements**|US 11.08.01|
+
+| ID| Use Case 13|
+| :--- | --- |
+| **Title**| Store Body Location Photos Locally|
+| **Actors**| Patient|
+| **Trigger** | |
+| **Description/Goal** | The app should be able to save body location photos locally |
+| **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
+| **Post-condition**|  The body location photo should be saved locally and remotely|
+|**Basic Flow**||
+|**Exceptions**||
+||  |
+|**Constraints**||
+|**Related Requirements**|US 11.09.01|
+
 
