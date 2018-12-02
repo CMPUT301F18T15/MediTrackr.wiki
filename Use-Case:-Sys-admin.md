@@ -1,15 +1,11 @@
 | ID| Use Case 1|
 | :-- | --- |
-| **Title**| View Assigned Patient List|
-| **Actors** | Care provider |
-| **Description/Goal** | The care provider wants to view a list of patients they are assigned to|
-| **Trigger** | The care provider clicks on the list icon (leftmost icon) in their main page|
+| **Title**| Database Usage|
+| **Actors** | Patient or Care provider|
+| **Description/Goal** | The care provider or patient will have their information saved on strictly elastic search|
+| **Trigger** | When the user updates/adds/deletes anything in the app|
 | **Pre-condition** | The user must be logged in and the app must be running|
-| **Post-condition** | The app displays a list of patients the care provider is currently assigned to|
+| **Post-condition** | The changed information will be saved onto elastic search without the user knowing|
 |**Basic Flow**||
-||1. The user selects the list icon (leftmost icon) on the main page's bottom bar |
-||2. The app displays a scrollable list of patients the care provider is currently assigned to | 
 |**Exceptions**||
-||2.1 The care provider (user) is not assigned to any patients |
-||2.1.1 The app informs the user that there does not yet exist an assigned patient and that the list is empty |
-|**Related Requirements**|US 06.01.01 |
+|**Related Requirements**|US 12.01.01|
