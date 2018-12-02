@@ -246,20 +246,27 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 4: Choose Body Location
-As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.
+| Body Location 4: Choose Body Location| 1. In add record page, create drop-down menu for choosing existing body location photo
+10. The app saves the body location associated with the record
 
 | USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 5: Add Body Location Photo from Record|
+| Body Location 5: Add NEW Body Location Photo to Record|1. In Add Record page and Edit Record page, create button for adding new body-location photo| December 1| Orest||
+||2. prompt the user to take a body photo| December 1| Orest||
+||3. create buttons to indicate whether it is 'front' or 'back'| December 1| Orest||
+||4. create "SAVE" button to store it| December 1| Orest||
+||Add Body Location Photo to record| December 1| Orest||
 
 | USE CASE 36 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 6: Remove Body Location from photo|
-|
+| Body Location 6: Remove Body Location photo|1. in edit record page, create 'remove' button beside body location photo| December 1| Orest||
+||2. If remove button selected, create pop up to ask if they are sure they want to remove photo| December 1| Orest||
+|Testing| test whether body-location photo is removed from record| December 1| Orest||
+
 | USE CASE 37 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Body location 7: Label body location photos|
+| Body location 7: Label body location photos|1. When adding new Body-location photo, add button to indicate whether front or back photo| December 1| Orest||
+| Testing |check whether app accepts body-location photo without indicating whether it is front or back| December 1| Orest||
 
 | USE CASE 38 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
