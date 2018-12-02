@@ -91,24 +91,27 @@ still enabled |
 
 | ID| Use Case 5|
 | :--- | --- |
-| **Title**| Remove Body Location Photo from Record|
+| **Title**| Add NEW Body Location Photo to Record|
 | **Actors**| Patient|
-| **Trigger** | The patient clicks on the Delete Body Location button in the Edit Record page|
-| **Description/Goal** | The patient should be able to remove a body location image from the record|
+| **Trigger** | The patient clicks on the Add Body Location button in the Edit Record page|
+| **Description/Goal** | The patient should be able to add a body location image to the record|
 | **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
-| **Post-condition**|  The body location photo should have been removed from the associated record|
+| **Post-condition**|  The body location photo should have been added to the associated record|
 |**Basic Flow**||
 ||1. The user navigates to the Edit Record page|
 ||2. The app displays the Edit Record page|
-||3. The user clicks on a photo displayed under body location|
-||4. The app displays a yes or no popup box that verifies whether the user wants to delete the following body location photo|
-||5. The user clicks on yes verifying that they do want to delete the body location photo|
-||6. The app removes the body location photo from disk and memory, and also removes the body location photo from the Edit Record page|
+||3. The user clicks on add body location button|
+||4. The app displays existing body location and button to create new photos |
+||5. The user clicks on 'create new photo' verifying that they do want to add a new body location photo|
+||6. The app prompts the user to take a body photo |
+||7. The user takes indicates whether it is 'front' or 'back' |
+||8. The user takes the photo and clicks "SAVE" to store it |
+||6. The app saves the body location photo to device and server, and also adds the body location photo to the Record|
 |**Exceptions**||
-||  5. The user clicks no from the popup box|
-||  5.1.1 The app does not delete the body location photo|
+||  6. The user clicks cancel|
+||  5.1.1 The app does not save the body location photo|
 |**Constraints**||
-|**Related Requirements**|US 11.07.01|
+|**Related Requirements**|US 11.06.01|
 
 | ID| Use Case 6|
 | :--- | --- |
