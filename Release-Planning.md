@@ -161,7 +161,7 @@ Use cases that are experimental have been tried early on to minimize debugging e
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
-|  |2. Enable the button to open the message dialog. Allow the user to type and send a message| Orest | November 16 |
+|  |2. Enable the button to open the message dialog. Allow the user to type and send a message | November 26| Orest | November 16 |
 |  |3. Save the comment under the patient's problem in local memory and in Elastic Search | November 26 | Orest | November 16 |
 |Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
 
