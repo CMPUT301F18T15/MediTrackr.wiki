@@ -16,3 +16,4 @@
 5. Coupling the database/query logic with the controller too much reduces the capacity to use the same controller with different data access/persistence implementations. The controller should be primarily concerned with figuring out 'what' to do,and delegate the 'how' to the model classes or  data access layer, rather than caring too much about the details of elastic search itself.
      1. Added various controllers such as login, register, patient, problem and record. Now each controller is focused on one specific task (for instance adding a record, deleting a record or editing a record). The views provide the controllers the necessary information needed to 'save' or 'delete' a 'record'. 
 
+
