@@ -106,7 +106,6 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
 | Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
-|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
 |  |2. After saving have the app display the Problem View page | November 18 | Orest||
 |  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
 |Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
@@ -128,8 +127,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Care Provider 3: View a Patient's Problems |1. Make a Patient Problem View button in the bottom navigation bar for patient accounts| November 24 |Orest |November 14|
-|  |2. Enable the button so that when it is clicked a user is directed to Patient Problem View page where they can view a list of the patient's problems | November 24| Orest | November 14|
+| Care Provider 2: View Patient's Problems |1. Allow a care provider to click on one of their patients in the RecyclerView. | November 24 |Orest |November 14|
+|  |2. When clicked, the care provider is directed to a view of the patient's problems. | November 24| Orest | November 14|
 |Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -148,9 +147,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 1: Add Patient |1. Make an Add Patient button in the Patient View page | November 24 | Orest| November 14|
 |  |2. Enable the button so that when clicked a user is directed to an Add Patient page | November 24 | Orest | November 14 |
-|  |3. Enable search functionalities in the page so that a care provider can search for a patient by inputting their patient ID or username and that the search will return the correct patient that matches the inputted patient's ID/username | November 24 | Orest | November 14|
-|  |4. Make an add and cancel button in the Add Patient button | November 24 | Orest | November 24 |
-|  |5. Enable add and cancel buttons so that the user can add the patient to local memory and Elastic Search when the add button is clicked. Also so that the user can cancel the patient search when the cancel button is clicked, in other words transition back to the patient view list fragment |
+|  |3. Allow care provider to search for a patient by username. | November 24 | Orest | November 14|
+|  |4. Allow care provider to search for a patient by scanning a QR code | November 24 | Orest | November 22|
+|  |4. Enable an ADD button so that the care provider can add their patient. Save the patient locally and to ElasticSearch. | November 24 | Orest | November 14 |
 |Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
