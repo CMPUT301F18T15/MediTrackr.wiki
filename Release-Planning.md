@@ -188,12 +188,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
-|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
-|  |3. Enable search functionalities on search fragment such that by choosing a general search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
-|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
-|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
-|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
-|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
+|  |2. Enable button such that after clicking, transition to the search fragment, with a search bar and radio buttons for filtering by body location or geolocation. | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a general search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search. | November 16 | Orest | November 14 |
+|  |4. For the resulting records or problems, tapping on the item should display the associated record or problem view. | November 16 | Orest | November 14 | 
+|  |5. Allow the user to backspace their query and enter a new one if desired. | November 16 | Orest | November 14 |
 
 | USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
@@ -276,22 +274,22 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-User Profile 4: Login without Password|On login, only username is required| December 1| Orest||
+User Profile 4: Login without Password|1. When logging in, ensure that no password or security token is required | September 1| Orest|September 1 (we have never had a password)|
 
 | USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-User Profile 5:Login on any device| when logging in to new device, pull profile from server| December 1| Orest||
+User Profile 5:Login on Different Device|1. When logging in to new device, pull profile from server. Enable user to log in using QR code or username. | December 1| Orest| December 1|
 
 | USE CASE 42 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-User Profile 6:QR code scanning| in User profile settings, create button for sharing QR code| December 1| Orest||
-||2. generate QR code of user info| December 1| Orest||
-||3. in care provider's patient list, create scan new patient button| December 1| Orest||
-||4. clicking 'scan new patient' brings up QR scanner| December 1| Orest||
-||5. verify scanned code is patient on server| December 1| Orest||
-||6. scanned code is added to patient list| December 1| Orest||
+User Profile 6:	Scan QR Code| In User profile settings, create button for sharing QR code.| November 25 | Orest|November 22|
+||2. Generate QR code of user info.| November 25 | Orest|November 22|
+||3. In care provider's patient list, create scan new patient button.| November 25 | Orest|November 22|
+||4. Clicking 'scan new patient' brings up QR scanner.| November 25 | Orest|November 22|
+||5. Verify scanned code is patient on server.| November 25 | Orest|November 22|
+||6. Scanned code is added to patient list.| November 25 | Orest|November 22|
 
 | USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-User Profile 7:login in with QR code| create QR scanner button on login screen| December 1| Orest||
-||2.create scanner that translates QR code into login information| December 1| Orest||
+User Profile 7:Login by Scanning QR Code| Create QR scanner button on login screen. | November 25| Orest| November 22|
+||2.Link the button to a scanner that translates QR code into login information.| November 25| Orest|November 22|
