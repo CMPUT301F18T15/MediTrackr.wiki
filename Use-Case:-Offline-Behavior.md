@@ -47,7 +47,5 @@
 ||3. The app displays the Problem View and the user may continue to use the app normally (except for network related tasks)|
 ||4. Once online, the app updates the database with the newly added problem|
 | **Exceptions** | |
-||2.1 The local file is corrupted|
-||2.1.1 The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption|
 | **Constraints** ||
 |**Related Requirements**|US 08.01.01|
