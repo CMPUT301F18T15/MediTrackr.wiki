@@ -2,6 +2,8 @@ Use cases in order of planned completion. The ordering below shows the explicit 
 
 Use cases that are experimental have been tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
+Unfinished and Future Work can be found [on this page](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Future-Work).
+
 ## _Project Part 4_
 | USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |----------|
