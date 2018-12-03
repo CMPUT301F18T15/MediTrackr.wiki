@@ -76,7 +76,7 @@
 |**Constraints**||
 |**Related Requirements**|US 11.05.01|
 
-| ID| Use Case 6|
+| ID| Use Case 5|
 | :--- | --- |
 | **Title**|  Delete Body Location Photo |
 | **Actors**| Patient|
@@ -97,7 +97,7 @@
 |**Constraints**||
 |**Related Requirements**|US 11.07.01|
 
-| ID| Use Case 8|
+| ID| Use Case 6|
 | :--- | --- |
 | **Title**| Store Body Location Photos Locally|
 | **Actors**| Patient|
