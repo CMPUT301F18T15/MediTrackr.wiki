@@ -1,8 +1,6 @@
-Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Internal deadlines with specific tasks have due dates and are assigned to specific developers. **Any Use Case whose Subtasks section says "Follow steps in Use Case description"** will have subtasks filled in later as we determine in more detail what needs to be done for those cases.
+Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Internal deadlines with specific tasks have due dates and are assigned to specific developers. 
 
-Use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
-
-Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
+Use cases that are experimental have been tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
 ## _Project Part 4_
 | USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
