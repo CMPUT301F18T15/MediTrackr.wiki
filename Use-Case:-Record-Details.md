@@ -111,7 +111,7 @@
 |**Constraints**||
 |**Related Requirements|US 02.09.01 |
 
-| ID| Use Case 7|
+| ID| Use Case 6|
 | :--- | --- |
 | **Title**| Add Comment to Patient's Problem|
 | **Actors**| Care Provider|
@@ -136,7 +136,7 @@
 |**Constraints**||
 |**Related Requirements**|US 02.07.01|
 
-| ID| Use Case 8|
+| ID| Use Case 7|
 | :--- | --- |
 | **Title**| View Photo Record Slideshow|
 | **Actors**| Patient|
