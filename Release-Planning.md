@@ -134,10 +134,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |1. Make an Image icon button in the Records View page | November 22 | Orest | November 17 |
-|  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that record, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
-|  |2. Make sure that the user can view a maximum of 10 photos in the slideshow | November 22 | Orest | November 17 |
-|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
+| Record Details 8: View Photo Record Slideshow |1. Make an Image icon button on the problem view page for the slideshow | November 22 | Orest | November 17 |
+|  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that problem, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
+|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). |November 22 |Orest|November 17|
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
