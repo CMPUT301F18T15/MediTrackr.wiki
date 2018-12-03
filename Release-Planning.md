@@ -185,7 +185,7 @@ Use cases that are experimental have been tried early on to minimize debugging e
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 | Orest | November 18 |
 ||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient. If there is no geolocation associated, an empty map is displayed. |November 26 | Orest | November 18
-|Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
+|Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |Veronica | December 3| 
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
