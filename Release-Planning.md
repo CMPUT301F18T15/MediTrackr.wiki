@@ -248,9 +248,9 @@ User Profile 7:Login by Scanning QR Code| Create QR scanner button on login scre
 
 | USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
-||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.|December 1|
-||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
+| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. | December 2 | Orest | December 2|
+||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.| December 2 | Orest | December 2|
+||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.| December 2 | Orest | December 2|
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
 
 | USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
