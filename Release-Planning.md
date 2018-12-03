@@ -205,11 +205,6 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
 |Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
 
-| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |1. Make a new field on the record view page and display the body location photo with specific location pin.  |December 2|
-|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
-
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
@@ -242,52 +237,15 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 ||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient. If there is no geolocation associated, an empty map is displayed. |November 26 | Orest | November 18
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
-| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
-||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
-|Testing | Test: Test that all pages display correctly according to the colour palette selected for each palette. | November 26 |Orest|
-
 | USE CASE 33 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
 ||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
 |Testing | Test: Design remains consistent from different phones, and different APIs| November 27 |Gillien|
 
-| USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 4: Choose Body Location| 1. In add record page, create drop-down menu for choosing existing body location photo
-||2. The app saves the body location associated with the record| December 1| Orest||
-
-| USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 5: Add NEW Body Location Photo to Record|1. In Edit Record page, create button for adding new body-location photo| December 1| Orest||
-||2. prompt the user to take a body photo| December 1| Orest||
-||3. create buttons to indicate whether it is 'front' or 'back'| December 1| Orest||
-||4. create "SAVE" button to store it| December 1| Orest||
-||Add Body Location Photo to record| December 1| Orest||
-
-| USE CASE 36 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Body Location 6: Remove Body Location photo|1. in edit record page, create 'remove' button beside body location photo| December 1| Orest||
-||2. If remove button selected, create pop up to ask if they are sure they want to remove photo| December 1| Orest||
-|Testing| test whether body-location photo is removed from record| December 1| Orest||
-
-| USE CASE 37 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Body location 7: Label body location photos|1. When adding new Body-location photo, add button to indicate whether front or back photo| December 1| Orest||
-| Testing |check whether app accepts body-location photo without indicating whether it is front or back| December 1| Orest||
-
-| USE CASE 38 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-|Body location 8: store body-location photos locally on device and remotely|1. when adding new body-location photo, save to device and server| December 1| Orest||
-||2. when deleting body-location photo, delete from device and server| December 1| Orest||
-| Testing | Test photo is saved online by checking record from  different profile/device| December 1| Orest||
-| | ensure photo is deleted by checking record from  different profile/device| December 1| Orest||
-
 | USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-|Sys-Admin 1: all remote saving is done on elasticsearch|1. any updates/adds/deletes in the app are saved to elasticsearch server| December 1| Orest||
+|Sys-Admin 1: ElasticSearch|1. Any updates/adds/deletes in the app are saved to ElasticSearch server and no other database. | October 31 | Orest| October 25|
 
 | USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
