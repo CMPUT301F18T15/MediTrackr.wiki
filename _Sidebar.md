@@ -33,4 +33,3 @@
 * [Wow Factors](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Wow-Factor)
 * [Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
 * [Demo Script](https://github.com/CMPUT301F18T15/MediTrackr/wiki/demo-script)
-* [To Dos](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
