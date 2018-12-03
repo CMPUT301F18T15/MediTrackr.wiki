@@ -22,7 +22,6 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 || Test: Adding a description >300 characters is not allowed. | November 1|Orest|November 10|
 | | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1|Orest|November 10|
 
-
 | USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |------------ |
 |Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|Orest|November 14|
@@ -96,64 +95,63 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Geolocation and Maps 2: View Geolocation for Record |1. When user views a record, display a map with geolocation pin| November 14 |Orest| November 16|
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
 
-| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 3: View Geolocation for Record |1. Make a button for user to view all geo-locations | November 14 |Orest| November 16|
+| Geolocation and Maps 3: View All Geolocations for Patient |1. Make a button for user to view all geo-locations | November 14 |Orest| November 16|
 | |2. The app displays a map with markers that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
 | |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
 
-| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Photographs 1: Attach Photo To Record |1. Enable user to take a photo using the app's camera. | October 31 | Orest| November 1 |
+|  |2. Save the photo to the new record when the user hits ADD RECORD. Allow no more than 10 photos to be attached | | October 31 | Orest| November 1 |
+|Testing | Test: Check that a no more than 10 photos can be added and that all display properly. |November 18 | Orest|November 1|
+
+| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Photographs 2: View Record's Photograph |1. When the user views a record, allow them to see all photos attached to that record. | October 31 | Orest| November 1 |
+|Testing | Test: Check that if there are 10 photos, all display properly. |November 18 | Orest |November 1|
+
+| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
 | Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
 |  |2. After saving have the app display the Problem View page | November 18 | Orest||
 |  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
 |Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|November 16|
 
-
-| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- | ------------- | ------------- |
-| Photographs 1: Attach Photo To Record |1. Enable user to take a photo using the app's camera. | October 31 | Orest| November 1 |
-|  |2. Save the photo to the new record when the user hits ADD RECORD. Allow no more than 10 photos to be attached | | October 31 | Orest| November 1 |
-|Testing | Test: Check that a no more than 10 photos can be added and that all display properly. |November 18 | Orest|November 1|
-
-| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- | ------------- | ------------- |
-| Photographs 2: View Record's Photograph |1. When the user views a record, allow them to see all photos attached to that record. | October 31 | Orest| November 1 |
-|Testing | Test: Check that if there are 10 photos, all display properly. |November 18 | Orest |November 1|
-
-| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 2: Delete Problem While Offline |1. Enable delete button on problems list page such that the app deletes the app from local storage even when there is no network connection | November 18 |Orest| November 14|November 14|
 | |2. After deleting have the app display the Problem View page | November 18 |Orest| November 14|November 17|
 | |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| November 18|
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| December 3|
 
-| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 3: Edit Problem While Offline |1. Enable edit button on problems list page such that the app can edit a problem even when there is no network connection | November 18 |Orest| November 14|
 |  |2. After saving have the app display the Problem View page | November 18 | Orest| November 17|
 |  |3. Once online, the app updates the database with the newly added problem | November 18 |Orest| November 17 |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest| November 17|
 
-| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 2: View Patient's Problems |1. Allow a care provider to click on one of their patients in the RecyclerView. | November 24 |Orest |November 14|
 |  |2. When clicked, the care provider is directed to a view of the patient's problems. | November 24| Orest | November 14|
 |Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
 
-| USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 7: View Photo Record Slideshow |1. Make an Image icon button on the problem view page for the slideshow | November 22 | Orest | November 17 |
 |  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that problem, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
 |Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). |November 22 |Orest|November 17|
 
-| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Patient Assigned 1: View Assigned Patient List |1. Make a Patient List button in the bottom navigator bar for care provider accounts | November 24 | Orest | November 14|
 |  |2. Enable the button so that when clicked a user is directed to a Patient View page that the user can scroll through | November 24 | Orest | November 14 |
 |Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
 
-| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Care Provider 1: Add Patient |1. Make an Add Patient button in the Patient View page | November 24 | Orest| November 14|
 |  |2. Enable the button so that when clicked a user is directed to an Add Patient page | November 24 | Orest | November 14 |
@@ -162,7 +160,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |  |4. Enable an ADD button so that the care provider can add their patient. Save the patient locally and to ElasticSearch. | November 24 | Orest | November 14 |
 |Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
 
-| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Record Details 6: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
 |  |2. Enable the button to open the message dialog. Allow the user to type and send a message| Orest | November 16 |
@@ -171,41 +169,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 ## _Project Part 5_
 
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Add Body Location Photo |1. Camera button launches body location photo selector when pressed. User can press the add button to add a new photo. Once the photo is taken, let them add a label (title) to the photo if desired| December 1 | Orest | December 1|
-
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 2: Add Body Location to Record|1. When adding a record, make an add body location button. | December 1 | Orest | December 1|
-||2. When the user presses the button, allow them to select one of their previously added body location photos. The user can tap on the selected photo to select a location. | December 1 | Orest | December 1|
-||3. When the user saves the body location, it displays in the add record view with the point shown. | December 1 | Orest | December 1|
-
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |1. When viewing a record, embed the body location in the record information page | December 1 | Orest | December 1|
-
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 4: Select Body Location |1. After selecting a body location photo, tapping anywhere on that body location photo records a new body location (displays as a red dot on the image). The location can be reset as desired until the user presses SAVE. | December 1 | Orest | December 1|
-
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 5: Delete Body Location Photo |1. When the user presses the camera button on the center bottom bar, display all body location photos. Enable each to have a delete button. | December 1 | Orest | December 1|
-| |1.When delete is pressed, make a confirmation dialog box to ask the user to confirm that they would like to delete the body location photo. If the user presses yes, delete the photo locally and from ElasticSearch. If the user presses no, do not delete. | December 1 | Orest | December 1|
-
-| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 6: Store Body Location Photos Locally |1. When the user adds a new body location photo, save it locally and to ElasticSearch. | December 1 | Orest | December 1|
-
-| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
-||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.|December 1|
-||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
-|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
-
-| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
 |  |2. Enable button such that after clicking, transition to the search fragment, with a search bar and radio buttons for filtering by body location or geolocation. | November 16 | Orest | November 14
@@ -213,49 +177,31 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |  |4. For the resulting records or problems, tapping on the item should display the associated record or problem view. | November 16 | Orest | November 14 | 
 |  |5. Allow the user to backspace their query and enter a new one if desired. | November 16 | Orest | November 14 |
 
-| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Searching 2: Search For Records By Geo-location |1. On the search fragment, allow the user to select the geolocation radio button. | November 28 | Orest | November 28 | 
 |  |3. When the radio button is selected, let the user view and select a location using a pin on the map interface. | November 28 | Orest | November 28 | 
 |  |4. For each record that pops up, compute the distance from the geo-location and order records by distance. Display the distance on the record. | November 28 | Orest | November 28 | 
 
-| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 3: Search For Records Using Body Location |1. On the search fragment, allow the user to select the body location radio button. | November 28 | Orest | November 28 | 
-|  |3. When the radio button is selected, let the user select a body location photo | November 28 | Orest | November 28 | 
-|  |4. Filter records so that only those with the associated body location photo display in the search results. | November 28 | Orest | November 28 | 
-
-| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 5: Remind Patient To Take Consistent Photos |1. Create a mechanism for showing the user what the previous photo in this record looked like.  | November 27 | Orest | December 3 |
-|  |2. Display the mechanism from part 1 when the user attempts to take a new photo for a record. | November 27 | Orest | December 3 |
- 
-
-| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 | Orest | November 18 |
 ||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient. If there is no geolocation associated, an empty map is displayed. |November 26 | Orest | November 18
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
-| USE CASE 33 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
-||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
-|Testing | Test: Design remains consistent from different phones, and different APIs| November 27 |Gillien|
-
-| USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 |Sys-Admin 1: ElasticSearch|1. Any updates/adds/deletes in the app are saved to ElasticSearch server and no other database. | October 31 | Orest| October 25|
 
-| USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 4: Login without Password|1. When logging in, ensure that no password or security token is required | September 1| Orest|September 1 (we have never had a password)|
 
-| USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 5:Login on Different Device|1. When logging in to new device, pull profile from server. Enable user to log in using QR code or username. | December 1| Orest| December 1|
 
-| USE CASE 42 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 30 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 6:	Scan QR Code| In User profile settings, create button for sharing QR code.| November 25 | Orest|November 22|
 ||2. Generate QR code of user info.| November 25 | Orest|November 22|
@@ -264,7 +210,68 @@ User Profile 6:	Scan QR Code| In User profile settings, create button for sharin
 ||5. Verify scanned code is patient on server.| November 25 | Orest|November 22|
 ||6. Scanned code is added to patient list.| November 25 | Orest|November 22|
 
-| USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 User Profile 7:Login by Scanning QR Code| Create QR scanner button on login screen. | November 25| Orest| November 22|
 ||2.Link the button to a scanner that translates QR code into login information.| November 25| Orest|November 22|
+
+| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
+||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
+|Testing | Test: Design is consistent on all pages of the app| November 27 |Gillien|December 3|
+
+| USE CASE 33 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 1: Add Body Location Photo |1. Camera button launches body location photo selector when pressed. User can press the add button to add a new photo. Once the photo is taken, let them add a label (title) to the photo if desired| December 1 | Orest | December 1|
+
+| USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 2: Add Body Location to Record|1. When adding a record, make an add body location button. | December 1 | Orest | December 1|
+||2. When the user presses the button, allow them to select one of their previously added body location photos. The user can tap on the selected photo to select a location. | December 1 | Orest | December 1|
+||3. When the user saves the body location, it displays in the add record view with the point shown. | December 1 | Orest | December 1|
+
+| USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 3: View Body Location |1. When viewing a record, embed the body location in the record information page | December 1 | Orest | December 1|
+
+| USE CASE 36 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 4: Select Body Location |1. After selecting a body location photo, tapping anywhere on that body location photo records a new body location (displays as a red dot on the image). The location can be reset as desired until the user presses SAVE. | December 1 | Orest | December 1|
+
+| USE CASE 37 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 5: Delete Body Location Photo |1. When the user presses the camera button on the center bottom bar, display all body location photos. Enable each to have a delete button. | December 1 | Orest | December 1|
+| |1.When delete is pressed, make a confirmation dialog box to ask the user to confirm that they would like to delete the body location photo. If the user presses yes, delete the photo locally and from ElasticSearch. If the user presses no, do not delete. | December 1 | Orest | December 1|
+
+| USE CASE 38 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 6: Store Body Location Photos Locally |1. When the user adds a new body location photo, save it locally and to ElasticSearch. | December 1 | Orest | December 1|
+
+| USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
+||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.|December 1|
+||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
+
+| USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Searching 3: Search For Records Using Body Location |1. On the search fragment, allow the user to select the body location radio button. | November 28 | Orest | November 28 | 
+|  |3. When the radio button is selected, let the user select a body location photo | November 28 | Orest | November 28 | 
+|  |4. Filter records so that only those with the associated body location photo display in the search results. | November 28 | Orest | November 28 | 
+
+| USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Record Details 5: Remind Patient To Take Consistent Photos |1. Create a mechanism for showing the user what the previous photo in this record looked like.  | November 27 | Orest | December 3 |
+|  |2. Display the mechanism from part 1 when the user attempts to take a new photo for a record. | November 27 | Orest | December 3 |
+
+| USE CASE 42 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Wow Factor 1: AI Photo Recognition |1.Whenever the user takes a photo, use AI recognition to determine what objects the photo contains (using an external library). Display this information in a Toasty message to the user. | November 27 | Orest | November 27 |
+
+| USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Wow Factor 2: Care Provider-Patient Messaging |1. When the care provider adds a message to a patient's problem, allow the patient to see the message and reply to it. | November 27 | Orest | November 27 |
+|  |2. Make it so that the patient or care provider does not need to fully log out of the app and back in to see the message. | November 27 | Orest | December 3|
+ 
