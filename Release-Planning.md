@@ -173,14 +173,26 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 1: Set Body Location Photos |1. When making a record, If no body location photos exist, patient is prompted to take front and back photos |
-||2. If Body location photos already exist, user should be able to choose from them 
+| Body Locations 1: Add Body Location Photo |1. Camera button launches body location photo selector when pressed. User can press the add button to add a new photo. Once the photo is taken, let them add a label (title) to the photo if desired| December 1 | Orest | December 1|
 
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 2: Add Body Location to Record|1. When adding a record, make an add body location button. | December 1 | Orest | December 1|
+||2. When the user presses the button, allow them to select one of their previously added body location photos. The user can tap on the selected photo to select a location. | December 1 | Orest | December 1|
+||3. When the user saves the body location, it displays in the add record view with the point shown. | December 1 | Orest | December 1|
 
-| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- | ------------- | ------------- |
-| : Add Body Location Photo to Record |1. When creating a record, If Body location photos already exist, user should be able to choose from them|
-|Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 3: View Body Location |1. When viewing a record, embed the body location in the record information page | December 1 | Orest | December 1|
+
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 4: Select Body Location |1. After selecting a body location photo, tapping anywhere on that body location photo records a new body location (displays as a red dot on the image). The location can be reset as desired until the user presses SAVE. | December 1 | Orest | December 1|
+
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 5: Delete Body Location Photo |1. When the user presses the camera button on the center bottom bar, display all body location photos. Enable each to have a delete button. | December 1 | Orest | December 1|
+| |1.When delete is pressed, make a confirmation dialog box to ask the user to confirm that they would like to delete the body location photo. If the user presses yes, delete the photo locally and from ElasticSearch. If the user presses no, do not delete. | December 1 | Orest | December 1|
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
