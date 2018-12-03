@@ -16,7 +16,7 @@ The user will be prompted with the following login page, if they choose to creat
 3. Email - The user's email address
 4. Role selection - User chooses the type of account they want to make
 
-![](https://i.imgur.com/gNjEc5N.jpg =50x75)                        ![](https://i.imgur.com/1wpfD2i.jpg=50x75) 
+![](https://i.imgur.com/gNjEc5N.jpg)                        ![](https://i.imgur.com/1wpfD2i.jpg) 
 
 
 # Add a problem
@@ -29,9 +29,9 @@ The user will be prompted with the following login page, if they choose to creat
 4. Press 'ADD'
 5. Return too the 'Problems' page
 
-![](https://i.imgur.com/I2ThAR5.jpg=50x75)
-![](https://i.imgur.com/l2lTylw.jpg=50x75)
-![](https://i.imgur.com/P5nYXsL.jpg=50x75)
+![](https://i.imgur.com/I2ThAR5.jpg?1)
+![](https://i.imgur.com/l2lTylw.jpg)
+![](https://i.imgur.com/P5nYXsL.jpg)
 
 
 # Add a Record
@@ -50,9 +50,9 @@ To add a record to the problem, the user will:
 5. Returns to the 'Problems' page
 
 
-![](https://i.imgur.com/v7E0SDq.jpg=50x75)
-![](https://i.imgur.com/7QAlS2e.jpg=50x75)
-![](https://i.imgur.com/P5nYXsL.jpg=50x75)
+![](https://i.imgur.com/v7E0SDq.jpg)
+![](https://i.imgur.com/7QAlS2e.jpg)
+![](https://i.imgur.com/P5nYXsL.jpg)
 
 Attach a Photo
 1. Click on the 'Image' Icon
@@ -76,8 +76,8 @@ To edit a record the user will do the following:
 4. Press 'SAVE'
 4. Return to Records page
 
-![](https://i.imgur.com/L4UMUHu.jpg=50x75)
-![](https://i.imgur.com/j5ASeYz.jpg=50x75)
+![](https://i.imgur.com/L4UMUHu.jpg)
+![](https://i.imgur.com/j5ASeYz.jpg)
 
 
 # View Profile
@@ -111,7 +111,7 @@ The doctor would like to add a patient
 6. Press 'Add'
 7. Return to patients list
 
-![](https://i.imgur.com/3oKT5J1.jpg=50x75)
+![](https://i.imgur.com/3oKT5J1.jpg)
 
 # View a patient
 The doctor would like to view a patient
