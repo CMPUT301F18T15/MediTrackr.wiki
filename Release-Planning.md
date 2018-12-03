@@ -201,13 +201,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Searching 3: Search For Records Using Body Location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
-|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
-|  |3. Enable search functionalities on search fragment such that by choosing a body location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
-|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
-|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
-|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
-|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
+| Searching 3: Search For Records Using Body Location |1. On the search fragment, allow the user to select the body location radio button. | November 28 | Orest | November 28 | 
+|  |3. When the radio button is selected, let the user select a body location photo | November 28 | Orest | November 28 | 
+|  |4. Filter records so that only those with the associated body location photo display in the search results. | November 28 | Orest | November 28 | 
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
