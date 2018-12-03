@@ -44,3 +44,25 @@ Patient- Adding problems
 	Searching 3: Search For Records Using Body Location Keywords
 
 
+
+editing a record
+	Body Location 4: Choose Body Location
+	Body Location 5: Add NEW Body Location Photo to Record
+	Body Location 6: Remove Body Location photo
+	Body location 7: Label body location photos
+	Body location 8: store body-location photos locally on device and remotely
+
+
+
+Actor 1: ya, know I have a few skin conditions myself
+Actor2: ya I can help sign you up. It’s really easy
+[signs out of current profile and creates new profile on the spot]
+
+Login/ creating a profile
+	User Profile 1: Create Profile 
+	User Profile 2: Edit Personal Contact Information 
+ 	User Profile 3: View User Contact Information
+	User Profile 4: Login without Password
+	User Profile 5:Login on any device
+	User Profile 7: login in with QR code
+	
