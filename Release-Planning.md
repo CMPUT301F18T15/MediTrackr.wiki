@@ -113,7 +113,7 @@ Use cases that are experimental have been tried early on to minimize debugging e
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
 | Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
-|  |2. After saving have the app display the Problem View page | November 18 | Orest||
+|  |2. After saving have the app display the Problem View page | November 18 | Orest| November 16|
 |  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
 |Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|November 16|
 
