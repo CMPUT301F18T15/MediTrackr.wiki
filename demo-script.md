@@ -66,3 +66,18 @@ Login/ creating a profile
 	User Profile 5:Login on any device
 	User Profile 7: login in with QR code
 	
+Actor2: Doctors can even add you to their patient list by scanning your QR code! If only my doctor was here...
+[Actor 3 enters]
+Actor3:  Hey are you guys using Meditrackr? I use it to keep track of my patients various skin conditions!
+Actor1: who are you?
+[Actor 3 ignores question immediately starts explaining features]
+
+Careprovider / system overview
+	User Profile 6:QR code scanning
+	Care Provider 3: View a Patient's Problems 
+	Record Details 8: View Photo Record Slideshow 
+	Patient Assigned 1: View Assigned Patient List 
+	Care Provider 1: Add Patient 
+	Record Details 7: Add Comment to Patient's Problem 
+
+
