@@ -7,7 +7,7 @@
 ![](https://imgur.com/CVCr8c7.png)
 
 
-The following below will be implemented once the App is finished, showcasing every view in the app and its intended functionality
+Most of the following below is implemented in the finished App, showcasing every view in the app and its intended functionality
 # Login
 The user will be prompted with the following login page, if they choose to create an account they will click the 'Sign up' button.
 
@@ -15,7 +15,7 @@ The user will be prompted with the following login page, if they choose to creat
 2. Phone Number - The user's phone number
 3. Email - The user's email address
 
-![](https://imgur.com/Y4Rc2lh.png)                        ![](https://imgur.com/zaESg37.png) 
+![](https://i.imgur.com/gNjEc5N.jpg)                        ![](https://i.imgur.com/1wpfD2i.jpg) 
 
 
 # Add a problem
@@ -29,9 +29,9 @@ The user will press the camera button which will prompt them to tap either:
     4. Press 'Save'
 5. Return too the 'Problems' page
 
-![](https://i.imgur.com/MSBzrP6.png?1)
-![](https://i.imgur.com/USwASyV.png?1)
-![](https://i.imgur.com/AgKqwOO.png?1)
+![](https://i.imgur.com/I2ThAR5.jpg)
+![](https://i.imgur.com/l2lTylw.jpg)
+![](https://i.imgur.com/P5nYXsL.jpg)
 
 
 # Add a Record
@@ -49,10 +49,9 @@ To add a record to the problem, the user will:
     6. Photo (optional)
 
 
-![](https://i.imgur.com/MSBzrP6.png?1)
-![](https://i.imgur.com/AgKqwOO.png?1)
-![](https://i.imgur.com/rCRMGwe.png?1)
-![](https://i.imgur.com/6qRvvKv.png?1)
+![](https://i.imgur.com/v7E0SDq.jpg)
+![](https://i.imgur.com/7QAlS2e.jpg)
+![](https://i.imgur.com/L4UMUHu.jpg)
 
 Attach a Photo
 1. Click on the 'Image' Icon
@@ -99,8 +98,8 @@ A user can view or edit their own profile
     3. Press edit email
 3. Save
 
-![](https://i.imgur.com/9xsoAX1.png?1)
-![](https://i.imgur.com/ZmGGZou.png?2)
+![](https://i.imgur.com/L4UMUHu.jpg)
+![](https://i.imgur.com/j5ASeYz.jpg)
 
 # Add a Patient
 The doctor would like to add a patient
@@ -113,9 +112,7 @@ The doctor would like to add a patient
 6. Press 'Add'
 7. Return to patients list
 
-![](https://i.imgur.com/dAeyNZJ.png?1)
-![](https://i.imgur.com/qv7bIqb.png?1)
-![](https://i.imgur.com/HwM4WuP.png?1)
+![](https://i.imgur.com/3oKT5J1.jpg)
 
 # View a patient
 The doctor would like to view a patient
