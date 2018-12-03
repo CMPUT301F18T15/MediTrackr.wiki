@@ -36,7 +36,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 |Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 |Orest|November 14|
 || 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 |Orest|November 14|
 || 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 |Orest|November 14|
-|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Orest|TO DO|
+|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Orest|December 3|
 
 | USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- |----------- |
@@ -50,11 +50,11 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|November 13|
 | |2. Create a page for adding new records with space for a title and description | November 3 |Orest|November 13|
 | |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|November 13||
-| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|TODO|
+| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|November 13|
 |Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|November 13|
 || Test: Adding a text record to a problem is persistent. | November 3|Orest|November 13|
-|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|TODO|
-|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|TODO|
+|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|November 16|
+|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|December 3|
 
 | USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE |
 | ------------- |------------- | ------------- |------------- | ----------|
@@ -156,8 +156,8 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |1. Make an add comment button on the view patient page | November 26 |Orest| November 16|
-|  |2. Enable the button so that the user is able to access a comment fragment where they can enter a comment in a textbox. Create an add and cancel button in this fragment | November 26 | Orest | November 16 |
+| Record Details 7: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
+|  |2. Enable the button to open the message dialog. Allow the user to type and send a message| Orest | November 16 |
 |  |3. Save the comment under the patient's problem in local memory and in Elastic Search | November 26 | Orest | November 16 |
 |Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
 
@@ -176,12 +176,14 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-|  Body Locations 2: Add Body Location To Photo |1. When adding Body Location photo, create button to indicate whether photo is front or back |
-|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | | 
+| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
+||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.|December 1|
+||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
 
 | USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Body Locations 3: View Body Location |1. Details to be determined |
+| Body Locations 3: View Body Location |1. Make a new field on the record view page and display the body location photo with specific location pin.  |December 2|
 |Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
 
 | USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -216,15 +218,9 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Record Details 5: Set Reminder Schedule |1. On the add record page make a set of frequency reminder buttons | November 27 | Orest | November 15 |
-|  |2. Enable the button such that when the user clicks on one of the buttons, the patient will receive notifications based on the frequency that they chose | November 27 | Orest | November 15 |
+| Record Details 5: Remind Patient To Take Consistent Photos |1. Create a mechanism for showing the user what the previous photo in this record looked like.  | November 27 | Orest | December 3 |
+|  |2. Display the mechanism from part 1 when the user attempts to take a new photo for a record. | November 27 | Orest | December 3 |
  
-
-| USE CASE 29 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
-| ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 6: Remind Patient to Take Photo |1. Details to be determined |
-
-|Testing | Test: Check that the reminder schedule sends a notification correctly at the appropriate times. Check both frequent (every minute) and infrequent schedules (once a day or once a week). |November 21 |Muhammad| 
 
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
@@ -295,7 +291,6 @@ User Profile 6:QR code scanning| in User profile settings, create button for sha
 ||4. clicking 'scan new patient' brings up QR scanner| December 1| Orest||
 ||5. verify scanned code is patient on server| December 1| Orest||
 ||6. scanned code is added to patient list| December 1| Orest||
-||Testing| test whether scanning a qr code that is not a patient will result in a new entry in patient list| December 1| Orest||
 
 | USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
