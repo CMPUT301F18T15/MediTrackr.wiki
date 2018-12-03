@@ -80,4 +80,17 @@ Careprovider / system overview
 	Care Provider 1: Add Patient 
 	Record Details 7: Add Comment to Patient's Problem 
 
+	Sys-Admin 1: all remote saving is done on elasticsearch
+	Offline Behaviour 1: Add Problem While Offline
+	Offline Behaviour 2: Delete Problem While Offline
+	Offline Behaviour 3: Edit Problem While Offline 
+
+Actor2: That’s not even the raddest thin. This app even has instant messaging so you can chat directly to your doctor and or health care professional
+
+wow factor
+	instant messaging 
+
+Actor1: This is the best day of my life. I love Meditrackr.
+	
+
 
