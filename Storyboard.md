@@ -86,7 +86,7 @@ A user can view or edit their own profile
 1. Press the right most 'User' icon on the navigation bar
 2. View Profile
 
-![](https://i.imgur.com/9xsoAX1.png?1)
+![](https://i.imgur.com/CsG5dzo.jpg)
 
 # Edit Profile
 
@@ -98,7 +98,8 @@ A user can view or edit their own profile
     3. Edit email
 3. Press 'SAVE'
 
-![](https://i.imgur.com/9xsoAX1.png?1)
+![](https://i.imgur.com/CsG5dzo.jpg)
+![](https://i.imgur.com/Lva7Tj5.jpg)
 
 # Add a Patient
 The doctor would like to add a patient
