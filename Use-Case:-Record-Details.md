@@ -1,164 +1,298 @@
-| ID| Use Case 1|
-| :--- | --- |
-| **Title**| View All Records|
-| **Actors**| Patient, Care Provider|
-| **Trigger**|On any page the user clicks on the list icon (leftmost icon) on the bottom bar|
-| **Description/Goal** | Allow the user to view all the records for a given problem|
-| **Pre-condition**| The user must be logged in and the app must be running|
-| **Post-condition**| The list of records to a problem will be displayed as a list, where each displays the title, description, and photo|
-|**Basic Flow**||
-||1. On any page the user clicks on the list icon (leftmost icon) on the bottom bar |
-||2. The app displays a list of problems |
-||3. The user clicks on a problem that contains the record(s) they wish to view|
-||4. The app displays the list of all records pertaining to the clicked problem, and shows the title, description, and photo for each record| 
-|**Exceptions**||
-||2.1 The user does not have any problems |
-||2.1.1 The app displays an empty problem list and indicates that the user does not have any problems |
-||4.1 The user does not have any records pertaining to the selected problem |
-||4.1.1 The app displays that the user does not have any records pertaining to the clicked problem and will prompt the user to create a record |
-|**Constraints**||
-||1. The user must have a problem |
-||2. The user must have a record in that problem |
-|**Related Requirements**|US 02.01.01|
+Use cases in order of planned completion. The ordering below shows the explicit prioritisation of the use cases. Although some independent use cases may be worked on concurrently, the ordering below shows the cases that will be completed first if we are unable to meet our schedule. Internal deadlines with specific tasks have due dates and are assigned to specific developers. **Any Use Case whose Subtasks section says "Follow steps in Use Case description"** will have subtasks filled in later as we determine in more detail what needs to be done for those cases.
 
-| ID| Use Case 2|
-| :--- | --- |
-| **Title**| Add Record to Problem|
-| **Actors**| Patient|
-| **Trigger**| On any page the user selects on the camera icon on the bottom bar|
-| **Description/Goal** | Add a record to a problem|
-| **Pre-condition**| The user must be logged in and the app must be running|
-| **Post-condition**| The record will be added to a problem|
-|**Basic Flow**||
-||1. On any page the user selects on the camera icon on the bottom bar |
-||2. The app displays a page to let the user pick whether they want to add a record or a problem |
-||3. The user selects the record option |
-||4. The app displays a list of problems |
-||5. The user selects the problem they want to add their record to |
-||6. The app computes the current timestamp for the record.|
-||7. The app displays the add record page to allow the user to edit the record (with the computed timestamp inserted for the record's timestamp)|
-||8. The user inserts mandatory information (date) and optional information (title, description, photo, geo-location, body location, and photo) into the add record page and clicks "ADD" |
-||9. The app saves this record to the selected problem and returns to step 2 |  
-|**Exceptions**||
-|| 4.1 The user does not have any problems |
-|| 4.1.1 The app displays a message indicating that the user has yet to add a problem |
-|| 8.1 The user has entered a title which is > 30 characters|
-|| 8.1.1 The app informs the user that their title is too long and returns to step 7|
-|**Constraints**||
-||1. The user must have at least one problem |
-|**Related Requirements**|US 01.05.01, US 02.02.01, US 02.05.01, US 02.06.01, US 02.08.01 |
+Use cases that are experimental will be tried early on to minimize debugging efforts under time constraints. New use cases that arise will be inserted accordingly in either Part 4 or Part 5 for effective group coordination.
 
-| ID| Use Case 3|
-| :--- | --- |
-| **Title**| Add Geo-location to Record|
-| **Actors**| Patient|
-| **Trigger** |  The user follows the steps in Use Case 2: Add Records up to step 5 |
-| **Description/Goal** | Allow the user to add a Geo-location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, the app should have permission to use the GPS location tracker, and the location tracker must be turned on|
-| **Post-condition**| The record will contain the Geo-location|
-|**Basic Flow**||
-||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a 'Geo-location' button |
-||3. The user clicks the geo-location button  |
-||4. The app enables an external GPS location tracker and retrieves the current geo-location of the user. This information is then stored in the geo-location field and displayed to the user | 
-|**Exceptions**||
-||0.1 The app cannot access the GPS location tracker |
-||0.1.1 The app will prompt the user to turn on their system's GPS location tracker |
-|**Constraints**||
-|**Related Requirements**|US 02.03.01|
+Server connectivity will be implemented as part of the Offline Behaviour use cases, although it may be attempted earlier as part of Task Basics. 
 
-| ID| Use Case 4|
-| :--- | --- |
-| **Title**| Add Body Location to Record|
-| **Actors**| Patient|
-| **Trigger** | The user follows the steps in Use Case 2: Add Records up to step 5|
-| **Description/Goal** | Allow the user to add a body location to the record|
-| **Pre-condition**| The user must be logged in, the app must be running, and the user must have edited |
-| **Post-condition**| The record will contain the body location|
-|**Basic Flow**||
-||1. The user follows the steps in Use Case 2: Add Records up to step 5 |
-||2. The app displays the add record page, which contains a 'camera' icon button |
-||3. The user clicks the body location button |
-||4. The app allows the user to select a body location photo (front or back) which they have previously uploaded |
-||5. The user selects a body location photo|
-||6. The app displays the selected body location photo |
-||7. The user touches a desired spot on the location photo and presses SAVE |
-||8. The app converts the touch into a body location based on the part of the body selected, and returns to the add record screen. The selected body location is displayed in the record.| 
-|**Exceptions**||
-||4.1 The user has not previously uploaded a body location photo|
-||4.1.1 The app informs the user that they have no body location photos|
-||5.1.1 The user presses the SKIP button|
-||5.1.2 The app does not add a body location to the selected record|
-|**Constraints**||
-|**Related Requirements|US 02.04.01, US 11.05.01|
+## _Project Part 4_
+| USE CASE 1 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |----------|
+|Task Basics 2: Browse Problems | 1. Create a problem view button in the main page of the app| October 31 | Orest| November 10|
+|| 2. Create the problem list view and link it to the problem view button so that the empty problem page is displayed when the view button is pressed. | October 31 |Orest|November 10|
+|Testing | Test: When the problem view button is pressed, an empty list view is displayed. | October 31 |Orest|November 10|
+|| Test: Pressing the back button returns the user to the home page. | October 31 |Orest|November 10|
 
-| ID| Use Case 5|
-| :--- | --- |
-| **Title**| Remind Patient to Take Consistent Photos |
-| **Actors**| Patient|
-| **Trigger** | The Patient takes a photo for a record or problem that already has similar photos|
-| **Description/Goal** | Allow the user to view a reminder to take consistent photos|
-| **Pre-condition**| The user must be logged in, the app must be running, the user must be in the process of adding a new record|
-| **Post-condition**| The user sees a reminder to take consistent photos|
-|**Basic Flow**||
-||1. The user presses the camera button to add a new photo to a record they are adding |
-||2. The app displays the native camera interface, and if the user has already added a photo to this record, a small thumbnail of the previous image will be displayed in the bottom corner of the view |
-||3. The user takes the photo following the guidelines |
-||4. The app displays the add record page with the new photo visible|
-|**Exceptions**||
-||2.1.1 The user has not taken any photos for this record yet|
-||2.1.2 The app does not display a thumbnail|
-|**Constraints**||
-|**Related Requirements|US 02.09.01 |
-
-| ID| Use Case 7|
-| :--- | --- |
-| **Title**| Add Comment to Patient's Problem|
-| **Actors**| Care Provider|
-| **Description/Goal** |The care provider wants to add new comment records to a problem for a given patient|
-| **Trigger** |  The care provider selects a button to view their patients|
-| **Pre-condition**| The care provider is logged into the app, the app is running, the care provider has at least one patient|
-| **Post-condition**| The care provider adds a comment record to a problem |
-|**Basic Flow**||
-||1. The care provider selects the list button on their bottom bar to view their patients|
-||2. The app displays a list of the patients of the care provider|
-||3. The care provider selects a patient|
-||4. The app displays a list of the problems of that patient|
-||5. The care provider presses the Message text button at the top of the screen |
-||6. The app displays the messaging screen|
-||7. The care provider types and sends a message |
-||8. The app computes the current timestamp and stores the message|
-|**Exceptions**||
-|| 2.1 The care provider does not have any patients |
-|| 2.1.1 The app displays an empty patient list and displays a message indicating that there are no patients yet |
-|| 4.1 The selected patient does not have any problems |
-|| 4.1.1 No problems appear in the display view for the problem |
-|**Constraints**||
-|**Related Requirements**|US 02.07.01|
-
-| ID| Use Case 8|
-| :--- | --- |
-| **Title**| View Photo Record Slideshow|
-| **Actors**| Patient|
-| **Trigger** | The user clicks on the slideshow button for a given problem (photo thumbnail)|
-| **Description/Goal** |The patient would like to animate their photo records to show to their doctor|
-| **Pre-condition**| The patient is logged into the app, the app is running, the patient has at least one problem and at least one photo record to animate |
-| **Post-condition**| The patient can view and animate a slideshow of their photo records for a selected problem |
-|**Basic Flow**||
-||1. The user selects the photo thumbnail on a problem with at least one photo record|
-||2. The app switches to "Slideshow mode", displaying the first picture (ordered chronologically by timestamp)|
-||3. The user swipes to the right |
-||4. The app displays the next photo in the chronological order|
-||5. The user swipes to the left|
-||6. The app displays the previous photo in the chronological order|
-||7. The user presses the back button to exit the slideshow|
-||8. The app exits slideshow mode and returns to step 2|
-|**Exceptions**||
-|| 3.1 The current photo is the last photo in the order |
-|| 3.1.1 There is no next photo, so the app does nothing |
-|| 5.1 The current photo is the previous photo in the order |
-|| 5.1.1 There is no previous photo, so the app does nothing  |
-|**Constraints**||
-|**Related Requirements**|US 02.10.01|
+| USE CASE 2 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+|Task Basics 1: Add Problem | 1. Create new page of app where input text boxes for "Title" and "Problem Description" are displayed | November 1 |Orest |November 10|
+|| 2. Connect the above page to the camera input button| November 1 |Orest|November 14|
+|| 3. Ensure that the problem is added to the problem list view. | November 1 |Orest|November 10|
+|| 4. Allow inputting title and description and ensure that the problem saves locally (persistently, to a local storage file) when a CREATE button is pressed.| November 1 |Orest|November 14|
+|Testing | Test: Adding a title >30 characters is not allowed. | November 1|Orest|November 10|
+|| Test: Adding a description >300 characters is not allowed. | November 1|Orest|November 10|
+| | Test: Adding a new problem is displayed in the list view and remains there even when the app is fully stopped and restarted. | November 1|Orest|November 10|
 
 
+| USE CASE 3 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------ |
+|Task Basics 3: Delete Problem| 1. Add an X button to each problem that can be pressed by the user. | November 1|Orest|November 14|
+|| 2. When the X button is pressed, create a prompt that will be displayed to the user asking "Are you sure you would like to delete this problem?" with choices to select "Yes" or "No". | November 1|Orest|November 15|
+|| 3. Make sure the problem is removed from the list and local file storage persistently if the user presses yes. |November 1|Orest|November 15|
+|Testing | Test: Pressing "No" does not result in any changes to the app and the user is returned to the problem view screen. |November 1|Orest| November 15|
+|| Test: Pressing back cancels the deletion in the same way as pressing "No". |November 1|Orest|November 15|
+
+| USE CASE 4 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+|Task Basics 4: Edit Problem | 1. Ensure that each problem in the list view has an edit button.| November 1 |Orest|November 14|
+|| 2. Create the edit view allowing the user to edit the title, description, or date started of a problem, and link this to the edit button.| November 1 |Orest|November 14|
+|| 3. Ensure that pressing the save button updates the problem in the list view and stores it persistently in local storage.| November 1 |Orest|November 14|
+|Testing | Test: Run all JUnit tests for Problem.java. All should now pass. | November 1|Orest|December 3|
+
+| USE CASE 5 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |----------- |
+| Record Details 1: View All Records |1. Ensure that each problem has a button for viewing records related to that problem. | November 3 |Orest| November 13|
+|| 2. Create an empty list view page for viewing records, and link the button from subtask 1 to this page. Ideally, add a message to the page that says something like "There are no records for problem X yet" so we know the page is loading correctly for each problem. | November 3 |Orest|November 13|
+|Testing | Test: When the record view button is pressed, an empty list view is displayed, and it is different for different problems selected. | November 3 |Orest|November 13|
+|| Test: Pressing the back button returns the user to the problem view page. | November 3|Orest|November 13|
+
+| USE CASE 6 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------|
+| Record Details 2: Add Record to Problem | 1. In the problem view, create a button for each problem for adding a new record. | November 3 |Orest|November 13|
+| |2. Create a page for adding new records with space for a title and description | November 3 |Orest|November 13|
+| |3. Allow the user to add a text (comment) record. Ensure that this is persistently saved to the device when the user presses save. | November 3 |Orest|November 13||
+| |4. Allow the user to add a simple photo record. Ensure that this is persistently saved to the device when the user presses save. Note that body location and geo-location options will be added here later. | November 4 |Orest|November 13|
+|Testing | Test: Adding a photo record to a problem is persistent. | November 4|Orest|November 13|
+|| Test: Adding a text record to a problem is persistent. | November 3|Orest|November 13|
+|| Test: If there are already 10 photo records on this problem, attempting to add an 11th photo record does not work and displays an error message.  | November 4|Orest|November 16|
+|| Test: If a photo is too large, it is not added and an error message is displayed. | November 4|Orest|December 3|
+
+| USE CASE 7 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE |
+| ------------- |------------- | ------------- |------------- | ----------|
+| User Profile 1: Create Profile |1. Create the log in page for the app with a Sign Up button. | November 1 | Orest |November 10|
+||2. Create the profile creation page for inputting user personal information, with fields for username, phone number, email address, and buttons to specify if the user is a patient or doctor. | November 5 | Orest |November 10|
+||3. Link the profile creation page to the Sign Up button | November 5 | Orest |November 10|
+||4. Allow the user to enter information and create their profile. Ensure that the profile is saved persistently in local storage. Make sure this works for both Patients and Care Providers. | November 6 | Orest |November 14|
+||5. Create the code to check that a username is not already taken (ie, do not allow two identical usernames) | November 6 | Orest |November 10|
+|Testing | Test: Check that attempting to add the same username twice does not work. Confirm that a username 7 characters long is not allowed. | November 6| Orest|November 10|
+
+| USE CASE 8 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------- |
+| User Profile 2: Edit Personal Contact Information |1. Create a profile page for a given user to view once they are signed in to the app, with an edit button. | November 7 |Orest| November 13|
+| |2. Create an edit profile screen that will display when the user presses the edit button with the ability to edit contact information (phone, email). | November 7 |Orest| November 13|
+| |3. When the user hits save on the edit screen, ensure that the changes are saved to the profile completely. | November 7 |Orest| November 13|
+|Testing | Test: Check that an existing user's profile can be edited and saved correctly. |November 7|Orest| November 13|
+
+| USE CASE 9 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) |COMPLETED ON DATE |
+| ------------- |------------- | ------------- |------------- |------------- |
+| User Profile 3: View User Contact Information | Implement the ability to click on a username to view the contact information of a user's profile. Create a new view to display only this information. | November 7 | Orest | November 13|
+|Testing | Test: Clicking on a username shows the contact information and user ID only, but none of the regular editing information. |November 7| Orest |November 13|
+|Testing | Test: Run all JUnit tests for Patient and Care Provider, which should now pass. |November 7| Orest |November 13|
+
+| USE CASE 10 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- |------------- |
+| Record Details 3: Add Geo-location to Record |1. Add the field to add a geo-location to the Add Record view. | November 9 | Orest | November 14|
+||2. Enable connection with a map viewing device such as Google Maps, and allow the user to place a pin on the map. | November 9 | Orest | November 14|
+||3. Store this as the geo-location for the record persistently. | November 9 | Orest | November 14|
+
+| USE CASE 11 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Geolocation and Maps 1: Specify Geolocation for Record |1. Make a button for user to add geolocation in the record page | November 14 | Orest | November 16 |
+| |2. The app can request for location access permission, derive the user's current location through the system's GPS tracking system, and add the geo-location information to the record | November 14 | Orest | November 16|
+| |3. User can click on the GPS icon which will open a Google map and allow for them to specify a location|November 14|Orest|November 16|
+|Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
+
+| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Geolocation and Maps 2: View Geolocation for Record |1. Make a view Geo-location button icon for each record in Records View fragment | November 14 |Orest| November 16|
+| |2. Enable the button such that when clicked fragment transitions to a google map view where the location is marked by a marker| November 14 |Orest| November 16|
+| |2.1 IF: There is no geo-location for the selected record THEN: Get the app to display a "No geo-location added for this record" message | November 14 |Orest| November 16|
+|Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
+| | |  || |
+| Geolocation and Maps 3: View Geolocation for Record |1. Make a button for user to view all geo-locations | November 14 |Orest| November 16|
+| |2. The app displays a map with markers that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
+| |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
+
+
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
+|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the new problem, informing the user that some changes may have been lost due to corruption| November 18 | Orest|November 16 |
+|  |2. After saving have the app display the Problem View page | November 18 | Orest||
+|  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
+|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
+
+| USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Offline Behaviour 2: Delete Problem While Offline |1. Enable delete button on problems list page such that the app deletes the app from local storage even when there is no network connection | November 18 |Orest| November 14|November 14|
+| |2. After deleting have the app display the Problem View page | November 18 |Orest| November 14|November 17|
+| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| TODO|
+|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
+
+| USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Offline Behaviour 3: Edit Problem While Offline |1. Enable edit button on problems list page such that the app can edit a problem even when there is no network connection | November 18 |Orest| November 14|
+|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
+|  |2. After saving have the app display the Problem View page | November 18 | Orest| November 17|
+|  | 3. Once online, the app updates the database with the newly added problem | November 18 |Orest| November 17 |
+|Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest| November 17|
+
+| USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 3: View a Patient's Problems |1. Make a Patient Problem View button in the bottom navigation bar for patient accounts| November 24 |Orest |November 14|
+|  |2. Enable the button so that when it is clicked a user is directed to Patient Problem View page where they can view a list of the patient's problems | November 24| Orest | November 14|
+|Testing | Test: Check that a doctor can view only the problems of patients they are assigned to. Check that patients' problems are all visible for patients with 0, 1, and many problems. |November 24 |Orest |November 16|
+
+| USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 8: View Photo Record Slideshow |1. Make an Image icon button in the Records View page | November 22 | Orest | November 17 |
+|  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that record, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
+|  |2. Make sure that the user can view a maximum of 10 photos in the slideshow | November 22 | Orest | November 17 |
+|Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). Check that the slideshow works for problems with 0, 1, and 10 (max) photos. |November 22 |Orest|November 17|
+
+| USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Patient Assigned 1: View Assigned Patient List |1. Make a Patient List button in the bottom navigator bar for care provider accounts | November 24 | Orest | November 14|
+|  |2. Enable the button so that when clicked a user is directed to a Patient View page that the user can scroll through | November 24 | Orest | November 14 |
+|Testing | Test: Check that a doctor can only see patients they are assigned to and that the listview works when the doctor has 0, 1, or many patients.| November 24 | Orest|November 16|
+
+| USE CASE 19 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Care Provider 1: Add Patient |1. Make an Add Patient button in the Patient View page | November 24 | Orest| November 14|
+|  |2. Enable the button so that when clicked a user is directed to an Add Patient page | November 24 | Orest | November 14 |
+|  |3. Enable search functionalities in the page so that a care provider can search for a patient by inputting their patient ID or username and that the search will return the correct patient that matches the inputted patient's ID/username | November 24 | Orest | November 14|
+|  |4. Make an add and cancel button in the Add Patient button | November 24 | Orest | November 24 |
+|  |5. Enable add and cancel buttons so that the user can add the patient to local memory and Elastic Search when the add button is clicked. Also so that the user can cancel the patient search when the cancel button is clicked, in other words transition back to the patient view list fragment |
+|Testing | Test: Check that adding a patient to a doctor's profile displays correctly and is persistent. Check that adding many patients does not break. |November 24 | Orest| November 14|
+
+| USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Record Details 7: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
+|  |2. Enable the button to open the message dialog. Allow the user to type and send a message| Orest | November 16 |
+|  |3. Save the comment under the patient's problem in local memory and in Elastic Search | November 26 | Orest | November 16 |
+|Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
+
+## _Project Part 5_
+
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 1: Set Body Location Photos |1. When making a record, If no body location photos exist, patient is prompted to take front and back photos |
+||2. If Body location photos already exist, user should be able to choose from them 
+
+
+| USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Record Details 4: Add Body Location Photo to Record |1. When creating a record, If Body location photos already exist, user should be able to choose from them|
+|Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
+
+| USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
+||2. When the photo is selected, create a pop-up display. Make a tap on this display show a small red dot. If the user taps again, the dots' location should change.|December 1|
+||3. Pressing SAVE records the body location photo with the dot present as the body location photo of the app. The body location photo with dot should display on the add record page.|December 1|
+|Testing | Test: Run all JUnit tests for Body Locations, which should all now work. |November 13 | Veronica | December 3| 
+
+| USE CASE 24 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 3: View Body Location |1. Make a new field on the record view page and display the body location photo with specific location pin.  |December 2|
+|Testing | Test: Check that user can view a pin showing the body location. Check that viewing a location displays the correct body location photo. |November 13 | Veronica | |
+
+| USE CASE 25 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Searching 1: Search for Records Using General Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a general search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
+
+| USE CASE 26 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Searching 2: Search For Records Using Geo-location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a geo-location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
+
+| USE CASE 27 | SUBTASKS | ESTIMATED COMPLETION | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Searching 3: Search For Records Using Body Location Keywords |1. Make a search icon button in the bottom navigation bar| November 16 | Orest | November 14 | 
+|  |2. Enable button such that after clicking, transition to the search fragment. Where there are three radio buttons for record keyword search, problem keyword search, and geo-location keyword search  | November 16 | Orest | November 14
+|  |3. Enable search functionalities on search fragment such that by choosing a body location search keyword type using the radio button, elastic search will search for the corresponding records. Then using a scrollable list display results that match the search | November 16 | Orest | November 14 |
+|  |4. For the resulting records enable each record view holder such that when it is clicked on the page will transition to a single Record View | November 16 | Orest | November 14 |
+|  |3.1 IF: user clicks enter but has left the search input line blank THEN:Get the app to prompt the user to enter a set of keywords and indicates that the search line cannot be left blank| November 16 | Orest | November 14
+|  |3.2 IF: user enters a set of keywords that do not match any records/problems THEN:Get the app to inform the user that there are no existing records that match the inputted| November 16 | Orest | November 14 | 
+|  |4.1 IF: user wants to enter a new search and uses the search input line to type in a new set of keywords THEN: Get the app to allow the user to backspace previous search entry and enter a new set of keywords| November 16 | Orest | November 14 |
+
+| USE CASE 28 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Record Details 5: Remind Patient To Take Consistent Photos |1. Create a mechanism for showing the user what the previous photo in this record looked like.  | November 27 | Orest | December 3 |
+|  |2. Display the mechanism from part 1 when the user attempts to take a new photo for a record. | November 27 | Orest | December 3 |
+ 
+
+| USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 | Orest | November 18 |
+||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 | Orest | November 18
+|Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
+
+| USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Wow Factor: Accessibility |1. Create a Settings menu in the app. | November 26 |Orest|
+||2. Implement colour blindness options for the app (different colour palettes).| November 26 |Orest|
+|Testing | Test: Test that all pages display correctly according to the colour palette selected for each palette. | November 26 |Orest|
+
+| USE CASE 33 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| XML Layout Design |1. Go through XML layout pages and improve design for easier usability and cleanliness | November 27 |Gillien| December 1|
+||2. Go through XML layout pages and make changes to ensure design consistency | November 27 |Gillien|December 1|
+|Testing | Test: Design remains consistent from different phones, and different APIs| November 27 |Gillien|
+
+| USE CASE 34 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 4: Choose Body Location| 1. In add record page, create drop-down menu for choosing existing body location photo
+||2. The app saves the body location associated with the record| December 1| Orest||
+
+| USE CASE 35 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 5: Add NEW Body Location Photo to Record|1. In Edit Record page, create button for adding new body-location photo| December 1| Orest||
+||2. prompt the user to take a body photo| December 1| Orest||
+||3. create buttons to indicate whether it is 'front' or 'back'| December 1| Orest||
+||4. create "SAVE" button to store it| December 1| Orest||
+||Add Body Location Photo to record| December 1| Orest||
+
+| USE CASE 36 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body Location 6: Remove Body Location photo|1. in edit record page, create 'remove' button beside body location photo| December 1| Orest||
+||2. If remove button selected, create pop up to ask if they are sure they want to remove photo| December 1| Orest||
+|Testing| test whether body-location photo is removed from record| December 1| Orest||
+
+| USE CASE 37 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+| Body location 7: Label body location photos|1. When adding new Body-location photo, add button to indicate whether front or back photo| December 1| Orest||
+| Testing |check whether app accepts body-location photo without indicating whether it is front or back| December 1| Orest||
+
+| USE CASE 38 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+|Body location 8: store body-location photos locally on device and remotely|1. when adding new body-location photo, save to device and server| December 1| Orest||
+||2. when deleting body-location photo, delete from device and server| December 1| Orest||
+| Testing | Test photo is saved online by checking record from  different profile/device| December 1| Orest||
+| | ensure photo is deleted by checking record from  different profile/device| December 1| Orest||
+
+| USE CASE 39 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+|Sys-Admin 1: all remote saving is done on elasticsearch|1. any updates/adds/deletes in the app are saved to elasticsearch server| December 1| Orest||
+
+| USE CASE 40 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 4: Login without Password|On login, only username is required| December 1| Orest||
+
+| USE CASE 41 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 5:Login on any device| when logging in to new device, pull profile from server| December 1| Orest||
+
+| USE CASE 42 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 6:QR code scanning| in User profile settings, create button for sharing QR code| December 1| Orest||
+||2. generate QR code of user info| December 1| Orest||
+||3. in care provider's patient list, create scan new patient button| December 1| Orest||
+||4. clicking 'scan new patient' brings up QR scanner| December 1| Orest||
+||5. verify scanned code is patient on server| December 1| Orest||
+||6. scanned code is added to patient list| December 1| Orest||
+
+| USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ----------|
+User Profile 7:login in with QR code| create QR scanner button on login screen| December 1| Orest||
+||2.create scanner that translates QR code into login information| December 1| Orest||
