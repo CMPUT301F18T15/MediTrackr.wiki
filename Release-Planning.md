@@ -88,41 +88,51 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 1: Specify Geolocation for Record |1. Make a button for user to add geolocation in the record page | November 14 | Orest | November 16 |
 | |2. The app can request for location access permission, derive the user's current location through the system's GPS tracking system, and add the geo-location information to the record | November 14 | Orest | November 16|
-| |3. User can click on the GPS icon which will open a Google map and allow for them to specify a location|November 14|Orest|November 16|
+| |3. User can click on the GPS icon which will open a Google map and allow for them to specify a different location if desired|November 14|Orest|November 16|
 |Testing | Test: Check that the record does in fact show a Geolocation for a record  |November 14 |Orest| November 16|
 
 | USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
-| Geolocation and Maps 2: View Geolocation for Record |1. Make a view Geo-location button icon for each record in Records View fragment | November 14 |Orest| November 16|
-| |2. Enable the button such that when clicked fragment transitions to a google map view where the location is marked by a marker| November 14 |Orest| November 16|
-| |2.1 IF: There is no geo-location for the selected record THEN: Get the app to display a "No geo-location added for this record" message | November 14 |Orest| November 16|
+| Geolocation and Maps 2: View Geolocation for Record |1. When user views a record, display a map with geolocation pin| November 14 |Orest| November 16|
 |Testing | Test: Check that if you add a Geolocation to a record, the view displays the correct location added. | November 14 |Orest|November 16 |
-| | |  || |
+
+| USE CASE 12 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
 | Geolocation and Maps 3: View Geolocation for Record |1. Make a button for user to view all geo-locations | November 14 |Orest| November 16|
 | |2. The app displays a map with markers that indicate all the Geo-locations for all records that include a Geo-location of the selected patient  | November 14 | Orest | November 17|
 | |3. IF: The user has added no records or has added no records with a geo-location THEN: The app displays an empty map | November 14 | Orest |November 17|
-
 
 | USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
 | Offline Behaviour 1: Add Problem While Offline |1. Enable save button on add problem page such that the app saves the data locally to a file even when there is no network connection | November 18 | Orest| November 16 |
 |  |2. After saving have the app display the Problem View page | November 18 | Orest||
 |  |3. Once online, get the app to update the database with the newly added problem | November 18 | Orest| November 16|
-|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|TODO|
+|Testing | Test: Check that a problem added offline can be added to the database when connectivity is regained, even if the user closes the app in between. |November 18 | Orest|November 16|
+
+
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Photographs 1: Attach Photo To Record |1. Enable user to take a photo using the app's camera. | October 31 | Orest| November 1 |
+|  |2. Save the photo to the new record when the user hits ADD RECORD. Allow no more than 10 photos to be attached | | October 31 | Orest| November 1 |
+|Testing | Test: Check that a no more than 10 photos can be added and that all display properly. |November 18 | Orest|November 1|
+
+| USE CASE 13 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- | ------------- | ------------- |
+| Photographs 2: View Record's Photograph |1. When the user views a record, allow them to see all photos attached to that record. | October 31 | Orest| November 1 |
+|Testing | Test: Check that if there are 10 photos, all display properly. |November 18 | Orest |November 1|
 
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 2: Delete Problem While Offline |1. Enable delete button on problems list page such that the app deletes the app from local storage even when there is no network connection | November 18 |Orest| November 14|November 14|
 | |2. After deleting have the app display the Problem View page | November 18 |Orest| November 14|November 17|
-| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| TODO|
-|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| TODO|
+| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| November 18|
+|Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| December 3|
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 3: Edit Problem While Offline |1. Enable edit button on problems list page such that the app can edit a problem even when there is no network connection | November 18 |Orest| November 14|
-|  |1.1 IF: The local file is corrupted THEN: The app resets the local file and adds the updated problem, informing the user that some local changes may have been lost due to corruption| November 18 |Orest| November 17|
 |  |2. After saving have the app display the Problem View page | November 18 | Orest| November 17|
-|  | 3. Once online, the app updates the database with the newly added problem | November 18 |Orest| November 17 |
+|  |3. Once online, the app updates the database with the newly added problem | November 18 |Orest| November 17 |
 |Testing |  Test: Check that a problem edited offline is also edited in the database when connectivity is regained, even if the user closes the app in between.  |November 18 |Orest| November 17|
 
 | USE CASE 16 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -133,7 +143,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 17 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 8: View Photo Record Slideshow |1. Make an Image icon button on the problem view page for the slideshow | November 22 | Orest | November 17 |
+| Record Details 7: View Photo Record Slideshow |1. Make an Image icon button on the problem view page for the slideshow | November 22 | Orest | November 17 |
 |  |2. Enable the button so that when it is clicked a user is directed to a photo slideshow pertaining to that problem, make sure that the next or previous photo can be viewed by tapping right or left respectively | November 22 | Orest | November 17 |
 |Testing | Test: Check all edge cases of swiping along a slide show (ie, last photo, first photo, etc). |November 22 |Orest|November 17|
 
@@ -154,7 +164,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 20 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
-| Record Details 7: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
+| Record Details 6: Add Comment to Patient's Problem |1. Make a Message button for each problem a patient has. | November 26 |Orest| November 16|
 |  |2. Enable the button to open the message dialog. Allow the user to type and send a message| Orest | November 16 |
 |  |3. Save the comment under the patient's problem in local memory and in Elastic Search | November 26 | Orest | November 16 |
 |Testing | Test: Add a comment to a Patient's problem, and check that it is persistent (is still visible when viewing the Patient's problem. Also log in as that Patient and check that the comment is also visible there. | November 26 |Orest|November 16|
@@ -169,7 +179,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 
 | USE CASE 22 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
-| Record Details 4: Add Body Location Photo to Record |1. When creating a record, If Body location photos already exist, user should be able to choose from them|
+| : Add Body Location Photo to Record |1. When creating a record, If Body location photos already exist, user should be able to choose from them|
 |Testing | Test: Check that the body location displays in the record view after saving. |November 12 | Veronica|
 
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
@@ -213,7 +223,7 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | USE CASE 31 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
 | Geolocation and Maps 3: Show all Geolocations Associated with Patient |1. On patient's profile page, create "View All Geo-locations" button|November 26 | Orest | November 18 |
-||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient |November 26 | Orest | November 18
+||2. Display a map with pins that indicate all the Geo-locations for all records that include a Geo-location of the selected patient. If there is no geolocation associated, an empty map is displayed. |November 26 | Orest | November 18
 |Testing | Test: Try to view the geolocations of a record with 0, 1, and many known geolocations. Check that they display correctly. |November 26 |David |
 
 | USE CASE 32 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
