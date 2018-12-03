@@ -1,24 +1,19 @@
 | ID| Use Case 1|
 | :--- | --- |
-| **Title**| Set Body Location Photos|
+| **Title**| Add Body Location Photo|
 | **Actors**| Patient|
-| **Trigger**| The user adds a record for the first time|
-| **Description/Goal** | The user wants to upload a front and back body location photo|
+| **Trigger**| The user presses the camera button in the center bottom bar of the app|
+| **Description/Goal** | The user wants to upload a new body location photo|
 | **Pre-condition**| The user must be logged in, the app must be running, the app has permission to access the camera|
-| **Post-condition**| The user has uploaded two body locations, one front and one back|
+| **Post-condition**| The user has uploaded and saved a new body location photo|
 |**Basic Flow**||
-||1. The user follows steps 1-8 of Record Details: Use Case 2 (Add Record to Problem) for the first time and has not yet added body location photos |
-||2. The user attempts to add a photo to the record by selecting "Add Photo" |
-||3. The app displays a message to the user indicating that they will need to add body location photos before adding their first photo to the record |
-||4. The user selects "Add Body Location Photos Now" on the message popup|
-||5. The app prompts the user to take a front body photo |
-||6. The user takes the front photo and clicks "SAVE" to store it |
-||7. The app saves the first photo and prompts the user to take the back body photo |
-||8. The user takes the back photo and clicks "SAVE" to store it | 
-||9. The app saves the second photo and returns the user to the "Add Photo" display for the record |
+||1. The user presses the camera button in the center bottom bar of the app |
+||2. The app allows the user to take a new body location photo |
+||3. The user takes a photo and presses SAVE |
+||9. The app saves the photo and returns the user to the page they were previously viewing|
 |**Exceptions**|N/A|
 |**Constraints**|| 
-|**Related Requirements**|US 11.01.01, US 11.02.01, US 11.03.01|
+|**Related Requirements**|US 11.01.01 (the user can upload as many photos as desired), US 11.02.01, US 11.03.01|
 
 
 | ID| Use Case 2|
@@ -30,17 +25,16 @@
 | **Pre-condition**| The user is about to add a picture to a record and has uploaded two body location photos, front and back |
 | **Post-condition**| The user adds a new body location to the record on either the front or back body location photo|
 |**Basic Flow**||
-||1. The user presses "Add Body Location" on the app's prompt|
-||2. The app allows the user to select a body location photo to use for the new body location|
-||3. The user selects the front body location photo|
+||1. The user presses the Add Record button|
+||2. The app allows the user to select a body location photo to use for the body location of the new record|
+||3. The user selects a body location photo they have previously uploaded|
 ||4. The app displays the front body location photo in full screen and prompts the user to tap on the appropriate location|
-||5. The user taps on the photo in the selected location|
-||6. The app asks the user to confirm that their selected body location is correct|
-||7. The user presses "Yes" on the prompt|
-||8. The app saves the position tapped as the body location and the body location photo used to the photo being added to the record|
+||5. The user taps on the photo in the selected location and presses SAVE|
+||6. The app saves the position tapped as the body location and the body location photo used to the photo being added to the record|
 |**Exceptions**||
-||7.1 The user presses "No" on the prompt|
-||7.1.1 The app does not save the position and returns to step 4|
+||7.1 The user does not have any body location photos or does not want to add a location|
+||7.1.1 The user can press the SKIP button|
+||7.1.2 The app does not add a body location for this record|
 |**Constraints**||
 |**Related Requirements**|US 11.01.01, US 11.02.01, US 11.03.01|
 
@@ -155,9 +149,12 @@ still enabled |
 | **Trigger** | |
 | **Description/Goal** | The app should be able to save body location photos locally |
 | **Pre-condition**|  The patient is logged into the app, the app is running, the patient has at least one problem, and has one record to edit|
-| **Post-condition**|  The body location photo should be saved locally and remotely|
+| **Post-condition**|  The body location photo should be saved locally and on ElasticSearch|
 |**Basic Flow**||
+|1. The Patient adds a new body location photo |
+|2. The photo is saved locally and to ElasticSearch |
 |**Exceptions**||
-||  |
+||2.1.1 The user is offline  |
+||2.1.2 The app follows the steps in the Offline Behviour use cases to save to ElasticSearch when the user regains connectivity|
 |**Constraints**||
 |**Related Requirements**|US 11.09.01|
