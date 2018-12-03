@@ -76,10 +76,8 @@ To edit a record the user will do the following:
 4. Press 'SAVE'
 4. Return to Records page
 
-![](https://i.imgur.com/MSBzrP6.png?1)
-![](https://i.imgur.com/AgKqwOO.png?1)
-![](https://i.imgur.com/6qRvvKv.png?1)
-![](https://i.imgur.com/s4snnAa.png?1)
+![](https://i.imgur.com/L4UMUHu.jpg)
+![](https://i.imgur.com/j5ASeYz.jpg)
 
 
 # View Profile
@@ -100,8 +98,7 @@ A user can view or edit their own profile
     3. Edit email
 3. Press 'SAVE'
 
-![](https://i.imgur.com/L4UMUHu.jpg)
-![](https://i.imgur.com/j5ASeYz.jpg)
+![](https://i.imgur.com/9xsoAX1.png?1)
 
 # Add a Patient
 The doctor would like to add a patient
