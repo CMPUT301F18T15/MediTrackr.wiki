@@ -14,19 +14,19 @@ The user will be prompted with the following login page, if they choose to creat
 1. Username - The unique user ID the user will register with
 2. Phone Number - The user's phone number
 3. Email - The user's email address
+4. Role selection - User chooses the type of account they want to make
 
 ![](https://i.imgur.com/gNjEc5N.jpg)                        ![](https://i.imgur.com/1wpfD2i.jpg) 
 
 
 # Add a problem
-The user will press the camera button which will prompt them to tap either:
-1. Record
-2. Problem
+1. The user will press the add button in the lower right corner
+2. Add Problem Page
 3. Input the information pertaining too the problem
-    1. Title
-    2. Date
-    3. Description
-    4. Press 'Save'
+    1. Title (optional)
+    2. Date (Is inputted automatically)
+    3. Description (optional)
+4. Press 'ADD'
 5. Return too the 'Problems' page
 
 ![](https://i.imgur.com/I2ThAR5.jpg)
@@ -37,16 +37,17 @@ The user will press the camera button which will prompt them to tap either:
 # Add a Record
 To add a record to the problem, the user will:
 
-1. Press the camera button
-2. Press the records button
-3. Choose which problem they would like to add a record too
-4. They will input the following information
+1. The user will press the add button in the lower right corner
+2. Add Record page
+3. They will input the following information
     1. Title (optional)
     2. Date (mandatory)
     3. Description (optional)
-    4. Geo-location (optional)
+    4. Geo-location (Automatically inputted if GPS is enabled in app)(optional)
     5. Body location (optional)
     6. Photo (optional)
+4. Press 'ADD'
+5. Returns to the 'Problems' page
 
 
 ![](https://i.imgur.com/v7E0SDq.jpg)
@@ -63,17 +64,17 @@ Attach a Photo
 
 To edit a record the user will do the following:
 
-1. Press the left most button on the bottom navigation bar
-2. Select the problem associated with the record
-3. Tap on whichever record they would like to edit
-4. Edit the record
+1. Press the edit icon button on the record view you want to edit in Records page
+2. Edit Record page
+3. Edit the record
     1. Title (optional)
     2. Date (mandatory)
     3. Description (optional)
     4. Geo-location (optional)
     5. Body location (optional)
     6. Photo (optional)
-5. Return to Records page
+4. Press 'SAVE'
+4. Return to Records page
 
 ![](https://i.imgur.com/MSBzrP6.png?1)
 ![](https://i.imgur.com/AgKqwOO.png?1)
@@ -92,11 +93,12 @@ A user can view or edit their own profile
 # Edit Profile
 
 1. Press the right most 'User' icon on the navigation bar
-2. Edit the profile
-    1. Press edit username
-    2. Press edit phone number
-    3. Press edit email
-3. Save
+2. Press 'EDIT' button
+3. Edit the profile
+    1. Edit username
+    2. Edit phone number
+    3. Edit email
+3. Press 'SAVE'
 
 ![](https://i.imgur.com/L4UMUHu.jpg)
 ![](https://i.imgur.com/j5ASeYz.jpg)
