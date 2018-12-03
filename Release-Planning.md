@@ -102,7 +102,7 @@ Use cases that are experimental have been tried early on to minimize debugging e
 | USE CASE 14 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- | ------------- | ------------- |
 | Photographs 1: Attach Photo To Record |1. Enable user to take a photo using the app's camera. | October 31 | Orest| November 1 |
-|  |2. Save the photo to the new record when the user hits ADD RECORD. Allow no more than 10 photos to be attached | | October 31 | Orest| November 1 |
+|  |2. Save the photo to the new record when the user hits ADD RECORD. Allow no more than 10 photos to be attached | October 31 | Orest| November 1 |
 |Testing | Test: Check that a no more than 10 photos can be added and that all display properly. |November 18 | Orest|November 1|
 
 | USE CASE 15 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
