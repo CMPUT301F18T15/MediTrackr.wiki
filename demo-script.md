@@ -15,3 +15,32 @@ Actor2: Oh I’m fine. You should have seen me last week! actually, here I’ll 
 Actor1: Oh god! Dude is this an app?
 Actor2: Oh this? {very obviously turns to look directly at audience] this is Meditrackr, it’s my favourite app for keeping track all of my skin conditions. and it keeps my doctor up to date
 Actor1: [looks disgusted] That’s... so... [switches to look of amazement] COOL! Can you show me how it works?  
+
+[what is actually said while explaining app is add libbed to allow less strain on remembering lines. Generally actor 1 is inquisitive and actor 2 is informative]
+
+Patient- Adding problems
+	
+	Task Basics 1: Add Problem
+		Body Locations 1: Set Body Location Photos - no BL photos exist
+		Body Locations 2: Add Body Location To Photo 
+		wow factor: image recognition
+	Task Basics 2: Browse Problems
+	Task Basics 3: Delete Problem
+	Task Basics 4: Edit Problem |
+ 	Record Details 1: View All Records
+ 	Record Details 2: Add Record to Problem
+		Record Details 4: Add Body Location Photo to Record  - BL photos exist
+  		Body Locations 3: View Body Location
+	Record Details 3:Add Geo-location to Record
+ 	Geolocation and Maps 1: Specify Geolocation for Record 
+ 	Geolocation and Maps 2: View Geolocation for Record
+ 	Geolocation and Maps 3: View Geolocation for Record
+
+	Record Details 5: Set Reminder Schedule
+	Record Details 6: Remind Patient to Take Photo
+	Geolocation and Maps 3: Show all Geolocations Associated with Patient
+	Searching 1: Search for Records Using General Keywords 
+	Searching 2: Search For Records Using Geo-location Keywords 
+	Searching 3: Search For Records Using Body Location Keywords
+
+
