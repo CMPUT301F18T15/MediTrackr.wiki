@@ -33,9 +33,9 @@
 | **Pre-condition**| The user is currently viewing the records for a selected problem|
 | **Post-condition** | The user views the desired photograph|
 |**Basic Flow**||
-||1. The user clicks the "Photos" button|
-||2. The app presents the user with with a list of thumbnails and details  of all photos associated with that record|
-||3. The user clicks on a selected thumbnail to enlarge and view the full photograph|
+||1. The user selects a record|
+||2. The app presents the user with the associated information about the given record|
+||3. The user can scroll to see all photos associated with the current record|
 | **Exceptions** |N/A|
 | **Constraints** |N/A|
 |**Related Requirements**||
