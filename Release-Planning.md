@@ -194,6 +194,10 @@ Server connectivity will be implemented as part of the Offline Behaviour use cas
 | Body Locations 5: Delete Body Location Photo |1. When the user presses the camera button on the center bottom bar, display all body location photos. Enable each to have a delete button. | December 1 | Orest | December 1|
 | |1.When delete is pressed, make a confirmation dialog box to ask the user to confirm that they would like to delete the body location photo. If the user presses yes, delete the photo locally and from ElasticSearch. If the user presses no, do not delete. | December 1 | Orest | December 1|
 
+| USE CASE 21 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
+| ------------- |------------- | ------------- |------------- | ------------- |
+| Body Locations 6: Store Body Location Photos Locally |1. When the user adds a new body location photo, save it locally and to ElasticSearch. | December 1 | Orest | December 1|
+
 | USE CASE 23 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Record Details 4: Add Body Location To Record |1. Allow the user to select one of their body location photos. |December 1|
