@@ -52,7 +52,7 @@ To add a record to the problem, the user will:
 
 ![](https://i.imgur.com/v7E0SDq.jpg)
 ![](https://i.imgur.com/7QAlS2e.jpg)
-![](https://i.imgur.com/L4UMUHu.jpg)
+![](https://i.imgur.com/P5nYXsL.jpg)
 
 Attach a Photo
 1. Click on the 'Image' Icon
