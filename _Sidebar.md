@@ -32,4 +32,4 @@
 * [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
 * [To Dos](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
-* [Demo Script](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
+* [Demo Script](https://github.com/CMPUT301F18T15/MediTrackr/wiki/demo-script)
