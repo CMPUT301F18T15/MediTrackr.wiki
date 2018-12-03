@@ -121,7 +121,7 @@ Use cases that are experimental have been tried early on to minimize debugging e
 | ------------- |------------- | ------------- |------------- | ------------- |
 | Offline Behaviour 2: Delete Problem While Offline |1. Enable delete button on problems list page such that the app deletes the app from local storage even when there is no network connection | November 18 |Orest| November 14|November 14|
 | |2. After deleting have the app display the Problem View page | November 18 |Orest| November 14|November 17|
-| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14| November 18|
+| |3. Once online, get the app to update the database and remove the problem | November 18 |Orest| November 14|
 |Testing |  Test: Check that a problem deleted offline is removed from the database when connectivity is regained, even if the user closes the app in between. |November 18 |Orest| December 3|
 
 | USE CASE 18 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
