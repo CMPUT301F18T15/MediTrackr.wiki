@@ -20,7 +20,7 @@
 
 | ID| Use Case 2|
 | :--- | --- |
-| **Title**| Add Body Location to Photo|
+| **Title**| Add Body Location to Record|
 | **Trigger** | The user follows steps 1-4 of Photographs: Use Case 1 (Add Photo to Record)|
 | **Actors**| Patient|
 | **Description/Goal** | The user wants to indicate the body location for a photo to be added to a record, using their body location photos |
