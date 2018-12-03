@@ -29,7 +29,7 @@ The user will be prompted with the following login page, if they choose to creat
 4. Press 'ADD'
 5. Return too the 'Problems' page
 
-![](https://i.imgur.com/I2ThAR5.jpg)
+![](https://i.imgur.com/I2ThAR5.jpg?1)
 ![](https://i.imgur.com/l2lTylw.jpg)
 ![](https://i.imgur.com/P5nYXsL.jpg)
 
