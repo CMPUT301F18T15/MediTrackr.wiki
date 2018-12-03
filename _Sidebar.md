@@ -28,8 +28,9 @@
 ## Project Part 5
 * [Feedback](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-4:-Feedback)
 * [Release Planning](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Release-Planning)
-* [Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
+* [Future Work](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Future-Work)
 * [Reuse Statements](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Reuse-Statements)
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
-* [To Dos](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
+* [Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
 * [Demo Script](https://github.com/CMPUT301F18T15/MediTrackr/wiki/demo-script)
+* [To Dos](https://github.com/CMPUT301F18T15/MediTrackr/wiki/TO-DOs)
