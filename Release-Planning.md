@@ -295,6 +295,7 @@ User Profile 6:QR code scanning| in User profile settings, create button for sha
 ||4. clicking 'scan new patient' brings up QR scanner| December 1| Orest||
 ||5. verify scanned code is patient on server| December 1| Orest||
 ||6. scanned code is added to patient list| December 1| Orest||
+||Testing| test whether scanning a qr code that is not a patient will result in a new entry in patient list| December 1| Orest||
 
 | USE CASE 43 | SUBTASKS | ESTIMATED COMPLETION DATES  | ASSIGNED TEAM MEMBER(S) | COMPLETED ON DATE|
 | ------------- |------------- | ------------- |------------- | ----------|
