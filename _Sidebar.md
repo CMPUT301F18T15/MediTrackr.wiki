@@ -32,4 +32,5 @@
 * [UML Class Diagram](https://github.com/CMPUT301F18T15/MediTrackr/wiki/UML-Class-Diagram)
 * [Wow Factors](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Wow-Factor)
 * [Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-Video)
+* [2nd Promotional Video](https://github.com/CMPUT301F18T15/MediTrackr/wiki/Project-Part-5:-2ndVideo)
 * [Demo Script](https://github.com/CMPUT301F18T15/MediTrackr/wiki/demo-script)
